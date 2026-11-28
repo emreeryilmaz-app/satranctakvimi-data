@@ -1,19 +1,12 @@
 {
- "generated_at": "2026-11-28T18:34:33+03:00",
- "duration_s": 111.3,
+ "generated_at": "2026-11-28T21:31:14+03:00",
+ "duration_s": 10.2,
  "provinces_scraped": 76,
  "records_total": 675,
- "listed": 416,
- "open": 274,
- "new_this_run": 6,
- "new_ids": [
-  "batman-335",
-  "batman-334",
-  "bursa-706",
-  "erzincan-235",
-  "erzincan-234",
-  "erzincan-233"
- ],
- "cr_linked": 117,
+ "listed": 0,
+ "open": 0,
+ "new_this_run": 0,
+ "new_ids": [],
+ "cr_linked": 0,
  "errors": []
 }
