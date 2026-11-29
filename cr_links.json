@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:45:50+03:00",
+ "generated_at": "2026-11-29T18:32:57+03:00",
  "tournaments": [
   {
    "id": "adana-939",
@@ -1732,7 +1732,7 @@
      "from": "2026-11-28",
      "to": "2026-11-28",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 36
     }
    ]
@@ -2184,7 +2184,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 6,
+     "rounds": 7,
      "players": 88
     },
     {
@@ -2225,7 +2225,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2234,7 +2234,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2243,7 +2243,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2252,7 +2252,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2302,7 +2302,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2311,7 +2311,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2320,7 +2320,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2329,7 +2329,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2381,7 +2381,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2390,7 +2390,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2399,7 +2399,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2408,7 +2408,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     }
    ]
@@ -2433,7 +2433,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2442,7 +2442,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2451,7 +2451,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2460,7 +2460,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2537,7 +2537,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2546,7 +2546,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2555,7 +2555,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2564,7 +2564,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     }
    ]
@@ -2614,7 +2614,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 38
     },
     {
@@ -2623,7 +2623,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 17
     },
     {
@@ -2632,7 +2632,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -2641,7 +2641,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     }
    ]
