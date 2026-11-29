@@ -1,15 +1,32 @@
 {
- "generated_at": "2026-11-29T18:32:04+03:00",
- "duration_s": 55.2,
- "provinces_scraped": 74,
- "records_total": 727,
- "listed": 442,
- "open": 323,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 98,
+ "generated_at": "2026-11-29T21:34:02+03:00",
+ "duration_s": 53.6,
+ "provinces_scraped": 73,
+ "records_total": 742,
+ "listed": 437,
+ "open": 328,
+ "new_this_run": 15,
+ "new_ids": [
+  "izmir-2291",
+  "izmir-2290",
+  "izmir-2289",
+  "izmir-2288",
+  "izmir-2287",
+  "izmir-2286",
+  "trabzon-659",
+  "trabzon-658",
+  "trabzon-657",
+  "trabzon-656",
+  "trabzon-655",
+  "trabzon-654",
+  "tekirdag-1096",
+  "tekirdag-1095",
+  "tekirdag-1094"
+ ],
+ "cr_linked": 79,
  "errors": [
-  "karabuk: liste boş geldi (23376 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kocaeli: liste boş geldi (97612 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "antalya: liste boş geldi (12117 bayt: ' (function(){ setTimeout(function(){ window.location.reload(); }, 5000); }()) One moment, please... .spinner { -webkit-animation: spin 1s ease-out; animation: s'); önceki 8 kayıt korundu",
+  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kocaeli: liste boş geldi (96086 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
