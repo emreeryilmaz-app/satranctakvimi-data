@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:20:59+03:00",
+ "generated_at": "2026-11-29T06:48:41+03:00",
  "tournaments": [
   {
    "id": "adana-939",
@@ -618,180 +618,6 @@
      "tempo": "classical",
      "rounds": 7,
      "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 42
-    }
-   ]
-  },
-  {
-   "id": "antalya-872",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
-   "event": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 42
-    },
-    {
-     "id": 1552534,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 35
-    },
-    {
-     "id": 1552535,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 11
-    },
-    {
-     "id": 1552536,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 25
-    },
-    {
-     "id": 1552539,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    }
-   ]
-  },
-  {
-   "id": "antalya-875",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
-   "event": "2026 KÜÇÜKLER SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
-   "birth_year_min": 2015,
-   "birth_year_max": 2016,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1552534,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 35
-    },
-    {
-     "id": 1552535,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 11
-    },
-    {
-     "id": 1552536,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 25
-    },
-    {
-     "id": 1552539,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
     },
     {
      "id": 1552686,
@@ -2968,6 +2794,206 @@
      "tempo": "classical",
      "rounds": 4,
      "players": 9
+    }
+   ]
+  },
+  {
+   "id": "edirne-793",
+   "province": "edirne",
+   "province_name": "Edirne",
+   "title": "Keşan Yekta Baydar'ı Anma Hızlı Satranç Turnuvası 2026 08 Yaş ve Altı Kategorisi (2020-2019 Doğumlu Sporcular)",
+   "event": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI 2026",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-11-29",
+   "cr": [
+    {
+     "id": 1554075,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI8",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1554077,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1554078,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1554079,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASIA",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 19
+    }
+   ]
+  },
+  {
+   "id": "edirne-794",
+   "province": "edirne",
+   "province_name": "Edirne",
+   "title": "Keşan Yekta Baydar'ı Anma Hızlı Satranç Turnuvası 2026 10 Yaş ve Altı Kategorisi (2018-2017 Doğumlu Sporcular)",
+   "event": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI 2026",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-11-29",
+   "cr": [
+    {
+     "id": 1554077,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1554078,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1554075,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI8",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1554079,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASIA",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 19
+    }
+   ]
+  },
+  {
+   "id": "edirne-795",
+   "province": "edirne",
+   "province_name": "Edirne",
+   "title": "Keşan Yekta Baydar'ı Anma Hızlı Satranç Turnuvası 2026 14 Yaş ve Altı Kategorisi (2016-2013 Doğumlu Sporcular)",
+   "event": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI 2026",
+   "birth_year_min": 2013,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-11-29",
+   "cr": [
+    {
+     "id": 1554077,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1554078,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1554075,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI8",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1554079,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASIA",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 19
+    }
+   ]
+  },
+  {
+   "id": "edirne-796",
+   "province": "edirne",
+   "province_name": "Edirne",
+   "title": "Keşan Yekta Baydar'ı Anma Hızlı Satranç Turnuvası 2026 Açık Kategori (2020 ve Öncesi Doğan Sporcular)",
+   "event": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI 2026",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-11-29",
+   "cr": [
+    {
+     "id": 1554077,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1554078,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI1",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1554075,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASI8",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1554079,
+     "name": "KEŞAN YEKTA BAYDAR'I ANMA HIZLI SATRANÇ TURNUVASIA",
+     "from": "2026-11-29",
+     "to": "2026-11-29",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 19
     }
    ]
   },
