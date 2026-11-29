@@ -1,27 +1,28 @@
 {
- "generated_at": "2026-11-29T12:43:20+03:00",
- "duration_s": 52.1,
+ "generated_at": "2026-11-29T15:44:55+03:00",
+ "duration_s": 57.4,
  "provinces_scraped": 75,
- "records_total": 714,
+ "records_total": 727,
  "listed": 442,
- "open": 312,
- "new_this_run": 12,
+ "open": 323,
+ "new_this_run": 13,
  "new_ids": [
-  "bolu-209",
-  "edirne-801",
-  "edirne-800",
-  "edirne-798",
-  "edirne-797",
-  "erzurum-517",
-  "zonguldak-335",
-  "zonguldak-334",
-  "zonguldak-333",
-  "zonguldak-332",
-  "zonguldak-331",
-  "zonguldak-330"
+  "antalya-879",
+  "nigde-591",
+  "nigde-590",
+  "nigde-589",
+  "nigde-588",
+  "nigde-587",
+  "nigde-586",
+  "nigde-585",
+  "nigde-584",
+  "nigde-583",
+  "nigde-582",
+  "nigde-581",
+  "nigde-580"
  ],
- "cr_linked": 109,
+ "cr_linked": 98,
  "errors": [
-  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu"
+  "karabuk: liste boş geldi (23277 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu"
  ]
 }

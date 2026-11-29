@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:44:10+03:00",
+ "generated_at": "2026-11-29T15:45:50+03:00",
  "tournaments": [
   {
    "id": "adana-939",
@@ -44,7 +44,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -78,7 +78,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -105,7 +105,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -123,7 +123,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -134,526 +134,6 @@
      "tempo": "classical",
      "rounds": 7,
      "players": 7
-    }
-   ]
-  },
-  {
-   "id": "antalya-861",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "event": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1552534,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 35
-    },
-    {
-     "id": 1552535,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 11
-    },
-    {
-     "id": 1552536,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 25
-    },
-    {
-     "id": 1552539,
-     "name": "2026 KÜÇÜKLER 11-12 YAŞ SATRANÇ ANTALYA İL BİRİNCİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    }
-   ]
-  },
-  {
-   "id": "antalya-865",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - A KATEGORİSİ",
-   "event": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-19",
-   "cr": [
-    {
-     "id": 1546587,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI7 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546589,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1546590,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIA KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1546591,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIB KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
-    }
-   ]
-  },
-  {
-   "id": "antalya-866",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - B KATEGORİSİ",
-   "event": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-19",
-   "cr": [
-    {
-     "id": 1546587,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI7 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546589,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1546590,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIA KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1546591,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIB KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
-    }
-   ]
-  },
-  {
-   "id": "antalya-867",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - 7 YAŞ KATEGORİSİ",
-   "event": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-19",
-   "cr": [
-    {
-     "id": 1546587,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI7 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546589,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1546590,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIA KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1546591,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIB KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
-    }
-   ]
-  },
-  {
-   "id": "antalya-868",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - 8 YAŞ KATEGORİSİ",
-   "event": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-19",
-   "cr": [
-    {
-     "id": 1546589,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1546587,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI7 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546590,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIA KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1546591,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIB KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
-    }
-   ]
-  },
-  {
-   "id": "antalya-869",
-   "province": "antalya",
-   "province_name": "Antalya",
-   "title": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - YEDEK BAŞVURU",
-   "event": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI - BAŞVURU",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-19",
-   "cr": [
-    {
-     "id": 1546587,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI7 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546589,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1546590,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIA KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1546591,
-     "name": "ANTALYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIB KATEGO",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 74
-    },
-    {
-     "id": 1552686,
-     "name": "2026 KUMLUCA ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNU",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 41
-    },
-    {
-     "id": 1551527,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1551529,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 17
-    },
-    {
-     "id": 1551528,
-     "name": "GAZİPAŞA 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 42
     }
    ]
   },
@@ -675,7 +155,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -693,7 +173,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -738,7 +218,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -761,7 +241,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -779,7 +259,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -824,7 +304,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -856,7 +336,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -874,7 +354,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -910,7 +390,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -942,7 +422,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -960,7 +440,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -996,7 +476,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1037,7 +517,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1055,7 +535,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1082,7 +562,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1123,7 +603,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1141,7 +621,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1168,7 +648,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1200,7 +680,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1218,7 +698,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1254,7 +734,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1286,7 +766,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1304,7 +784,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1340,7 +820,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1363,7 +843,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1372,7 +852,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1426,7 +906,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1449,7 +929,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1458,7 +938,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1512,7 +992,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1535,7 +1015,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1553,7 +1033,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1598,7 +1078,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1621,7 +1101,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1639,7 +1119,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 10
     },
     {
@@ -1684,7 +1164,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     }
    ]
@@ -1707,7 +1187,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -1725,7 +1205,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -1734,7 +1214,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1743,7 +1223,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -1752,7 +1232,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -1761,7 +1241,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1793,7 +1273,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -1811,7 +1291,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -1820,7 +1300,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1829,7 +1309,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -1838,7 +1318,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -1847,7 +1327,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1879,7 +1359,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -1888,7 +1368,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -1897,7 +1377,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -1906,7 +1386,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1915,7 +1395,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -1933,7 +1413,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -1965,7 +1445,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -1974,7 +1454,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -1983,7 +1463,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -1992,7 +1472,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2001,7 +1481,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -2019,7 +1499,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2051,7 +1531,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -2060,7 +1540,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2069,7 +1549,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -2078,7 +1558,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -2087,7 +1567,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -2105,7 +1585,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2137,7 +1617,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 30
     },
     {
@@ -2146,7 +1626,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2155,7 +1635,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 22
     },
     {
@@ -2164,7 +1644,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 11
     },
     {
@@ -2173,7 +1653,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 23
     },
     {
@@ -2191,7 +1671,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 13
     },
     {
@@ -2252,8 +1732,8 @@
      "from": "2026-11-28",
      "to": "2026-11-28",
      "tempo": "classical",
-     "rounds": 4,
-     "players": 37
+     "rounds": 5,
+     "players": 36
     }
    ]
   },
@@ -2713,7 +2193,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 57
     },
     {
@@ -2722,7 +2202,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 63
     }
    ]
@@ -2745,7 +2225,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -2754,7 +2234,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -2763,7 +2243,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2772,7 +2252,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2781,7 +2261,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -2799,7 +2279,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     }
    ]
@@ -2822,7 +2302,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -2831,7 +2311,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -2840,7 +2320,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2849,7 +2329,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2867,7 +2347,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -2876,7 +2356,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     }
    ]
@@ -2901,7 +2381,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -2910,7 +2390,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -2919,7 +2399,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2928,7 +2408,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     }
    ]
@@ -2953,7 +2433,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -2962,7 +2442,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -2971,7 +2451,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2980,7 +2460,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -2998,7 +2478,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -3007,7 +2487,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     }
    ]
@@ -3030,7 +2510,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -3048,7 +2528,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -3057,7 +2537,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -3066,7 +2546,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -3075,7 +2555,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -3084,7 +2564,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     }
    ]
@@ -3116,7 +2596,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -3125,7 +2605,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -3134,7 +2614,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 38
     },
     {
@@ -3143,7 +2623,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     },
     {
@@ -3152,7 +2632,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     },
     {
@@ -3161,7 +2641,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 64
     }
    ]
@@ -3184,7 +2664,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     }
    ]
@@ -3629,7 +3109,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 27
     },
     {
@@ -3647,7 +3127,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -3656,7 +3136,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3665,7 +3145,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 21
     },
     {
@@ -3683,7 +3163,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3717,7 +3197,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 27
     },
     {
@@ -3735,7 +3215,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -3744,7 +3224,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3753,7 +3233,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 21
     },
     {
@@ -3762,7 +3242,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3805,7 +3285,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 27
     },
     {
@@ -3823,7 +3303,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -3832,7 +3312,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3841,7 +3321,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 21
     },
     {
@@ -3859,7 +3339,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3893,7 +3373,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 27
     },
     {
@@ -3911,7 +3391,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -3920,7 +3400,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -3929,7 +3409,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 21
     },
     {
@@ -3947,7 +3427,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 33
     },
     {
@@ -3981,7 +3461,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 27
     },
     {
@@ -3999,7 +3479,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -4008,7 +3488,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -4017,7 +3497,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 21
     },
     {
@@ -4035,7 +3515,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -4069,7 +3549,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 61
     },
     {
@@ -4078,7 +3558,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -4087,7 +3567,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 34
     },
     {
@@ -4096,7 +3576,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     }
    ]
@@ -4121,7 +3601,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -4130,7 +3610,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 34
     },
     {
@@ -4139,7 +3619,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -4148,7 +3628,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 61
     }
    ]
@@ -4171,7 +3651,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 34
     },
     {
@@ -4180,7 +3660,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -4189,7 +3669,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -4198,7 +3678,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 61
     },
     {
@@ -4207,7 +3687,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 36
     }
    ]
@@ -4232,7 +3712,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -4241,7 +3721,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -4250,7 +3730,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 34
     },
     {
@@ -4259,7 +3739,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 61
     }
    ]
@@ -4355,7 +3835,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 36
     }
    ]
@@ -4380,7 +3860,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 36
     },
     {
@@ -4389,7 +3869,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 64
     },
     {
@@ -4398,7 +3878,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 34
     },
     {
@@ -4407,7 +3887,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 32
     },
     {
@@ -4416,7 +3896,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 6,
      "players": 61
     }
    ]
@@ -4439,7 +3919,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 50
     },
     {
@@ -4448,7 +3928,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 42
     },
     {
@@ -4457,7 +3937,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 25
     },
     {
@@ -4475,7 +3955,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 20
     },
     {
@@ -4484,7 +3964,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -4493,7 +3973,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -4525,7 +4005,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 50
     },
     {
@@ -4534,7 +4014,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
+     "rounds": 6,
      "players": 42
     },
     {
@@ -4543,7 +4023,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 25
     },
     {
@@ -4561,7 +4041,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 20
     },
     {
@@ -4570,7 +4050,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 18
     },
     {
@@ -4579,7 +4059,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     },
     {
@@ -5610,206 +5090,6 @@
    ]
   },
   {
-   "id": "nigde-576",
-   "province": "nigde",
-   "province_name": "Niğde",
-   "title": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI 8 YAŞ VE ALTI (2019-20120 DOĞUMLULAR)",
-   "event": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-27",
-   "cr": [
-    {
-     "id": 1553188,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 36
-    },
-    {
-     "id": 1553191,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI14 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 30
-    },
-    {
-     "id": 1553184,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI8 YAŞ VE AL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1553196,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASIAÇIK KATEGO",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 27
-    }
-   ]
-  },
-  {
-   "id": "nigde-577",
-   "province": "nigde",
-   "province_name": "Niğde",
-   "title": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI 10 YAŞ VE ALTI (2017-2018 DOĞUMLULAR)",
-   "event": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2017,
-   "birth_year_max": 2018,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-27",
-   "cr": [
-    {
-     "id": 1553188,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 36
-    },
-    {
-     "id": 1553191,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI14 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 30
-    },
-    {
-     "id": 1553184,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI8 YAŞ VE AL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1553196,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASIAÇIK KATEGO",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 27
-    }
-   ]
-  },
-  {
-   "id": "nigde-578",
-   "province": "nigde",
-   "province_name": "Niğde",
-   "title": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI 14 YAŞ VE ALTI (2013-2016 ARASI DOĞUMLULAR)",
-   "event": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2013,
-   "birth_year_max": 2016,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-27",
-   "cr": [
-    {
-     "id": 1553188,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 36
-    },
-    {
-     "id": 1553191,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI14 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 30
-    },
-    {
-     "id": 1553184,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI8 YAŞ VE AL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1553196,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASIAÇIK KATEGO",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 27
-    }
-   ]
-  },
-  {
-   "id": "nigde-579",
-   "province": "nigde",
-   "province_name": "Niğde",
-   "title": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI AÇIK KATEGORİ (2020 VE ÖNCEKİ DOĞUMLULAR)",
-   "event": "NİÇEV 8.ÖDÜLLÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-27",
-   "cr": [
-    {
-     "id": 1553188,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 36
-    },
-    {
-     "id": 1553191,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI14 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 30
-    },
-    {
-     "id": 1553184,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASI8 YAŞ VE AL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1553196,
-     "name": "NİĞDE 8. NİÇEV ÖDÜLLÜ SATRANÇ TURNUVASIAÇIK KATEGO",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 27
-    }
-   ]
-  },
-  {
    "id": "osmaniye-437",
    "province": "osmaniye",
    "province_name": "Osmaniye",
@@ -6275,7 +5555,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 9
     },
     {
@@ -6293,7 +5573,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 14
     },
     {
@@ -6302,7 +5582,7 @@
      "from": "2026-11-28",
      "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 19
     },
     {
@@ -7570,65 +6850,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 44
-    }
-   ]
-  },
-  {
-   "id": "zonguldak-321",
-   "province": "zonguldak",
-   "province_name": "Zonguldak",
-   "title": "4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ TURNUVASI",
-   "event": "4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-27",
-   "cr": [
-    {
-     "id": 1552676,
-     "name": "ZONGULDAK 4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ T",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 46
-    },
-    {
-     "id": 1552677,
-     "name": "ZONGULDAK 4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ T",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1552679,
-     "name": "ZONGULDAK 4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ T",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 4
-    },
-    {
-     "id": 1552673,
-     "name": "ZONGULDAK 4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ T",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1552681,
-     "name": "ZONGULDAK 4 ARALIK DÜNYA MADENCİLER GÜNÜ SATRANÇ T",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 23
     }
    ]
   }
