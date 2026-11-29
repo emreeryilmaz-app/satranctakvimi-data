@@ -1,12 +1,27 @@
 {
- "generated_at": "2026-11-29T09:49:17+03:00",
- "duration_s": 55.4,
- "provinces_scraped": 76,
- "records_total": 702,
- "listed": 439,
- "open": 301,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 118,
- "errors": []
+ "generated_at": "2026-11-29T12:43:20+03:00",
+ "duration_s": 52.1,
+ "provinces_scraped": 75,
+ "records_total": 714,
+ "listed": 442,
+ "open": 312,
+ "new_this_run": 12,
+ "new_ids": [
+  "bolu-209",
+  "edirne-801",
+  "edirne-800",
+  "edirne-798",
+  "edirne-797",
+  "erzurum-517",
+  "zonguldak-335",
+  "zonguldak-334",
+  "zonguldak-333",
+  "zonguldak-332",
+  "zonguldak-331",
+  "zonguldak-330"
+ ],
+ "cr_linked": 109,
+ "errors": [
+  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu"
+ ]
 }
