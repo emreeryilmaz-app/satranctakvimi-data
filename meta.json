@@ -1,15 +1,18 @@
 {
- "generated_at": "2026-11-30T15:53:58+03:00",
- "duration_s": 56.7,
+ "generated_at": "2026-11-30T18:52:22+03:00",
+ "duration_s": 62.2,
  "provinces_scraped": 74,
- "records_total": 774,
- "listed": 456,
- "open": 345,
- "new_this_run": 0,
- "new_ids": [],
+ "records_total": 776,
+ "listed": 458,
+ "open": 346,
+ "new_this_run": 2,
+ "new_ids": [
+  "siirt-109",
+  "siirt-108"
+ ],
  "cr_linked": 68,
  "errors": [
-  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kocaeli: liste boş geldi (100365 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "karabuk: liste boş geldi (23453 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kocaeli: liste boş geldi (100369 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
