@@ -1,31 +1,6 @@
 {
- "generated_at": "2026-11-29T21:34:53+03:00",
+ "generated_at": "2026-11-30T06:55:58+03:00",
  "tournaments": [
-  {
-   "id": "adana-939",
-   "province": "adana",
-   "province_name": "Adana",
-   "title": "AÇIK KATEGORİ (KASIM AYI EN İYİ 64 SATRANÇ TURNUVASI)",
-   "event": "KASIM AYI EN İYİ 64 SATRANÇ TURNUVASI)",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "all_ages"
-   ],
-   "date": "2026-11-25",
-   "cr": [
-    {
-     "id": 1551210,
-     "name": "KASIM AYI EN İYİ 64 SATRANÇ TURNUVASIAÇIK KATEGORİ",
-     "from": "2026-11-26",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 29
-    }
-   ]
-  },
   {
    "id": "adiyaman-335",
    "province": "adiyaman",
@@ -3470,15 +3445,6 @@
      "players": 42
     },
     {
-     "id": 1553170,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
      "id": 1552841,
      "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
      "from": "2026-11-28",
@@ -3486,6 +3452,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 42
+    },
+    {
+     "id": 1553170,
+     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 25
     },
     {
      "id": 1552839,
@@ -3556,15 +3531,6 @@
      "players": 42
     },
     {
-     "id": 1553170,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
      "id": 1552841,
      "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
      "from": "2026-11-28",
@@ -3572,6 +3538,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 42
+    },
+    {
+     "id": 1553170,
+     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 25
     },
     {
      "id": 1552839,
