@@ -1,17 +1,32 @@
 {
- "generated_at": "2026-11-30T10:07:33+03:00",
- "duration_s": 62.6,
+ "generated_at": "2026-11-30T13:06:45+03:00",
+ "duration_s": 61.0,
  "provinces_scraped": 74,
- "records_total": 758,
- "listed": 450,
- "open": 332,
- "new_this_run": 1,
+ "records_total": 774,
+ "listed": 456,
+ "open": 347,
+ "new_this_run": 16,
  "new_ids": [
-  "yozgat-137"
+  "kilis-454",
+  "kilis-453",
+  "kilis-452",
+  "kilis-451",
+  "kilis-450",
+  "kilis-449",
+  "kilis-448",
+  "kilis-447",
+  "kilis-446",
+  "kilis-445",
+  "kilis-444",
+  "kilis-443",
+  "mersin-1062",
+  "mersin-1061",
+  "mersin-1060",
+  "mersin-1059"
  ],
- "cr_linked": 78,
+ "cr_linked": 68,
  "errors": [
-  "karabuk: liste boş geldi (23453 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kocaeli: liste boş geldi (97791 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kocaeli: liste boş geldi (101807 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
