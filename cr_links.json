@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:53:51+03:00",
+ "generated_at": "2026-12-01T07:47:50+03:00",
  "tournaments": [
   {
    "id": "adiyaman-335",
@@ -1971,94 +1971,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
-    }
-   ]
-  },
-  {
-   "id": "cankiri-138",
-   "province": "cankiri",
-   "province_name": "Çankırı",
-   "title": "KÜÇÜKLER ( 7 - 12 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
-   "event": "KÜÇÜKLER ( 7 - 12 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
-   "birth_year_min": 2015,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1553493,
-     "name": "KÜÇÜKLER ( 7 - 12 ) SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1553488,
-     "name": "KÜÇÜKLER ( 7 - 12 ) SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1553490,
-     "name": "KÜÇÜKLER ( 7 - 12 ) SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1553495,
-     "name": "KÜÇÜKLER SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 12Y",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1553486,
-     "name": "KÜÇÜKLER SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 7Y",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1553492,
-     "name": "KÜÇÜKLER SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 10Y",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
-     "id": 1553489,
-     "name": "KÜÇÜKLER SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 8Y KIZ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1553491,
-     "name": "KÜÇÜKLER SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 9Y KIZ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
     }
    ]
   },
