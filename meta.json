@@ -1,17 +1,23 @@
 {
- "generated_at": "2026-12-01T16:49:15+03:00",
- "duration_s": 67.8,
- "provinces_scraped": 72,
- "records_total": 837,
- "listed": 497,
- "open": 402,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 58,
+ "generated_at": "2026-12-01T19:42:38+03:00",
+ "duration_s": 64.1,
+ "provinces_scraped": 73,
+ "records_total": 843,
+ "listed": 498,
+ "open": 407,
+ "new_this_run": 6,
+ "new_ids": [
+  "kirikkale-183",
+  "kirikkale-182",
+  "kirikkale-181",
+  "kirikkale-180",
+  "kirikkale-179",
+  "kirikkale-178"
+ ],
+ "cr_linked": 53,
  "errors": [
-  "karabuk: liste boş geldi (23454 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kirikkale: liste boş geldi (24012 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 5 kayıt korundu",
-  "kirsehir: liste boş geldi (21309 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (110067 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "karabuk: liste boş geldi (23449 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kirsehir: liste boş geldi (21131 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
+  "kocaeli: liste boş geldi (111764 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
