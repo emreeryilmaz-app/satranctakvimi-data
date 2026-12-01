@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:11:47+03:00",
+ "generated_at": "2026-12-01T16:50:20+03:00",
  "tournaments": [
   {
    "id": "adiyaman-335",
@@ -1657,58 +1657,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 4
-    }
-   ]
-  },
-  {
-   "id": "batman-329",
-   "province": "batman",
-   "province_name": "Batman",
-   "title": "BATMAN KASIM AYI ELO SATRANÇ TURNUVASI",
-   "event": "BATMAN KASIM AYI ELO SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "all_ages"
-   ],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1551444,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASI08 YAŞ VE ALTI SPOR",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1551446,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASI10 YAŞ VE ALTI SPOR",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1551449,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASIA KATEGORİSİ",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1551451,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASIB KATEGORİSİ",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
     }
    ]
   },
