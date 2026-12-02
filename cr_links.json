@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:54:20+03:00",
+ "generated_at": "2026-12-02T22:44:59+03:00",
  "tournaments": [
   {
    "id": "adiyaman-335",
@@ -1837,6 +1837,56 @@
    ]
   },
   {
+   "id": "bursa-704",
+   "province": "bursa",
+   "province_name": "Bursa",
+   "title": "AKBAL SPOR KULUBÜ 1. SATRANÇ TURNUVASI",
+   "event": "AKBAL SPOR KULUBÜ 1. SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1556515,
+     "name": "2026-2027 Küçükler 9-10 Yaş Satranç Bursa İl Biri",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 72
+    },
+    {
+     "id": 1556516,
+     "name": "2026-2027 Küçükler 9-10 Yaş Satranç Bursa İl Biri",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1556513,
+     "name": "2026-2027 Küçükler 9-10 Yaş Satranç Bursa İl Biri",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 74
+    },
+    {
+     "id": 1556514,
+     "name": "2026-2027 Küçükler 9-10 Yaş Satranç Bursa İl Biri",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    }
+   ]
+  },
+  {
    "id": "denizli-696",
    "province": "denizli",
    "province_name": "Denizli",
@@ -2483,178 +2533,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 61
-    }
-   ]
-  },
-  {
-   "id": "konya-1000",
-   "province": "konya",
-   "province_name": "Konya",
-   "title": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI (28-29 KASIM 2026)",
-   "event": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1552844,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 50
-    },
-    {
-     "id": 1552843,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI12 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
-    {
-     "id": 1552841,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 42
-    },
-    {
-     "id": 1553170,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1552839,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI18 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1552845,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1553437,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIÖĞRETMEN K",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1553463,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIÖĞRETMEN K",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "konya-999",
-   "province": "konya",
-   "province_name": "Konya",
-   "title": "AKŞEHİR ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI (28-29 KASIM 2026)",
-   "event": "AKŞEHİR ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1552844,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 50
-    },
-    {
-     "id": 1552843,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI12 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
-    {
-     "id": 1552841,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 42
-    },
-    {
-     "id": 1553170,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1552839,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI18 YAŞ VE",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1552845,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ VE A",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1553437,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIÖĞRETMEN K",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1553463,
-     "name": "KONYA ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIÖĞRETMEN K",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
     }
    ]
   },
@@ -3551,6 +3429,133 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "tekirdag-1086",
+   "province": "tekirdag",
+   "province_name": "Tekirdağ",
+   "title": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI (AÇIK)",
+   "event": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI (AÇIK)",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1556492,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556494,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556495,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASIAÇIK KATEGO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "tekirdag-1087",
+   "province": "tekirdag",
+   "province_name": "Tekirdağ",
+   "title": "YILDIZLAR 13-18 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (GENEL)",
+   "event": "YILDIZLAR SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1556492,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556494,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556495,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASIAÇIK KATEGO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "tekirdag-1093",
+   "province": "tekirdag",
+   "province_name": "Tekirdağ",
+   "title": "YILDIZLAR 13-18 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (KIZ)",
+   "event": "YILDIZLAR SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1556492,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556494,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1556495,
+     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASIAÇIK KATEGO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
