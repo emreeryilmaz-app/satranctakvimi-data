@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:46:43+03:00",
+ "generated_at": "2026-12-02T19:54:20+03:00",
  "tournaments": [
   {
    "id": "adiyaman-335",
@@ -3551,47 +3551,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 5
-    }
-   ]
-  },
-  {
-   "id": "sirnak-53",
-   "province": "sirnak",
-   "province_name": "Şırnak",
-   "title": "SİLOPİ ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
-   "event": "SİLOPİ ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-23",
-   "cr": [
-    {
-     "id": 1549428,
-     "name": "SİLOPİ ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASIAÇI",
-     "from": "2026-11-23",
-     "to": "2026-11-24",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1549445,
-     "name": "İDİL ÖĞRETMENLER GÜNÜ HIZLI SATRANÇ TURNUVASIAÇIK",
-     "from": "2026-11-23",
-     "to": "2026-11-24",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1546669,
-     "name": "CİZRE ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
     }
    ]
   },
