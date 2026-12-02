@@ -1,35 +1,21 @@
 {
- "generated_at": "2026-12-01T22:42:31+03:00",
- "duration_s": 63.5,
+ "generated_at": "2026-12-02T07:54:17+03:00",
+ "duration_s": 75.8,
  "provinces_scraped": 73,
- "records_total": 861,
- "listed": 516,
- "open": 425,
- "new_this_run": 18,
+ "records_total": 865,
+ "listed": 520,
+ "open": 429,
+ "new_this_run": 4,
  "new_ids": [
-  "kirikkale-201",
-  "kirikkale-200",
-  "kirikkale-199",
-  "kirikkale-198",
-  "kirikkale-197",
-  "kirikkale-196",
-  "kirikkale-195",
-  "kirikkale-194",
-  "kirikkale-193",
-  "kirikkale-192",
-  "kirikkale-191",
-  "kirikkale-190",
-  "kirikkale-189",
-  "kirikkale-188",
-  "kirikkale-187",
-  "kirikkale-186",
-  "kirikkale-185",
-  "kirikkale-184"
+  "mugla-1121",
+  "mugla-1120",
+  "mugla-1119",
+  "mugla-1118"
  ],
  "cr_linked": 53,
  "errors": [
-  "karabuk: liste boş geldi (23373 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kirsehir: liste boş geldi (21313 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (116059 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "karabuk: liste boş geldi (9649 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kocaeli: liste boş geldi (0 bayt: ''); önceki 9 kayıt korundu",
+  "kirsehir: liste boş geldi (11136 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu"
  ]
 }
