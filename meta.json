@@ -1,21 +1,19 @@
 {
- "generated_at": "2026-12-02T07:54:17+03:00",
- "duration_s": 75.8,
+ "generated_at": "2026-12-02T10:59:59+03:00",
+ "duration_s": 73.0,
  "provinces_scraped": 73,
- "records_total": 865,
- "listed": 520,
- "open": 429,
- "new_this_run": 4,
+ "records_total": 867,
+ "listed": 522,
+ "open": 431,
+ "new_this_run": 2,
  "new_ids": [
-  "mugla-1121",
-  "mugla-1120",
-  "mugla-1119",
-  "mugla-1118"
+  "ankara-1306",
+  "ankara-1305"
  ],
  "cr_linked": 53,
  "errors": [
-  "karabuk: liste boş geldi (9649 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kocaeli: liste boş geldi (0 bayt: ''); önceki 9 kayıt korundu",
-  "kirsehir: liste boş geldi (11136 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu"
+  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kirsehir: liste boş geldi (21309 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
+  "kocaeli: liste boş geldi (111305 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
