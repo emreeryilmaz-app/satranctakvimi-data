@@ -1,16 +1,20 @@
 {
- "generated_at": "2026-12-03T14:13:49+03:00",
- "duration_s": 75.1,
+ "generated_at": "2026-12-03T16:49:52+03:00",
+ "duration_s": 75.3,
  "provinces_scraped": 73,
- "records_total": 890,
- "listed": 538,
- "open": 448,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 54,
+ "records_total": 893,
+ "listed": 523,
+ "open": 451,
+ "new_this_run": 3,
+ "new_ids": [
+  "balikesir-1123",
+  "balikesir-1122",
+  "balikesir-1121"
+ ],
+ "cr_linked": 38,
  "errors": [
   "karabuk: liste boş geldi (23373 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kirsehir: liste boş geldi (21312 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (122630 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "kirsehir: liste boş geldi (21131 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
+  "kocaeli: liste boş geldi (125561 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
