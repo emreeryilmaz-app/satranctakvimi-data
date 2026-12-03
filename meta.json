@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-03T16:49:52+03:00",
- "duration_s": 75.3,
- "provinces_scraped": 73,
- "records_total": 893,
- "listed": 523,
- "open": 451,
- "new_this_run": 3,
+ "generated_at": "2026-12-03T19:51:52+03:00",
+ "duration_s": 77.8,
+ "provinces_scraped": 72,
+ "records_total": 895,
+ "listed": 513,
+ "open": 391,
+ "new_this_run": 2,
  "new_ids": [
-  "balikesir-1123",
-  "balikesir-1122",
-  "balikesir-1121"
+  "bursa-707",
+  "siirt-110"
  ],
- "cr_linked": 38,
+ "cr_linked": 0,
  "errors": [
-  "karabuk: liste boş geldi (23373 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kirsehir: liste boş geldi (21131 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (125561 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "elazig: liste boş geldi (51091 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kirsehir: liste boş geldi (21309 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
+  "kocaeli: liste boş geldi (118832 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
