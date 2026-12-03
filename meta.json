@@ -1,20 +1,33 @@
 {
- "generated_at": "2026-12-03T19:51:52+03:00",
- "duration_s": 77.8,
+ "generated_at": "2026-12-03T22:38:03+03:00",
+ "duration_s": 70.4,
  "provinces_scraped": 72,
- "records_total": 895,
- "listed": 513,
- "open": 391,
- "new_this_run": 2,
+ "records_total": 910,
+ "listed": 526,
+ "open": 401,
+ "new_this_run": 15,
  "new_ids": [
-  "bursa-707",
-  "siirt-110"
+  "siirt-111",
+  "nigde-603",
+  "nigde-602",
+  "nigde-601",
+  "nigde-600",
+  "nigde-599",
+  "nigde-598",
+  "nigde-597",
+  "nigde-596",
+  "nigde-595",
+  "nigde-594",
+  "nigde-593",
+  "nigde-592",
+  "van-93",
+  "van-92"
  ],
- "cr_linked": 0,
+ "cr_linked": 51,
  "errors": [
-  "elazig: liste boş geldi (51091 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "karabuk: liste boş geldi (23450 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "elazig: liste boş geldi (53221 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "karabuk: liste boş geldi (23373 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
   "kirsehir: liste boş geldi (21309 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (118832 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "kocaeli: liste boş geldi (118616 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
