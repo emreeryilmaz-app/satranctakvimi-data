@@ -1,19 +1,31 @@
 {
- "generated_at": "2026-12-02T22:43:51+03:00",
- "duration_s": 70.8,
+ "generated_at": "2026-12-03T07:58:56+03:00",
+ "duration_s": 84.8,
  "provinces_scraped": 73,
- "records_total": 872,
- "listed": 521,
- "open": 431,
- "new_this_run": 2,
+ "records_total": 886,
+ "listed": 534,
+ "open": 444,
+ "new_this_run": 14,
  "new_ids": [
-  "konya-1002",
-  "konya-1001"
+  "canakkale-776",
+  "canakkale-775",
+  "zonguldak-347",
+  "zonguldak-346",
+  "zonguldak-345",
+  "zonguldak-344",
+  "zonguldak-343",
+  "zonguldak-342",
+  "zonguldak-341",
+  "zonguldak-340",
+  "zonguldak-339",
+  "zonguldak-338",
+  "zonguldak-337",
+  "zonguldak-336"
  ],
  "cr_linked": 54,
  "errors": [
-  "karabuk: liste boş geldi (25408 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "karabuk: liste boş geldi (28639 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
   "kirsehir: liste boş geldi (21309 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (122903 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "kocaeli: liste boş geldi (127972 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }
