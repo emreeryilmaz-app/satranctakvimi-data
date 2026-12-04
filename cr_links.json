@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:57:30+03:00",
+ "generated_at": "2026-12-04T12:58:05+03:00",
  "tournaments": [
   {
    "id": "amasya-187",
@@ -1238,6 +1238,49 @@
    ]
   },
   {
+   "id": "hatay-472",
+   "province": "hatay",
+   "province_name": "Hatay",
+   "title": "HATAY ARALIK AYI ELO SATRANÇ TURNUVASI",
+   "event": "HATAY ARALIK AYI ELO SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557626,
+     "name": "HATAY ARALIK AYI ELO SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1557623,
+     "name": "HATAY ARALIK AYI ELO SATRANÇ TURNUVASIA KATEGORİSİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 48
+    },
+    {
+     "id": 1557625,
+     "name": "HATAY ARALIK AYI ELO SATRANÇ TURNUVASIB KATEGORİSİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 96
+    }
+   ]
+  },
+  {
    "id": "izmir-2260",
    "province": "izmir",
    "province_name": "İzmir",
@@ -1265,7 +1308,52 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
     }
    ]
   },
@@ -1288,7 +1376,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     },
     {
      "id": 1557255,
@@ -1298,6 +1386,51 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 115
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     }
    ]
   },
@@ -1314,13 +1447,58 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
      "id": 1557254,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI8 YAŞ VE ALTI KATEGO",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     },
     {
      "id": 1557255,
@@ -1382,22 +1560,40 @@
      "players": 64
     },
     {
-     "id": 1557255,
-     "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 115
+     "players": 37
     },
     {
-     "id": 1557254,
-     "name": "MBA OKULLARI SATRANÇ TURNUVASI8 YAŞ VE ALTI KATEGO",
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     }
    ]
   },
@@ -1450,22 +1646,40 @@
      "players": 64
     },
     {
-     "id": 1557255,
-     "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 115
+     "players": 37
     },
     {
-     "id": 1557254,
-     "name": "MBA OKULLARI SATRANÇ TURNUVASI8 YAŞ VE ALTI KATEGO",
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     }
    ]
   },
@@ -1482,6 +1696,51 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
      "id": 1557255,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
      "from": "2026-12-05",
@@ -1497,7 +1756,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     }
    ]
   },
@@ -1514,6 +1773,51 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
      "id": 1557255,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
      "from": "2026-12-05",
@@ -1529,7 +1833,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     }
    ]
   },
@@ -1546,6 +1850,51 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
      "id": 1557255,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
      "from": "2026-12-05",
@@ -1561,7 +1910,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     }
    ]
   },
@@ -1578,13 +1927,58 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
      "id": 1557254,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI8 YAŞ VE ALTI KATEGO",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     },
     {
      "id": 1557255,
@@ -1610,6 +2004,51 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557283,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI7 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1557285,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI10 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1557286,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI12 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1557287,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI14 YAŞ KATEGORİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1557284,
+     "name": "BİLFEN GÜZELBAHÇE SATRANÇ TURNUVASI8 YAŞ KATEGORİS",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
      "id": 1557255,
      "name": "MBA OKULLARI SATRANÇ TURNUVASI10 YAŞ VE ALTI KATEG",
      "from": "2026-12-05",
@@ -1625,7 +2064,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 67
+     "players": 68
     }
    ]
   },
