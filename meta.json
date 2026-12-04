@@ -1,33 +1,17 @@
 {
- "generated_at": "2026-12-04T07:06:43+03:00",
- "duration_s": 81.6,
+ "generated_at": "2026-12-04T09:56:19+03:00",
+ "duration_s": 73.3,
  "provinces_scraped": 72,
  "records_total": 925,
  "listed": 541,
  "open": 415,
- "new_this_run": 15,
- "new_ids": [
-  "isparta-367",
-  "isparta-366",
-  "isparta-365",
-  "giresun-459",
-  "giresun-458",
-  "giresun-457",
-  "giresun-456",
-  "giresun-455",
-  "giresun-454",
-  "giresun-453",
-  "giresun-452",
-  "giresun-451",
-  "giresun-450",
-  "giresun-449",
-  "giresun-448"
- ],
+ "new_this_run": 0,
+ "new_ids": [],
  "cr_linked": 57,
  "errors": [
   "elazig: liste boş geldi (53419 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "karabuk: liste boş geldi (25409 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kirsehir: liste boş geldi (21132 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
-  "kocaeli: liste boş geldi (116911 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
+  "karabuk: liste boş geldi (23453 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kirsehir: liste boş geldi (21131 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 4 kayıt korundu",
+  "kocaeli: liste boş geldi (116391 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu"
  ]
 }

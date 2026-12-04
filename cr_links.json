@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:08:02+03:00",
+ "generated_at": "2026-12-04T09:57:30+03:00",
  "tournaments": [
   {
    "id": "amasya-187",
@@ -1224,7 +1224,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 14
+     "players": 15
     },
     {
      "id": 1557191,
