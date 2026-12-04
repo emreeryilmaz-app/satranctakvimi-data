@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:39:11+03:00",
+ "generated_at": "2026-12-04T07:08:02+03:00",
  "tournaments": [
   {
    "id": "amasya-187",
@@ -25,15 +25,6 @@
      "players": 10
     },
     {
-     "id": 1553257,
-     "name": "KÜÇÜKLER (7-9) SATRANÇ AMASYA İL BİRİNCİLİĞİ7 YAŞ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
      "id": 1553190,
      "name": "KÜÇÜKLER (7-9) SATRANÇ AMASYA İL BİRİNCİLİĞİ7 YAŞ",
      "from": "2026-11-28",
@@ -41,6 +32,15 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 3
+    },
+    {
+     "id": 1553257,
+     "name": "KÜÇÜKLER (7-9) SATRANÇ AMASYA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 4
     },
     {
      "id": 1553195,
@@ -744,6 +744,414 @@
    ]
   },
   {
+   "id": "duzce-460",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2020 Doğumlu Kız",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
+   "id": "duzce-461",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2020 Doğumlu Erkek",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
+   "id": "duzce-462",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2019 Doğumlu KIZ",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
+   "id": "duzce-463",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2019 Doğumlu ERKEK",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
+   "id": "duzce-464",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2018 Doğumlu KIZ",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
+   "id": "duzce-465",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2018 Doğumlu ERKEK",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557314,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1557315,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1557316,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1557317,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1557318,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1557319,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 29
+    }
+   ]
+  },
+  {
    "id": "elazig-429",
    "province": "elazig",
    "province_name": "Elazığ",
@@ -944,7 +1352,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 37
     },
     {
      "id": 1557247,
@@ -953,7 +1361,16 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 34
+    },
+    {
+     "id": 1557323,
+     "name": "2.HER HAMLEDE HAYAT VAR KIZILAY FARKINDALIK SATRAN",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 64
     },
     {
      "id": 1557250,
@@ -962,7 +1379,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 64
     },
     {
      "id": 1557255,
@@ -1003,7 +1420,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 37
     },
     {
      "id": 1557247,
@@ -1012,7 +1429,16 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 34
+    },
+    {
+     "id": 1557323,
+     "name": "2.HER HAMLEDE HAYAT VAR KIZILAY FARKINDALIK SATRAN",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 64
     },
     {
      "id": 1557250,
@@ -1021,7 +1447,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 64
     },
     {
      "id": 1557255,
