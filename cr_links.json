@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:58:05+03:00",
+ "generated_at": "2026-12-04T16:00:57+03:00",
  "tournaments": [
   {
    "id": "amasya-187",
@@ -661,6 +661,502 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
+    }
+   ]
+  },
+  {
+   "id": "canakkale-769",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 12 YAŞ GENEL KATEGORİSİ (2015 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "canakkale-770",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 12 YAŞ KIZLAR KATEGORİSİ (2015 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "canakkale-771",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 11 YAŞ GENEL KATEGORİSİ (2016 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "canakkale-772",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 11 YAŞ KIZLAR KATEGORİSİ (2016 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "canakkale-773",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 10 YAŞ GENEL KATEGORİSİ (2017 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "canakkale-774",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ 10 YAŞ KIZLAR KATEGORİSİ (2017 DOĞUMLULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-04",
+   "cr": [
+    {
+     "id": 1557796,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557797,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 10 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557798,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557799,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 11 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557800,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1557801,
+     "name": "ÇANAKKALE YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ 12 YAŞ",
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "corum-287",
+   "province": "corum",
+   "province_name": "Çorum",
+   "title": "ÇORUM KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "event": "ÇORUM KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1557874,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1557877,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 10 Y",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1557879,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 11 Y",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1557881,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 11 Y",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1557882,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 12 Y",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1557883,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 12 Y",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1557867,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 7 YA",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1557871,
+     "name": "KÜÇÜLER SATRANÇ (07-12) ÇORUM İL BİRİNCİLİĞİ 8 YA",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
     }
    ]
   },
@@ -1344,7 +1840,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557284,
@@ -1353,7 +1849,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     }
    ]
   },
@@ -1394,7 +1890,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557285,
@@ -1430,7 +1926,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     }
    ]
   },
@@ -1453,7 +1949,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557254,
@@ -1498,7 +1994,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557255,
@@ -1593,7 +2089,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     }
    ]
   },
@@ -1679,7 +2175,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     }
    ]
   },
@@ -1729,7 +2225,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557284,
@@ -1738,7 +2234,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557255,
@@ -1806,7 +2302,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557284,
@@ -1815,7 +2311,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557255,
@@ -1883,7 +2379,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557284,
@@ -1892,7 +2388,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557255,
@@ -1933,7 +2429,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557285,
@@ -1969,7 +2465,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557254,
@@ -2010,7 +2506,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 16
+     "players": 17
     },
     {
      "id": 1557285,
@@ -2046,7 +2542,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 30
+     "players": 31
     },
     {
      "id": 1557255,
