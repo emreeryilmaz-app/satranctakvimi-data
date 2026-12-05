@@ -1,6 +1,124 @@
 {
- "generated_at": "2026-12-04T21:51:59+03:00",
+ "generated_at": "2026-12-05T06:51:04+03:00",
  "tournaments": [
+  {
+   "id": "adiyaman-333",
+   "province": "adiyaman",
+   "province_name": "Adıyaman",
+   "title": "YILDIZLAR İL BİRİNCİLİĞİ KIZLAR (13-18 YAŞ) 2009-2014 DOĞUMLU SPORCULAR 5-6 ARALIK 2026",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558326,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2009-2010 DO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558331,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2014 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558327,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2011 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558328,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2012 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1558330,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2013 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "adiyaman-334",
+   "province": "adiyaman",
+   "province_name": "Adıyaman",
+   "title": "YILDIZLAR İL BİRİNCİLİĞİ GENEL13-18 YAŞ) 2009-2014 DOĞUMLU SPORCULAR 5-6 ARALIK 2026",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ GENEL13- )",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558326,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2009-2010 DO",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558331,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2014 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558327,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2011 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558328,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2012 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1558330,
+     "name": "2026 ADIYAMAN YILDIZLAR İL BİRİNCİLİĞİ2013 DOĞUMLU",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
   {
    "id": "amasya-187",
    "province": "amasya",
@@ -95,15 +213,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -113,13 +222,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -131,13 +240,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -149,7 +258,16 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1557961,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -158,7 +276,7 @@
      "players": 4
     },
     {
-     "id": 1557961,
+     "id": 1558075,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -183,15 +301,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -201,13 +310,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -219,13 +328,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -237,7 +346,16 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1557961,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -246,7 +364,7 @@
      "players": 4
     },
     {
-     "id": 1557961,
+     "id": 1558075,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -289,15 +407,6 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -307,13 +416,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -325,13 +434,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -341,6 +450,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 13
+    },
+    {
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
     }
    ]
   },
@@ -377,15 +495,6 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -395,13 +504,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -413,13 +522,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -429,6 +538,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 13
+    },
+    {
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
     }
    ]
   },
@@ -483,15 +601,6 @@
      "players": 10
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -501,7 +610,16 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 39
+    },
+    {
+     "id": 1557958,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -510,7 +628,7 @@
      "players": 7
     },
     {
-     "id": 1557958,
+     "id": 1558060,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -571,15 +689,6 @@
      "players": 10
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -589,7 +698,16 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 39
+    },
+    {
+     "id": 1557958,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -598,7 +716,7 @@
      "players": 7
     },
     {
-     "id": 1557958,
+     "id": 1558060,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -650,15 +768,6 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -668,13 +777,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -686,13 +795,22 @@
      "players": 7
     },
     {
-     "id": 1557959,
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1558068,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 13
     }
    ]
   },
@@ -738,15 +856,6 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -756,13 +865,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -774,13 +883,22 @@
      "players": 7
     },
     {
-     "id": 1557959,
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1558068,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 13
     }
    ]
   },
@@ -799,15 +917,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 12
-    },
-    {
      "id": 1558068,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
@@ -817,13 +926,13 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 12
     },
     {
      "id": 1557961,
@@ -835,13 +944,13 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "id": 1558075,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 39
+     "players": 4
     },
     {
      "id": 1558036,
@@ -853,7 +962,16 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 39
+    },
+    {
+     "id": 1557958,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -862,7 +980,7 @@
      "players": 7
     },
     {
-     "id": 1557958,
+     "id": 1558060,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -887,15 +1005,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 12
-    },
-    {
      "id": 1558068,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
@@ -905,13 +1014,13 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 12
     },
     {
      "id": 1557961,
@@ -923,13 +1032,13 @@
      "players": 4
     },
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "id": 1558075,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 39
+     "players": 4
     },
     {
      "id": 1558036,
@@ -941,7 +1050,16 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 39
+    },
+    {
+     "id": 1557958,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -950,7 +1068,7 @@
      "players": 7
     },
     {
-     "id": 1557958,
+     "id": 1558060,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -975,15 +1093,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -993,13 +1102,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -1011,13 +1120,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -1029,7 +1138,16 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1557961,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -1038,7 +1156,7 @@
      "players": 4
     },
     {
-     "id": 1557961,
+     "id": 1558075,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -1063,15 +1181,6 @@
    "date": "2026-12-05",
    "cr": [
     {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1081,13 +1190,13 @@
      "players": 39
     },
     {
-     "id": 1558060,
+     "id": 1557973,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 39
     },
     {
      "id": 1557958,
@@ -1099,13 +1208,13 @@
      "players": 7
     },
     {
-     "id": 1557959,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "id": 1558060,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 7
     },
     {
      "id": 1558068,
@@ -1117,7 +1226,16 @@
      "players": 13
     },
     {
-     "id": 1558075,
+     "id": 1557959,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1557961,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -1126,7 +1244,7 @@
      "players": 4
     },
     {
-     "id": 1557961,
+     "id": 1558075,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU14",
      "from": "2026-12-05",
      "to": "2026-12-06",
@@ -2267,414 +2385,6 @@
    ]
   },
   {
-   "id": "duzce-460",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2020 Doğumlu Kız",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
-   "id": "duzce-461",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2020 Doğumlu Erkek",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
-   "id": "duzce-462",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2019 Doğumlu KIZ",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
-   "id": "duzce-463",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2019 Doğumlu ERKEK",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
-   "id": "duzce-464",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2018 Doğumlu KIZ",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2018,
-   "birth_year_max": 2018,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
-   "id": "duzce-465",
-   "province": "duzce",
-   "province_name": "Düzce",
-   "title": "2018 Doğumlu ERKEK",
-   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
-   "birth_year_min": 2018,
-   "birth_year_max": 2018,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557314,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 27
-    },
-    {
-     "id": 1557315,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
-     "id": 1557316,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    },
-    {
-     "id": 1557317,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 22
-    },
-    {
-     "id": 1557318,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1557319,
-     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 30
-    }
-   ]
-  },
-  {
    "id": "elazig-429",
    "province": "elazig",
    "province_name": "Elazığ",
@@ -2800,6 +2510,274 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 96
+    }
+   ]
+  },
+  {
+   "id": "isparta-363",
+   "province": "isparta",
+   "province_name": "Isparta",
+   "title": "Isparta Emektarlar İl Birinciliği Satranç Turnuvası 2026",
+   "event": "ISPARTA EMEKTARLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2026",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558374,
+     "name": "Isparta Emektarlar İl Birinciliği Satranç Turnuvas",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1558371,
+     "name": "Isparta Gençler İl Birinciliği Satranç Turnuvası",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    }
+   ]
+  },
+  {
+   "id": "isparta-364",
+   "province": "isparta",
+   "province_name": "Isparta",
+   "title": "Isparta Gençler İl Birinciliği Satranç Turnuvası 2026",
+   "event": "ISPARTA GENÇLER İL BİRİNCİLİĞİ SATRANÇ TURNUVASI 2026",
+   "birth_year_min": 2007,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558371,
+     "name": "Isparta Gençler İl Birinciliği Satranç Turnuvası",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1558374,
+     "name": "Isparta Emektarlar İl Birinciliği Satranç Turnuvas",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "izmir-2248",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI A KATEGORİSİ [2012 VE ÖNCESİ DOĞUMLU SPORCULAR ]",
+   "event": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558291,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1558290,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1558289,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1558287,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 47
+    }
+   ]
+  },
+  {
+   "id": "izmir-2249",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ [2014-2013 DOĞUMLU SPORCULAR]",
+   "event": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558291,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1558290,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1558289,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1558287,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 47
+    }
+   ]
+  },
+  {
+   "id": "izmir-2250",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI 12 YAŞ VE ALTI KATEGORİSİ [2016-2015 DOĞUMLU SPORCULAR]",
+   "event": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558291,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1558290,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1558289,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1558287,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 47
+    }
+   ]
+  },
+  {
+   "id": "izmir-2251",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ [2020-2017 DOĞUMLU SPORCULAR]",
+   "event": "KONAK ROTARY KULÜBÜ GELENEKSEL 10. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558291,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1558290,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1558289,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
+    },
+    {
+     "id": 1558287,
+     "name": "KONAK ROTARY KULUBÜ GELENEKSEL 10. HIZLI SATRANÇ T",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 47
     }
    ]
   },
@@ -3822,6 +3800,334 @@
    ]
   },
   {
+   "id": "kars-466",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "13 Yaş Kategorisi (2014 Doğumlu Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-467",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "13 Yaş Kız Kategorisi (2014 Doğumlu Kız Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-468",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "14 Yaş Kategorisi (2013 Doğumlu Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-470",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "15 Yaş Kategorisi (2012 Doğumlu Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-471",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "15 Yaş Kız Kategorisi (2012 Doğumlu Kız Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-473",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "16 Yaş Kız Kategorisi (2011 Doğumlu Kız Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-474",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "17 Yaş Kategorisi (2010 Doğumlu Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "kars-475",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "17 Yaş Kız Kategorisi (2010 Doğumlu Kız Sporcular)",
+   "event": "YILDIZLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558384,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2010",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1558381,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2012",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1558376,
+     "name": "YILDIZLAR (13-18) SATRANÇ KARS İL BİRİNCİLİĞİ2014",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
    "id": "kocaeli-798",
    "province": "kocaeli",
    "province_name": "Kocaeli",
@@ -4194,25 +4500,27 @@
    ]
   },
   {
-   "id": "kutahya-591",
-   "province": "kutahya",
-   "province_name": "Kütahya",
-   "title": "KÜTAHYA YILDIRIM İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
-   "event": "KÜTAHYA YILDIRIM İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "id": "kocaeli-806",
+   "province": "kocaeli",
+   "province_name": "Kocaeli",
+   "title": "TÜRKİYE KUPASI SATRANÇ KOCAELİ İL BİRİNCİLİĞİ",
+   "event": "TÜRKİYE KUPASI SATRANÇ KOCAELİ İL BİRİNCİLİĞİ",
    "birth_year_min": null,
    "birth_year_max": null,
    "gender": "open",
-   "flags": [],
-   "date": "2026-10-30",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-05",
    "cr": [
     {
-     "id": 1531574,
-     "name": "KÜTAHYA YILDIRIM SATRANÇ İL BİRİNCİNCİĞİAÇIK KATEG",
-     "from": "2026-10-31",
-     "to": "2026-10-31",
-     "tempo": "blitz",
-     "rounds": 9,
-     "players": 30
+     "id": 1558412,
+     "name": "TÜRKİYE KUPASI SATRANÇ KOCAELİ İL BİRİNCİLİĞİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 198
     }
    ]
   },
@@ -4828,92 +5136,6 @@
    ]
   },
   {
-   "id": "mus-153",
-   "province": "mus",
-   "province_name": "Muş",
-   "title": "MUŞ 29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI",
-   "event": "MUŞ 29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-10-30",
-   "cr": [
-    {
-     "id": 1531333,
-     "name": "MUŞ-29 Ekim Cumhuriyet Bayramı Hızlı Satranç Turnu",
-     "from": "2026-10-31",
-     "to": "2026-10-31",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 30
-    },
-    {
-     "id": 1531339,
-     "name": "MUŞ-29 Ekim Cumhuriyet Bayramı Hızlı Satranç Turnu",
-     "from": "2026-10-31",
-     "to": "2026-10-31",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1537430,
-     "name": "Birinci Muş Satranç ŞenliğiU 10",
-     "from": "2026-11-08",
-     "to": "2026-11-08",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 16
-    },
-    {
-     "id": 1537431,
-     "name": "Birinci Muş Satranç ŞenliğiU 14",
-     "from": "2026-11-08",
-     "to": "2026-11-08",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1537429,
-     "name": "Birinci Muş Satranç ŞenliğiU 8",
-     "from": "2026-11-08",
-     "to": "2026-11-08",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1531254,
-     "name": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI14 YAŞ",
-     "from": "2026-10-30",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1531255,
-     "name": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI8 YAŞ",
-     "from": "2026-10-30",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1531253,
-     "name": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASIAÇIK K",
-     "from": "2026-10-30",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    }
-   ]
-  },
-  {
    "id": "mus-154",
    "province": "mus",
    "province_name": "Muş",
@@ -5000,81 +5222,134 @@
    ]
   },
   {
-   "id": "samsun-862",
+   "id": "samsun-863",
    "province": "samsun",
    "province_name": "Samsun",
-   "title": "2026-2027 SAMSUN YILDIZLAR (13-18 YAŞ) SATRANÇ İL BİRİNCİLİĞİ",
-   "event": "SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
+   "title": "2026-2027 SAMSUN KÜÇÜKLER(10-11-12 YAŞ)İL BİRİNCİLİĞİ(2017-2016-2015)",
+   "event": "SAMSUN KÜÇÜKLER İL BİRİNCİLİĞİ( -2015)",
+   "birth_year_min": 2016,
+   "birth_year_max": 2017,
    "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-28",
+   "flags": [],
+   "date": "2026-12-05",
    "cr": [
     {
-     "id": 1553057,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1553092,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1553099,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
-    },
-    {
-     "id": 1553124,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1553123,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
+     "id": 1558612,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 0
     },
     {
-     "id": 1553116,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
+     "id": 1558613,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 7,
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "siirt-108",
+   "province": "siirt",
+   "province_name": "Siirt",
+   "title": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+   "event": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-05",
+   "cr": [
+    {
+     "id": 1558317,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1558318,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
      "players": 7
     },
     {
-     "id": 1553112,
-     "name": "2026-2027 SAMSUN YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ1",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
+     "id": 1558319,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
      "rounds": 0,
-     "players": 5
+     "players": 6
+    },
+    {
+     "id": 1558316,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASIAÇIK KATEG",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
+    }
+   ]
+  },
+  {
+   "id": "siirt-109",
+   "province": "siirt",
+   "province_name": "Siirt",
+   "title": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI",
+   "event": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558317,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1558318,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1558319,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1558316,
+     "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASIAÇIK KATEG",
+     "from": "2026-12-05",
+     "to": "2026-12-05",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 30
     }
    ]
   },
@@ -5097,7 +5372,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 31
     },
     {
      "id": 1556494,
@@ -5106,7 +5381,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 32
     },
     {
      "id": 1556495,
@@ -5115,7 +5390,43 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1558305,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 0
+    },
+    {
+     "id": 1558313,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 45
+    },
+    {
+     "id": 1558314,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1558302,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI8YAŞ V",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
     },
     {
      "id": 1558219,
@@ -5125,42 +5436,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 14
-    },
-    {
-     "id": 1558222,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1558224,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 18
-    },
-    {
-     "id": 1558226,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1558229,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
     }
    ]
   },
@@ -5239,7 +5514,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 31
     },
     {
      "id": 1556494,
@@ -5248,7 +5523,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 32
     }
    ]
   },
@@ -5327,7 +5602,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 31
     },
     {
      "id": 1556494,
@@ -5336,7 +5611,7 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 32
     }
    ]
   },
@@ -5677,6 +5952,74 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 19
+    },
+    {
+     "id": 1558305,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1558313,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 45
+    },
+    {
+     "id": 1558314,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1558302,
+     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI8YAŞ V",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    }
+   ]
+  },
+  {
+   "id": "burdur-387",
+   "province": "burdur",
+   "province_name": "Burdur",
+   "title": "HIZLI SATRANÇ BURDUR İL BİRNİCLİĞİ",
+   "event": "HIZLI SATRANÇ BURDUR İL BİRNİCLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-03",
+   "cr": [
+    {
+     "id": 1552035,
+     "name": "YURTLİG BURDUR İL SEÇMELERİ HIZLI SATRANÇ TAKIM TU",
+     "from": "2026-12-01",
+     "to": "2026-12-01",
+     "tempo": "rapid",
+     "rounds": 6,
+     "players": 8
+    },
+    {
+     "id": 1552034,
+     "name": "YURTLİG BURDUR İL SEÇMELERİ HIZLI SATRANÇ TAKIM TU",
+     "from": "2026-12-01",
+     "to": "2026-12-01",
+     "tempo": "rapid",
+     "rounds": 6,
+     "players": 6
     }
    ]
   }
