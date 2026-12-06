@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:37:55+03:00",
+ "generated_at": "2026-12-06T06:53:15+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -432,6 +432,15 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -439,15 +448,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -500,7 +500,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -520,6 +520,15 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -527,15 +536,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -588,7 +588,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -613,7 +613,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 21
     },
     {
@@ -623,7 +623,16 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 2
+    },
+    {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
     },
     {
      "id": 1558036,
@@ -633,15 +642,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -701,7 +701,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 21
     },
     {
@@ -711,7 +711,16 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 2
+    },
+    {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
     },
     {
      "id": 1558036,
@@ -721,15 +730,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -789,7 +789,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 20
     },
     {
@@ -816,8 +816,17 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
+    },
+    {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
     },
     {
      "id": 1558036,
@@ -827,15 +836,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -877,7 +877,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 20
     },
     {
@@ -904,8 +904,17 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
+    },
+    {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
     },
     {
      "id": 1558036,
@@ -915,15 +924,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -965,7 +965,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     },
     {
@@ -987,6 +987,15 @@
      "players": 4
     },
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -994,15 +1003,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1053,7 +1053,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     },
     {
@@ -1075,6 +1075,15 @@
      "players": 4
     },
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1082,15 +1091,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1163,6 +1163,15 @@
      "players": 3
     },
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1170,15 +1179,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1204,7 +1204,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -1251,6 +1251,15 @@
      "players": 3
     },
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1258,15 +1267,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1292,7 +1292,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -1312,6 +1312,15 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1319,15 +1328,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1380,7 +1380,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -1400,6 +1400,15 @@
    "date": "2026-12-05",
    "cr": [
     {
+     "id": 1557973,
+     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 32
+    },
+    {
      "id": 1558036,
      "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
      "from": "2026-12-05",
@@ -1407,15 +1416,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 39
-    },
-    {
-     "id": 1557973,
-     "name": "YILDIZLAR (13-18) SATRANÇ ANKARA İL BİRİNCİLİĞİU13",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 32
     },
     {
      "id": 1557958,
@@ -1468,7 +1468,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 26
     }
    ]
@@ -6099,7 +6099,7 @@
      "from": "2026-12-05",
      "to": "2026-12-06",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 140
     }
    ]
@@ -9100,92 +9100,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 56
-    }
-   ]
-  },
-  {
-   "id": "yozgat-134",
-   "province": "yozgat",
-   "province_name": "Yozgat",
-   "title": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI(31 Ekim-1 Kasım 2026)",
-   "event": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-10-31",
-   "cr": [
-    {
-     "id": 1548091,
-     "name": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI 10 YA",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1548090,
-     "name": "29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUVASI AÇIK",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 19
-    },
-    {
-     "id": 1530405,
-     "name": "DATÇA 29 EKİM CUMHURİYET BAYRAMI ELO SATRANÇ TURNU",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1530408,
-     "name": "DATÇA 29 EKİM CUMHURİYET BAYRAMI ELO SATRANÇ TURNU",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1530379,
-     "name": "DATÇA 29 EKİM CUMHURİYET BAYRAMI ELO SATRANÇ TURNU",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1530403,
-     "name": "DATÇA 29 EKİM CUMHURİYET BAYRAMI ELO SATRANÇ TURNU",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1531691,
-     "name": "ELBİSTAN 29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUV",
-     "from": "2026-10-31",
-     "to": "2026-11-01",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1531690,
-     "name": "ELBİSTAN 29 EKİM CUMHURİYET BAYRAMI SATRANÇ TURNUV",
-     "from": "2026-10-31",
-     "to": "2026-10-31",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 23
     }
    ]
   },
