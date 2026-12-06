@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:53:15+03:00",
+ "generated_at": "2026-12-06T09:56:57+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -2645,6 +2645,31 @@
    ]
   },
   {
+   "id": "cankiri-139",
+   "province": "cankiri",
+   "province_name": "Çankırı",
+   "title": "YIİLDIZLAR ( 13 - 18 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
+   "event": "YIİLDIZLAR ( 13 - 18 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-03",
+   "cr": [
+    {
+     "id": 1559974,
+     "name": "YILDIZLAR SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 13-16 YAŞ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    }
+   ]
+  },
+  {
    "id": "corum-287",
    "province": "corum",
    "province_name": "Çorum",
@@ -3068,7 +3093,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 31
     },
     {
@@ -3077,7 +3102,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 37
     },
     {
@@ -3086,7 +3111,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 30
     },
     {
@@ -3095,7 +3120,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 47
     }
    ]
@@ -3118,7 +3143,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 31
     },
     {
@@ -3127,7 +3152,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 37
     },
     {
@@ -3136,7 +3161,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 30
     },
     {
@@ -3145,7 +3170,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 47
     }
    ]
@@ -3168,7 +3193,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 31
     },
     {
@@ -3177,7 +3202,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 37
     },
     {
@@ -3186,7 +3211,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 30
     },
     {
@@ -3195,7 +3220,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 47
     }
    ]
@@ -3218,7 +3243,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 31
     },
     {
@@ -3227,7 +3252,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 37
     },
     {
@@ -3236,7 +3261,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 30
     },
     {
@@ -3245,7 +3270,7 @@
      "from": "2026-12-06",
      "to": "2026-12-06",
      "tempo": "rapid",
-     "rounds": 0,
+     "rounds": 1,
      "players": 47
     }
    ]
@@ -8616,6 +8641,42 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 29
+    },
+    {
+     "id": 1559952,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1559959,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1559953,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI8 YAŞ K",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1559946,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASIAÇIK KA",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 20
     }
    ]
   },
@@ -8631,6 +8692,42 @@
    "flags": [],
    "date": "2026-12-06",
    "cr": [
+    {
+     "id": 1559952,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1559959,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1559953,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASI8 YAŞ K",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1559946,
+     "name": "SİİRT ARALIK AYI YILDIRIM SATRANÇ TURNUVASIAÇIK KA",
+     "from": "2026-12-06",
+     "to": "2026-12-06",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 20
+    },
     {
      "id": 1558317,
      "name": "SİİRT ARALIK AYI HIZLI SATRANÇ TURNUVASI",
