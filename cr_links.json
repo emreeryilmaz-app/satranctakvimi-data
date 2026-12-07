@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:58:37+03:00",
+ "generated_at": "2026-12-07T10:11:25+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -5437,178 +5437,6 @@
    ]
   },
   {
-   "id": "mersin-1049",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Silifke 07-12 Yaş Aralığı (2020-2015 yıllarında doğan sporcular)",
-   "event": "SİLİFKE",
-   "birth_year_min": 2015,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557082,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ10",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 21
-    },
-    {
-     "id": 1557091,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ11",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
-    },
-    {
-     "id": 1557085,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ12",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1557013,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ7",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1557078,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ8",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1557079,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ8",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1557080,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ9",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1557081,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ9",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    }
-   ]
-  },
-  {
-   "id": "mersin-1050",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Silifke 07-12 Yaş Aralığı (2020-2015 yıllarında doğan kız sporcular)",
-   "event": "SİLİFKE",
-   "birth_year_min": 2015,
-   "birth_year_max": 2020,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1557082,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ10",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 21
-    },
-    {
-     "id": 1557091,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ11",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
-    },
-    {
-     "id": 1557085,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ12",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1557013,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ7",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1557078,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ8",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1557079,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ8",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1557080,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ9",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1557081,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİLİFKE İLÇE BİRİNCİLİĞİ9",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    }
-   ]
-  },
-  {
    "id": "mus-154",
    "province": "mus",
    "province_name": "Muş",
@@ -5863,6 +5691,76 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "samsun-866",
+   "province": "samsun",
+   "province_name": "Samsun",
+   "title": "2026-2027 KÜÇÜKLER (7-8-9 YAŞ) SAMSUN İL BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER SAMSUN İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558612,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 36
+    },
+    {
+     "id": 1558613,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 7,
+     "players": 8
+    },
+    {
+     "id": 1558619,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 26
+    },
+    {
+     "id": 1558621,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 11
+    },
+    {
+     "id": 1558622,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 22
+    },
+    {
+     "id": 1558623,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
     }
    ]
   },
@@ -6325,76 +6223,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 34
-    }
-   ]
-  },
-  {
-   "id": "samsun-866",
-   "province": "samsun",
-   "province_name": "Samsun",
-   "title": "2026-2027 KÜÇÜKLER (7-8-9 YAŞ) SAMSUN İL BİRİNCİLİĞİ",
-   "event": "KÜÇÜKLER SAMSUN İL BİRİNCİLİĞİ",
-   "birth_year_min": 2018,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-06",
-   "cr": [
-    {
-     "id": 1558612,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1558613,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1558619,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1558621,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1558622,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1558623,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
     }
    ]
   }
