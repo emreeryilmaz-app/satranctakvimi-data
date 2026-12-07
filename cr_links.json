@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:35:07+03:00",
+ "generated_at": "2026-12-07T06:58:37+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -822,58 +822,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 24
-    }
-   ]
-  },
-  {
-   "id": "batman-329",
-   "province": "batman",
-   "province_name": "Batman",
-   "title": "BATMAN KASIM AYI ELO SATRANÇ TURNUVASI",
-   "event": "BATMAN KASIM AYI ELO SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "all_ages"
-   ],
-   "date": "2026-11-28",
-   "cr": [
-    {
-     "id": 1551444,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASI08 YAŞ VE ALTI SPOR",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1551446,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASI10 YAŞ VE ALTI SPOR",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1551449,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASIA KATEGORİSİ",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1551451,
-     "name": "KASIM AYI ELO SATRANÇ TURNUVASIB KATEGORİSİ",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
     }
    ]
   },
@@ -5919,74 +5867,6 @@
    ]
   },
   {
-   "id": "samsun-863",
-   "province": "samsun",
-   "province_name": "Samsun",
-   "title": "2026-2027 SAMSUN KÜÇÜKLER(10-11-12 YAŞ)İL BİRİNCİLİĞİ(2017-2016-2015)",
-   "event": "SAMSUN KÜÇÜKLER İL BİRİNCİLİĞİ( -2015)",
-   "birth_year_min": 2016,
-   "birth_year_max": 2017,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1558612,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1558613,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1558619,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1558621,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1558622,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1558623,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    }
-   ]
-  },
-  {
    "id": "siirt-108",
    "province": "siirt",
    "province_name": "Siirt",
@@ -6155,268 +6035,6 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 5
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1086",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI (AÇIK)",
-   "event": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI (AÇIK)",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1556492,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 29
-    },
-    {
-     "id": 1556494,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 24
-    },
-    {
-     "id": 1556495,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASIAÇIK KATEGO",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1558305,
-     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1558313,
-     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1558314,
-     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI14 YAŞ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1558302,
-     "name": "RİZE DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI8 YAŞ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 34
-    },
-    {
-     "id": 1558219,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1087",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "YILDIZLAR 13-18 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (GENEL)",
-   "event": "YILDIZLAR SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1558219,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1558222,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1558224,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1558226,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1558229,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1558824,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
-     "id": 1556492,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 29
-    },
-    {
-     "id": 1556494,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 24
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1093",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "YILDIZLAR 13-18 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (KIZ)",
-   "event": "YILDIZLAR SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
-   "gender": "female",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-05",
-   "cr": [
-    {
-     "id": 1558219,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1558222,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1558224,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 18
-    },
-    {
-     "id": 1558226,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1558229,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1558824,
-     "name": "YILDIZLAR13-18 YAŞ TEKİRDAĞ SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
-     "id": 1556492,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI 8 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 29
-    },
-    {
-     "id": 1556494,
-     "name": "DÜNYA ENGELLİLER GÜNÜ SATRANÇ TURNUVASI10 YAŞ VE A",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 24
     }
    ]
   },
@@ -6707,6 +6325,76 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 34
+    }
+   ]
+  },
+  {
+   "id": "samsun-866",
+   "province": "samsun",
+   "province_name": "Samsun",
+   "title": "2026-2027 KÜÇÜKLER (7-8-9 YAŞ) SAMSUN İL BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER SAMSUN İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-06",
+   "cr": [
+    {
+     "id": 1558612,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 36
+    },
+    {
+     "id": 1558613,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 7,
+     "players": 8
+    },
+    {
+     "id": 1558619,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 26
+    },
+    {
+     "id": 1558621,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 11
+    },
+    {
+     "id": 1558622,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 22
+    },
+    {
+     "id": 1558623,
+     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
     }
    ]
   }

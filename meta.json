@@ -1,40 +1,32 @@
 {
- "generated_at": "2026-12-06T21:34:01+03:00",
- "duration_s": 73.0,
- "provinces_scraped": 69,
- "records_total": 965,
- "listed": 516,
- "open": 323,
- "new_this_run": 10,
+ "generated_at": "2026-12-07T06:55:32+03:00",
+ "duration_s": 202.7,
+ "provinces_scraped": 68,
+ "records_total": 966,
+ "listed": 512,
+ "open": 327,
+ "new_this_run": 1,
  "new_ids": [
-  "gaziantep-691",
-  "gaziantep-690",
-  "gaziantep-689",
-  "gaziantep-688",
-  "kirsehir-256",
-  "kirsehir-255",
-  "kirsehir-254",
-  "kirsehir-253",
-  "kirsehir-252",
-  "kirsehir-251"
+  "samsun-866"
  ],
- "cr_linked": 103,
+ "cr_linked": 99,
  "cr_index": {
-  "window": 1460,
-  "indexed": 1319,
-  "fetched": 11,
+  "window": 1451,
+  "indexed": 1300,
+  "fetched": 328,
   "failed": 0,
   "pending": 0,
-  "keys": 39393
+  "keys": 38712
  },
  "errors": [
-  "elazig: liste boş geldi (57942 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "erzurum: liste boş geldi (52138 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 3 kayıt korundu",
-  "karabuk: liste boş geldi (23449 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "kars: liste boş geldi (24651 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 8 kayıt korundu",
+  "elazig: liste boş geldi (58146 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "erzurum: liste boş geldi (52479 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 3 kayıt korundu",
+  "karabuk: liste boş geldi (23453 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
+  "kars: liste boş geldi (26778 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 8 kayıt korundu",
   "kilis: liste boş geldi (26577 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 12 kayıt korundu",
-  "kocaeli: liste boş geldi (110044 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu",
-  "sinop: liste boş geldi (24332 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 24 kayıt korundu",
+  "kocaeli: liste boş geldi (115233 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 9 kayıt korundu",
+  "sinop: liste boş geldi (24409 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 24 kayıt korundu",
+  "trabzon: liste boş geldi (33860 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 6 kayıt korundu",
   "mersin: https://mersin.tsf.org.tr: 403 (site istekleri reddediyor; sonraki taramada denenecek)"
  ]
 }
