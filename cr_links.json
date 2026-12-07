@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:54:39+03:00",
+ "generated_at": "2026-12-07T19:06:23+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -910,6 +910,49 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 3
+    }
+   ]
+  },
+  {
+   "id": "bingol-43",
+   "province": "bingol",
+   "province_name": "Bingöl",
+   "title": "YILDIZLAR BİNGÖL SATRANÇ İL BİRİNCİLİĞİ (13-18 YAŞ)",
+   "event": "YILDIZLAR BİNGÖL SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-11-18",
+   "cr": [
+    {
+     "id": 1547288,
+     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 10
+    },
+    {
+     "id": 1547274,
+     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 4
+    },
+    {
+     "id": 1547283,
+     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 20
     }
    ]
   },
@@ -4716,49 +4759,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 34
-    }
-   ]
-  },
-  {
-   "id": "bingol-43",
-   "province": "bingol",
-   "province_name": "Bingöl",
-   "title": "YILDIZLAR BİNGÖL SATRANÇ İL BİRİNCİLİĞİ (13-18 YAŞ)",
-   "event": "YILDIZLAR BİNGÖL SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-11-18",
-   "cr": [
-    {
-     "id": 1547288,
-     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1547274,
-     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
-     "id": 1547283,
-     "name": "BİNGÖL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
     }
    ]
   }
