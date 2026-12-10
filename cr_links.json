@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:32:20+03:00",
+ "generated_at": "2026-12-10T22:06:30+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -1140,6 +1140,211 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 10
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1118",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI 7 YAŞ KATEGORİSİ (2020 DOĞUMLU SPORCULAR)",
+   "event": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562737,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562739,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 42
+    },
+    {
+     "id": 1562736,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1119",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI 8 YAŞ KATEGORİSİ (2019 DOĞUMLU SPORCULAR)",
+   "event": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562737,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562739,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 42
+    },
+    {
+     "id": 1562736,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1121",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 8 YAŞ VE ALTI KATEGORİSİ (2020-2019 DOĞUMLU SPORCULAR)",
+   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-13",
+   "cr": [
+    {
+     "id": 1562737,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562739,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 42
+    },
+    {
+     "id": 1562736,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1122",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ (2018-2017 DOĞUMLU SPORCULAR)",
+   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-13",
+   "cr": [
+    {
+     "id": 1562737,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562739,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 42
+    },
+    {
+     "id": 1562736,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1123",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ (2016-2013 YILLARINDA VE ARASINDA DOĞAN SPORCULAR)",
+   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-13",
+   "cr": [
+    {
+     "id": 1562737,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562739,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 42
+    },
+    {
+     "id": 1562736,
+     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
     }
    ]
   },
