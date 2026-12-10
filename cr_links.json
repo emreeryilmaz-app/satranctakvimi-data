@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:26:44+03:00",
+ "generated_at": "2026-12-10T19:32:20+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -413,6 +413,732 @@
      "to": "2026-12-06",
      "tempo": "classical",
      "rounds": 5,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "ankara-1293",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği - 12 Yaş Kız Kategorisi",
+   "event": "TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI ANKARA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562590,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 80
+    },
+    {
+     "id": 1562592,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1562593,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 51
+    },
+    {
+     "id": 1562595,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "ankara-1294",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği - 12 Yaş Genel Kategorisi",
+   "event": "TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI ANKARA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562590,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 80
+    },
+    {
+     "id": 1562592,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1562593,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 51
+    },
+    {
+     "id": 1562595,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "ankara-1295",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği - 11 Yaş Kız Kategorisi",
+   "event": "TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI ANKARA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562590,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 80
+    },
+    {
+     "id": 1562592,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1562593,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 51
+    },
+    {
+     "id": 1562595,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "ankara-1296",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Birinciliği - 11 Yaş Genel Kategorisi",
+   "event": "TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI ANKARA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562590,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 80
+    },
+    {
+     "id": 1562592,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1562593,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 51
+    },
+    {
+     "id": 1562595,
+     "name": "Türkiye Küçükler Satranç Şampiyonası Ankara İl Bir",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "antalya-870",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "2026 MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI GENEL KATEGORİ",
+   "event": "2026 MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "antalya-871",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "2026 MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI KIZ KATEGORİSİ",
+   "event": "2026 MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "antalya-873",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ SATRANÇ TURNUVASI",
+   "event": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "antalya-877",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASI",
+   "event": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "antalya-878",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "2026 EMEKTARLAR SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
+   "event": "2026 EMEKTARLAR SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
+   "id": "antalya-880",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ SATRANÇ TURNUVASI YEDEK KAYIT",
+   "event": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ SATRANÇ TURNUVASI KAYIT",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562654,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 60
+    },
+    {
+     "id": 1562655,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562671,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562674,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562675,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562676,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562677,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 23
+    },
+    {
+     "id": 1562679,
+     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 10
     }
    ]
