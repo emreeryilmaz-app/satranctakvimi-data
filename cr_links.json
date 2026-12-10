@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:34:54+03:00",
+ "generated_at": "2026-12-10T16:26:44+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -812,6 +812,135 @@
      "tempo": "rapid",
      "rounds": 6,
      "players": 6
+    }
+   ]
+  },
+  {
+   "id": "bursa-706",
+   "province": "bursa",
+   "province_name": "Bursa",
+   "title": "İNEGÖL AVM HIZLI SATRANÇ TURNUVASI",
+   "event": "İNEGÖL AVM HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562533,
+     "name": "İNEGÖL AVM HIZLI SATRANÇ TURNUVASI10 YAŞ VE ALTI K",
+     "from": "2026-12-12",
+     "to": "2026-12-12",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 64
+    },
+    {
+     "id": 1562537,
+     "name": "İNEGÖL AVM HIZLI SATRANÇ TURNUVASI14 YAŞ VE ALTI K",
+     "from": "2026-12-12",
+     "to": "2026-12-12",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 58
+    },
+    {
+     "id": 1562538,
+     "name": "İNEGÖL AVM HIZLI SATRANÇ TURNUVASIAÇIK KATEGORİ",
+     "from": "2026-12-12",
+     "to": "2026-12-12",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 46
+    },
+    {
+     "id": 1562467,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 52
+    },
+    {
+     "id": 1562472,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562475,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    },
+    {
+     "id": 1562478,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "bursa-707",
+   "province": "bursa",
+   "province_name": "Bursa",
+   "title": "2026-2027 KÜÇÜKLER 7-8 YAŞ SATRANÇ BURSA İL BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER SATRANÇ BURSA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562467,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 52
+    },
+    {
+     "id": 1562472,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1562475,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    },
+    {
+     "id": 1562478,
+     "name": "Küçükler 7-8 Yaş Satranç Bursa İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
     }
    ]
   },
