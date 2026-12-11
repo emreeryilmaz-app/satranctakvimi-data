@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:31:39+03:00",
+ "generated_at": "2026-12-11T10:31:10+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -2188,6 +2188,76 @@
    ]
   },
   {
+   "id": "batman-332",
+   "province": "batman",
+   "province_name": "Batman",
+   "title": "BATMAN KÜÇÜKLER İL BİRİNCİLİĞİ SATRANÇ TURNUVASI(07 - 09 YAŞ KATEGORİLERİ)",
+   "event": "BATMAN KÜÇÜKLER İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-10",
+   "cr": [
+    {
+     "id": 1562852,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 13
+    },
+    {
+     "id": 1562853,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1562854,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1562855,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1562856,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1562857,
+     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    }
+   ]
+  },
+  {
    "id": "bilecik-243",
    "province": "bilecik",
    "province_name": "Bilecik",
@@ -3962,6 +4032,178 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 43
+    }
+   ]
+  },
+  {
+   "id": "mersin-1051",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mut 07-12 Yaş Aralığı (2020-2015 yıllarında doğan kız sporcular)",
+   "event": "2026 YILI TÜRKİYE KÜÇÜKLER VE YILDIZLAR TAKIM İL YARIŞMALARI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-10",
+   "cr": [
+    {
+     "id": 1563082,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1563104,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563105,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1563106,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563107,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563074,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1563076,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563078,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    }
+   ]
+  },
+  {
+   "id": "mersin-1052",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mut 07-12 Yaş Aralığı (2020-2015 yıllarında doğan sporcular)",
+   "event": "2026 YILI TÜRKİYE KÜÇÜKLER VE YILDIZLAR TAKIM İL YARIŞMALARI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-10",
+   "cr": [
+    {
+     "id": 1563082,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1563104,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ10 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563105,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1563106,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ11 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563107,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ12 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563074,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1563076,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563078,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ MUT İLÇE BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
     }
    ]
   },
