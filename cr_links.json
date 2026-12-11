@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:31:10+03:00",
+ "generated_at": "2026-12-11T13:33:37+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -4054,7 +4054,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 9
+     "players": 10
     },
     {
      "id": 1563104,
@@ -4072,7 +4072,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 11
+     "players": 12
     },
     {
      "id": 1563106,
@@ -4108,7 +4108,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 5
+     "players": 6
     },
     {
      "id": 1563078,
@@ -4140,7 +4140,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 9
+     "players": 10
     },
     {
      "id": 1563104,
@@ -4158,7 +4158,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 11
+     "players": 12
     },
     {
      "id": 1563106,
@@ -4194,7 +4194,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 5
+     "players": 6
     },
     {
      "id": 1563078,
