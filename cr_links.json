@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:13:00+03:00",
+ "generated_at": "2026-12-11T19:23:29+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -192,13 +192,13 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1563334,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 10",
+     "id": 1563348,
+     "name": "ADANA KÜÇÜKLER ( 10-12) SATRANÇ İL BİRİNCİLİĞİ 1",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 40
+     "players": 10
     },
     {
      "id": 1563339,
@@ -210,33 +210,6 @@
      "players": 8
     },
     {
-     "id": 1563342,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 11",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
-     "id": 1563343,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 11",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 17
-    },
-    {
-     "id": 1563331,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 26
-    },
-    {
      "id": 1563304,
      "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
      "from": "2026-12-12",
@@ -246,13 +219,40 @@
      "players": 8
     },
     {
-     "id": 1563348,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
+     "id": 1563342,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 39
+    },
+    {
+     "id": 1563343,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563331,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    },
+    {
+     "id": 1563334,
+     "name": "ADANA KÜÇÜKLER ( 10-12YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 41
     }
    ]
   },
@@ -271,13 +271,13 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1563334,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 10",
+     "id": 1563348,
+     "name": "ADANA KÜÇÜKLER ( 10-12) SATRANÇ İL BİRİNCİLİĞİ 1",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 40
+     "players": 10
     },
     {
      "id": 1563339,
@@ -289,33 +289,6 @@
      "players": 8
     },
     {
-     "id": 1563342,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 11",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 39
-    },
-    {
-     "id": 1563343,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 11",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 17
-    },
-    {
-     "id": 1563331,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 26
-    },
-    {
      "id": 1563304,
      "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
      "from": "2026-12-12",
@@ -325,13 +298,40 @@
      "players": 8
     },
     {
-     "id": 1563348,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
+     "id": 1563342,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 39
+    },
+    {
+     "id": 1563343,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563331,
+     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    },
+    {
+     "id": 1563334,
+     "name": "ADANA KÜÇÜKLER ( 10-12YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 41
     }
    ]
   },
@@ -768,7 +768,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 80
+     "players": 81
     },
     {
      "id": 1562592,
@@ -795,7 +795,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 8
     }
    ]
   },
@@ -820,7 +820,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 80
+     "players": 81
     },
     {
      "id": 1562592,
@@ -847,7 +847,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 8
     }
    ]
   },
@@ -872,7 +872,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 80
+     "players": 81
     },
     {
      "id": 1562592,
@@ -899,7 +899,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 8
     }
    ]
   },
@@ -924,7 +924,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 80
+     "players": 81
     },
     {
      "id": 1562592,
@@ -951,7 +951,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 7
+     "players": 8
     }
    ]
   },
@@ -1250,7 +1250,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 38
+     "players": 39
     },
     {
      "id": 1562654,
@@ -1338,7 +1338,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 38
+     "players": 39
     },
     {
      "id": 1562654,
@@ -2945,6 +2945,94 @@
    ]
   },
   {
+   "id": "burdur-388",
+   "province": "burdur",
+   "province_name": "Burdur",
+   "title": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ BUCAK İLÇE BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER SATRANÇ BUCAK İLÇE BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563564,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1563570,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1563574,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1563578,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 13
+    },
+    {
+     "id": 1563581,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563541,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1563547,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1563550,
+     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
    "id": "bursa-706",
    "province": "bursa",
    "province_name": "Bursa",
@@ -3074,31 +3162,6 @@
    ]
   },
   {
-   "id": "cankiri-139",
-   "province": "cankiri",
-   "province_name": "Çankırı",
-   "title": "YIİLDIZLAR ( 13 - 18 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
-   "event": "YIİLDIZLAR ( 13 - 18 ) SATRANÇ ÇANKIRI BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-03",
-   "cr": [
-    {
-     "id": 1559974,
-     "name": "YILDIZLAR SATRANÇ ÇANKIRI İL BİRİNCİLİĞİ 13-16 YAŞ",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    }
-   ]
-  },
-  {
    "id": "corum-287",
    "province": "corum",
    "province_name": "Çorum",
@@ -3183,6 +3246,439 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
+    }
+   ]
+  },
+  {
+   "id": "corum-288",
+   "province": "corum",
+   "province_name": "Çorum",
+   "title": "ÇORUM KADINLAR İL BİRİNCİLİĞİ",
+   "event": "ÇORUM KADINLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "female",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563490,
+     "name": "TÜRKİYE KADINLAR SATRANÇ ÇORUM İL BİRİNCİLİĞİ2020",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2265",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 9 YAŞ KIZ KATEGORİSİ [2018 DOĞUMLU KIZ SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
+    }
+   ]
+  },
+  {
+   "id": "izmir-2266",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 9 YAŞ GENEL KATEGORİ [2018 DOĞUMLU SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
+    }
+   ]
+  },
+  {
+   "id": "izmir-2267",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 8 YAŞ KIZ KATEGORİSİ [2019 DOĞUMLU KIZ SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
+    }
+   ]
+  },
+  {
+   "id": "izmir-2268",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 8 YAŞ GENEL KATEGORİ [2019 DOĞUMLU SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
+    }
+   ]
+  },
+  {
+   "id": "izmir-2269",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 7 YAŞ KIZ KATEGORİSİ [2020 DOĞUMLU KIZ SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
+    }
+   ]
+  },
+  {
+   "id": "izmir-2270",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "2026-2027 KÜÇÜKLER (7-9 YAŞ) İZMİR SATRANÇ İL BİRİNCİLİĞİ 7 YAŞ GENEL KATEGORİ [2020 DOĞUMLU SPORCULAR]",
+   "event": "KÜÇÜKLER İZMİR SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563554,
+     "name": "KÜÇÜKLER (7-9 YAŞ ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1563551,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 65
+    },
+    {
+     "id": 1563552,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ7 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1563553,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ8 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 129
+    },
+    {
+     "id": 1563557,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 111
+    },
+    {
+     "id": 1563575,
+     "name": "KÜÇÜKLER (7-9 YAŞ) SATRANÇ İZMİR İL BİRİNCİLİĞİ9 Y",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 49
     }
    ]
   },
@@ -3345,6 +3841,92 @@
    ]
   },
   {
+   "id": "kirklareli-243",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (13 Yaş Kategorisi 2014 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
    "id": "kirklareli-244",
    "province": "kirklareli",
    "province_name": "Kırklareli",
@@ -3355,6 +3937,866 @@
    "gender": "female",
    "flags": [],
    "date": "2026-12-10",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-245",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (14 Yaş Kategorisi 2013 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-246",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (14 Yaş KIZ Kategorisi 2013 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-247",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (15 Yaş Kategorisi 2012 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-248",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (15 Yaş KIZ Kategorisi 2012 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-249",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (16 Yaş Kategorisi 2011 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-250",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (16 Yaş KIZ Kategorisi 2011 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-251",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (17 Yaş Kategorisi 2010 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-252",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (17 Yaş KIZ Kategorisi 2010 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-253",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (18 Yaş Kategorisi 2009 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1559234,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559238,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559240,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559244,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559245,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559247,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559249,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1559250,
+     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirklareli-254",
+   "province": "kirklareli",
+   "province_name": "Kırklareli",
+   "title": "YILDIZLAR İl Birinciliği (18 Yaş KIZ Kategorisi 2009 Doğumlu Sporcular)",
+   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-11",
    "cr": [
     {
      "id": 1559234,
@@ -4816,7 +6258,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 40
+     "players": 41
     },
     {
      "id": 1562869,
@@ -4904,7 +6346,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 40
+     "players": 41
     },
     {
      "id": 1562869,
