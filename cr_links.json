@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:23:29+03:00",
+ "generated_at": "2026-12-11T22:00:58+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -1140,6 +1140,33 @@
    "date": "2026-12-12",
    "cr": [
     {
+     "id": 1563682,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 68
+    },
+    {
+     "id": 1563680,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 57
+    },
+    {
+     "id": 1563684,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
      "id": 1562654,
      "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
      "from": "2026-12-12",
@@ -1183,33 +1210,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 20
-    },
-    {
-     "id": 1562676,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1562677,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 23
-    },
-    {
-     "id": 1562679,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
     }
    ]
   },
@@ -1232,7 +1232,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 11
+     "players": 12
     },
     {
      "id": 1562845,
@@ -1253,6 +1253,33 @@
      "players": 39
     },
     {
+     "id": 1563682,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 68
+    },
+    {
+     "id": 1563680,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 57
+    },
+    {
+     "id": 1563684,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
      "id": 1562654,
      "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
      "from": "2026-12-12",
@@ -1269,33 +1296,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 11
-    },
-    {
-     "id": 1562671,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 34
-    },
-    {
-     "id": 1562674,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 8
-    },
-    {
-     "id": 1562675,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 20
     }
    ]
   },
@@ -1314,13 +1314,40 @@
    "date": "2026-12-12",
    "cr": [
     {
+     "id": 1563682,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 68
+    },
+    {
+     "id": 1563680,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 57
+    },
+    {
+     "id": 1563684,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
      "id": 1562844,
      "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASI8",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 11
+     "players": 12
     },
     {
      "id": 1562845,
@@ -1357,33 +1384,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 11
-    },
-    {
-     "id": 1562671,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 34
-    },
-    {
-     "id": 1562674,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI10 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 8
-    },
-    {
-     "id": 1562675,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 20
     }
    ]
   },
@@ -1399,6 +1399,33 @@
    "flags": [],
    "date": "2026-12-12",
    "cr": [
+    {
+     "id": 1563682,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 68
+    },
+    {
+     "id": 1563680,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 57
+    },
+    {
+     "id": 1563684,
+     "name": "ANTALYA BAHÇEŞEHİR KOLEJİ PARK ORMAN BATI KAMPÜSÜ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
     {
      "id": 1562654,
      "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
@@ -1443,33 +1470,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 20
-    },
-    {
-     "id": 1562676,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1562677,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 23
-    },
-    {
-     "id": 1562679,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
     }
    ]
   },
@@ -2945,6 +2945,94 @@
    ]
   },
   {
+   "id": "bolu-209",
+   "province": "bolu",
+   "province_name": "Bolu",
+   "title": "Bolu Küçükler ve Yıldızlar İl Birinciliği",
+   "event": "BOLU KÜÇÜKLER VE YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563764,
+     "name": "Bolu Küçükler İl Birinciliği 10 Yaş Genel ve Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563766,
+     "name": "Bolu Küçükler İl Birinciliği 11 Yaş Genel",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563767,
+     "name": "Bolu Küçükler İl Birinciliği 11 Yaş Kızlar",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563773,
+     "name": "Bolu Küçükler İl Birinciliği 12 Yaş Genel",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1563775,
+     "name": "Bolu Küçükler İl Birinciliği 12 Yaş Kızlar",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563752,
+     "name": "Bolu Küçükler İl Birinciliği 7 Yaş Genel",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1563756,
+     "name": "Bolu Küçükler İl Birinciliği 7 Yaş Kızlar",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1563757,
+     "name": "Bolu Küçükler İl Birinciliği 8 Yaş Genel",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    }
+   ]
+  },
+  {
    "id": "burdur-388",
    "province": "burdur",
    "province_name": "Burdur",
@@ -2965,7 +3053,7 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 13
     },
     {
      "id": 1563570,
@@ -3271,6 +3359,360 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    }
+   ]
+  },
+  {
+   "id": "duzce-466",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2017 Doğumlu KIZ",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "duzce-467",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2017 Doğumlu ERKEK",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "duzce-468",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2016 Doğumlu KIZ",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "duzce-469",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2016 Doğumlu ERKEK",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "duzce-470",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2015 Doğumlu KIZ",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "duzce-471",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2015 Doğumlu ERKEK",
+   "event": "2027 TÜRKİYE KÜÇÜKLER SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563670,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1563642,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563651,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563643,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1563689,
+     "name": "2026 TÜRKİYE SATRANÇ ŞAMPİYONASI KÜÇÜKLER DÜZCE İL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
     }
    ]
   },
@@ -3837,6 +4279,214 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 3
+    }
+   ]
+  },
+  {
+   "id": "kayseri-787",
+   "province": "kayseri",
+   "province_name": "Kayseri",
+   "title": "11 Yaş Genel",
+   "event": "2026 KÜÇÜKLER 10- SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563821,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563826,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563824,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563825,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kayseri-788",
+   "province": "kayseri",
+   "province_name": "Kayseri",
+   "title": "11 Yaş Kızlar",
+   "event": "2026 KÜÇÜKLER 10- SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563821,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563826,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563824,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563825,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kayseri-789",
+   "province": "kayseri",
+   "province_name": "Kayseri",
+   "title": "12 Yaş Genel",
+   "event": "2026 KÜÇÜKLER 10- SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563821,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563826,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563824,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563825,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kayseri-790",
+   "province": "kayseri",
+   "province_name": "Kayseri",
+   "title": "12 Yaş Kızlar",
+   "event": "2026 KÜÇÜKLER 10- SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563821,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563826,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563824,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1563825,
+     "name": "2026-2027 KAYSERİ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -4869,6 +5519,522 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 0
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-251",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 7 Yaş Kategorisi-2020 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-252",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 8 Yaş Kategorisi-2019 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-253",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 9 Yaş Kategorisi-2018 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-254",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 10 Yaş Kategorisi-2017 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-255",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 11 Yaş Kategorisi-2016 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "kirsehir-256",
+   "province": "kirsehir",
+   "province_name": "Kırşehir",
+   "title": "Kırşehir Küçükler Satranç İl Birinciliği 12 Yaş Kategorisi-2015 Doğumlu Sporcular (Genel-Kiz)",
+   "event": "KIRŞEHİR KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ - ( -KİZ)",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-11",
+   "cr": [
+    {
+     "id": 1563800,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563802,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563811,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1563803,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563812,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563804,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563814,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563807,
+     "name": "KÜÇÜKLER (07 –12 YAŞ) SATRANÇ KIRŞEHİR İL BİRİNCİL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     }
    ]
   },
@@ -6656,6 +7822,110 @@
    ]
   },
   {
+   "id": "tekirdag-1088",
+   "province": "tekirdag",
+   "province_name": "Tekirdağ",
+   "title": "KÜÇÜKLER 10-12 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (GENEL)",
+   "event": "KÜÇÜKLER SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563815,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ10 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1563818,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ10 YAŞ K",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563820,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ11 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1563823,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ11 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    }
+   ]
+  },
+  {
+   "id": "tekirdag-1091",
+   "province": "tekirdag",
+   "province_name": "Tekirdağ",
+   "title": "KÜÇÜKLER 10-12 YAŞ SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ (KIZ)",
+   "event": "KÜÇÜKLER SATRANÇ TEKİRDAĞ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563815,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ10 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1563818,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ10 YAŞ K",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563820,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ11 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1563823,
+     "name": "KÜÇÜKLER 10-12 YAŞ TEKİRDAĞ İL BİRİNCİLİĞİ11 GENEL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    }
+   ]
+  },
+  {
    "id": "tunceli-85",
    "province": "tunceli",
    "province_name": "Tunceli",
@@ -7072,6 +8342,94 @@
    ]
   },
   {
+   "id": "van-92",
+   "province": "van",
+   "province_name": "Van",
+   "title": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ VAN İL BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER SATRANÇ VAN İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563776,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563778,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1563779,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563769,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1563795,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563792,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1563774,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1563782,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    }
+   ]
+  },
+  {
    "id": "yozgat-135",
    "province": "yozgat",
    "province_name": "Yozgat",
@@ -7100,6 +8458,426 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 44
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-324",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "7 YAŞ KIZLAR",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-325",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "7 YAŞ GENEL",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-326",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "8 YAŞ KIZLAR",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-327",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "8 YAŞ GENEL",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-328",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "9 YAŞ KIZLAR",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-329",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "9 YAŞ GENEL",
+   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1563604,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1563603,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563606,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 25
+    },
+    {
+     "id": 1563605,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1563609,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1563608,
+     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
     }
    ]
   }
