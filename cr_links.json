@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:06:30+03:00",
+ "generated_at": "2026-12-11T07:31:39+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -896,6 +896,33 @@
    "date": "2026-12-12",
    "cr": [
     {
+     "id": 1562844,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASI8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562845,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASIA",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    },
+    {
+     "id": 1562846,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASIB",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
      "id": 1562654,
      "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
      "from": "2026-12-12",
@@ -939,33 +966,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 20
-    },
-    {
-     "id": 1562676,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1562677,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 23
-    },
-    {
-     "id": 1562679,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
     }
    ]
   },
@@ -984,6 +984,33 @@
    "date": "2026-12-12",
    "cr": [
     {
+     "id": 1562844,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASI8",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562845,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASIA",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    },
+    {
+     "id": 1562846,
+     "name": "GAZİPAŞA MEVLANAYI ANMA HAFTASI SATRANÇ TURNUVASIB",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
      "id": 1562654,
      "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI AÇIK",
      "from": "2026-12-12",
@@ -1027,33 +1054,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 20
-    },
-    {
-     "id": 1562676,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI11 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1562677,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 23
-    },
-    {
-     "id": 1562679,
-     "name": "MANAVGAT BAHÇEŞEHİR KOLEJİ SATRANÇ TURNUVASI12 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
     }
    ]
   },
@@ -1144,6 +1144,710 @@
    ]
   },
   {
+   "id": "aydin-1013",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 9 Yaş Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "aydin-1014",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 9 Yaş Kız Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    }
+   ]
+  },
+  {
+   "id": "aydin-1015",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 10 Yaş Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "aydin-1016",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 10 Yaş Kız Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    }
+   ]
+  },
+  {
+   "id": "aydin-1017",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 11 Yaş Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "aydin-1018",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 11 Yaş Kız Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    }
+   ]
+  },
+  {
+   "id": "aydin-1019",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 12 Yaş Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "aydin-1020",
+   "province": "aydin",
+   "province_name": "Aydın",
+   "title": "Küçükler (9-12 Yaş) Aydın İl Birinciliği Satranç Turnuvası 12 Yaş Kız Kategorisi",
+   "event": "KÜÇÜKLER AYDIN İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562810,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1562813,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1562815,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1562808,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kız",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562809,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği10 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1562812,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği11 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562814,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği12 Yaş Kat",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1562807,
+     "name": "Küçükler (9-12 Yaş) Aydın İl Birinciliği9 Yaş Kate",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    }
+   ]
+  },
+  {
    "id": "balikesir-1118",
    "province": "balikesir",
    "province_name": "Balıkesir",
@@ -1155,6 +1859,33 @@
    "flags": [],
    "date": "2026-12-12",
    "cr": [
+    {
+     "id": 1562858,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1562879,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1562875,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
     {
      "id": 1562737,
      "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
@@ -1196,6 +1927,33 @@
    "flags": [],
    "date": "2026-12-12",
    "cr": [
+    {
+     "id": 1562875,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562879,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1562858,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
     {
      "id": 1562737,
      "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
@@ -1263,6 +2021,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 22
+    },
+    {
+     "id": 1562875,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1562879,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1562858,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
     }
    ]
   },
@@ -1304,6 +2089,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 22
+    },
+    {
+     "id": 1562879,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1562858,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1562875,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
     }
    ]
   },
@@ -1345,6 +2157,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 22
+    },
+    {
+     "id": 1562879,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1562858,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1562875,
+     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
     }
    ]
   },
@@ -1503,15 +2342,6 @@
      "players": 5
     },
     {
-     "id": 1553064,
-     "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 7
-    },
-    {
      "id": 1553451,
      "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
      "from": "2026-11-28",
@@ -1519,6 +2349,15 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 6
+    },
+    {
+     "id": 1553064,
+     "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
     },
     {
      "id": 1553062,
@@ -1702,47 +2541,6 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 21
-    }
-   ]
-  },
-  {
-   "id": "burdur-387",
-   "province": "burdur",
-   "province_name": "Burdur",
-   "title": "HIZLI SATRANÇ BURDUR İL BİRNİCLİĞİ",
-   "event": "HIZLI SATRANÇ BURDUR İL BİRNİCLİĞİ",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-03",
-   "cr": [
-    {
-     "id": 1558779,
-     "name": "BURDUR HIZLI SATRANÇ İL BİRİNCİLİĞİ SATRANÇ TURNU",
-     "from": "2026-12-05",
-     "to": "2026-12-05",
-     "tempo": "rapid",
-     "rounds": 7,
-     "players": 48
-    },
-    {
-     "id": 1552035,
-     "name": "YURTLİG BURDUR İL SEÇMELERİ HIZLI SATRANÇ TAKIM TU",
-     "from": "2026-12-01",
-     "to": "2026-12-01",
-     "tempo": "rapid",
-     "rounds": 6,
-     "players": 8
-    },
-    {
-     "id": 1552034,
-     "name": "YURTLİG BURDUR İL SEÇMELERİ HIZLI SATRANÇ TAKIM TU",
-     "from": "2026-12-01",
-     "to": "2026-12-01",
-     "tempo": "rapid",
-     "rounds": 6,
-     "players": 6
     }
    ]
   },
@@ -3422,6 +4220,182 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "sakarya-699",
+   "province": "sakarya",
+   "province_name": "Sakarya",
+   "title": "Küçükler 10-11-12 Yaş İl Birinciliği",
+   "event": "KÜÇÜKLER 10- İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562868,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
+     "id": 1562869,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1562870,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562871,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1562872,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1562873,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562862,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1562863,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "sakarya-700",
+   "province": "sakarya",
+   "province_name": "Sakarya",
+   "title": "Küçükler 7-8-9 Yaş İl Birinciliği",
+   "event": "KÜÇÜKLER 7- İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-12",
+   "cr": [
+    {
+     "id": 1562868,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
+     "id": 1562869,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1562870,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1562871,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1562872,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1562873,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1562862,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 33
+    },
+    {
+     "id": 1562863,
+     "name": "Küçükler (7-12 Yaş) Satranç Sakarya İl Birinciliği",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
     }
    ]
   },
