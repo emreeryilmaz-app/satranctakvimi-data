@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:53:48+03:00",
+ "generated_at": "2026-12-13T07:39:58+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -837,7 +837,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 52
     },
     {
@@ -889,7 +889,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 52
     },
     {
@@ -941,7 +941,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 52
     },
     {
@@ -993,7 +993,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 52
     },
     {
@@ -2780,76 +2780,6 @@
    ]
   },
   {
-   "id": "bingol-41",
-   "province": "bingol",
-   "province_name": "Bingöl",
-   "title": "Bingöl Küçükler Satranç İl Birinciliği (7-10 Yaş)",
-   "event": "BİNGÖL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2017,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1564545,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ10 YA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 10
-    },
-    {
-     "id": 1564563,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ10 YA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 4
-    },
-    {
-     "id": 1564553,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ7 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-12",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 2
-    },
-    {
-     "id": 1564479,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ2019",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 13
-    },
-    {
-     "id": 1564554,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ9 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1564559,
-     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ9 YAŞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    }
-   ]
-  },
-  {
    "id": "bingol-43",
    "province": "bingol",
    "province_name": "Bingöl",
@@ -3226,7 +3156,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -3244,7 +3174,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -3253,7 +3183,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -3289,7 +3219,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     }
    ]
@@ -9388,7 +9318,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 14
     },
     {
@@ -9397,7 +9327,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -9474,7 +9404,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 14
     },
     {
@@ -9483,7 +9413,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -9560,7 +9490,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 22
     },
     {
@@ -9646,7 +9576,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 22
     },
     {
@@ -12957,7 +12887,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -12984,7 +12914,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -12993,7 +12923,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 20
     },
     {
@@ -13002,7 +12932,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -13011,7 +12941,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -13198,92 +13128,6 @@
      "tempo": "classical",
      "rounds": 4,
      "players": 11
-    }
-   ]
-  },
-  {
-   "id": "samsun-864",
-   "province": "samsun",
-   "province_name": "Samsun",
-   "title": "2026-2027 SAMSUN GENÇLER SATRANÇ İL BİRİNCİLİĞİ",
-   "event": "SAMSUN GENÇLER SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2007,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1564292,
-     "name": "2026-2027 SAMSUN GENÇLER SATRANÇ İL BİRİNCİLİĞİ(20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 47
-    },
-    {
-     "id": 1564340,
-     "name": "2026-2027 SAMSUN EMEKTARLAR SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 15
-    },
-    {
-     "id": 1564342,
-     "name": "2026-2027 SAMSUN KIDEMLİ EMEKTARLAR SATRANÇ İL Bİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "samsun-865",
-   "province": "samsun",
-   "province_name": "Samsun",
-   "title": "2026-2027 SAMSUN EMEKTARLAR SATRANÇ İL BİRİNCİLİĞİ",
-   "event": "SAMSUN EMEKTARLAR SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "veterans"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1564340,
-     "name": "2026-2027 SAMSUN EMEKTARLAR SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 15
-    },
-    {
-     "id": 1564292,
-     "name": "2026-2027 SAMSUN GENÇLER SATRANÇ İL BİRİNCİLİĞİ(20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 47
-    },
-    {
-     "id": 1564342,
-     "name": "2026-2027 SAMSUN KIDEMLİ EMEKTARLAR SATRANÇ İL Bİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
     }
    ]
   },
@@ -13544,94 +13388,6 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 5
-    }
-   ]
-  },
-  {
-   "id": "siirt-110",
-   "province": "siirt",
-   "province_name": "Siirt",
-   "title": "SİİRT KÜÇÜKLER (7-12) İL BİRİNCİLİĞİ",
-   "event": "SİİRT KÜÇÜKLER (7-12) İL BİRİNCİLİĞİ",
-   "birth_year_min": 2015,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1564494,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİ SATRA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1564486,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİ SATRA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1564488,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİ SATRA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 12
-    },
-    {
-     "id": 1564491,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİ SATRA",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1564492,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİİ SATR",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1564500,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİİ SATR",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 9
-    },
-    {
-     "id": 1564507,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİİ SATR",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1564577,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ SİİRT İL BİRİNCİLİĞİİ SATR",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 8
     }
    ]
   },
@@ -14276,178 +14032,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 2
-    }
-   ]
-  },
-  {
-   "id": "yozgat-135",
-   "province": "yozgat",
-   "province_name": "Yozgat",
-   "title": "YERKÖY GENÇLİK MERKEZİ DÜŞÜN VE OYNA SATRANÇ TURNUVASI(7-8 Kasım 2026)",
-   "event": "YERKÖY GENÇLİK MERKEZİ DÜŞÜN VE OYNA SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-11-07",
-   "cr": [
-    {
-     "id": 1548126,
-     "name": "YERKÖY GENÇLİK MERKEZİ DÜŞÜN VE OYNA SATRANÇ TURNU",
-     "from": "2026-11-07",
-     "to": "2026-11-08",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1548125,
-     "name": "YERKÖY GENÇLİK MERKEZİ DÜŞÜN VE OYNA SATRANÇ TURNU",
-     "from": "2026-11-07",
-     "to": "2026-11-08",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 44
-    }
-   ]
-  },
-  {
-   "id": "zonguldak-324",
-   "province": "zonguldak",
-   "province_name": "Zonguldak",
-   "title": "7 YAŞ KIZLAR",
-   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "female",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563604,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 22
-    },
-    {
-     "id": 1563603,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1563606,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 23
-    },
-    {
-     "id": 1563605,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1563609,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 29
-    },
-    {
-     "id": 1563608,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 15
-    }
-   ]
-  },
-  {
-   "id": "zonguldak-325",
-   "province": "zonguldak",
-   "province_name": "Zonguldak",
-   "title": "7 YAŞ GENEL",
-   "event": "2027 TÜRKİYE KÜÇÜKLER VE YILDIZLAR SATRANÇ ŞAMPİYONASI ANTALYA'DA DÜZENLENECEK",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563604,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 22
-    },
-    {
-     "id": 1563603,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1563606,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 23
-    },
-    {
-     "id": 1563605,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1563609,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 29
-    },
-    {
-     "id": 1563608,
-     "name": "KÜÇÜKLER 7-9 YAŞ ZONGULDAK İL BİRİNCİLİĞİ TURNUVAS",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 4,
-     "players": 15
     }
    ]
   },
