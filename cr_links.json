@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:36:16+03:00",
+ "generated_at": "2026-12-14T23:14:11+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -6489,6 +6489,15 @@
    "date": "2026-12-15",
    "cr": [
     {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
@@ -6558,6 +6567,15 @@
    ],
    "date": "2026-12-15",
    "cr": [
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
     {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
@@ -6629,6 +6647,15 @@
    "date": "2026-12-15",
    "cr": [
     {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
@@ -6698,6 +6725,15 @@
    ],
    "date": "2026-12-15",
    "cr": [
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
     {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
@@ -6769,6 +6805,15 @@
    "date": "2026-12-15",
    "cr": [
     {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
@@ -6838,6 +6883,15 @@
    ],
    "date": "2026-12-15",
    "cr": [
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
     {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
