@@ -14,7 +14,12 @@ ve gün içinde birkaç kez güncellenir.
   kulüp ya da puan içermez; uygulama takip edilen sporcunun hangi turnuvalarda olduğunu
   bulmak için kullanır. Kaynak bilgiler chess-results.com'da herkese açıktır.
 
-TSF kayıt listelerindeki sporcu isimleri saklanmaz, yalnızca sayıları tutulur.
+- `reg_index.json` — il temsilciliklerinin kayıt sayfalarında (kayıtlar açıkken herkese açık)
+  görünen sporcu adlarının tek yönlü özeti, turnuva kategorisine göre. Açık ad, il, puan
+  içermez; uygulama takip edilen sporcunun hangi turnuvalara kaydolduğunu göstermek için
+  kullanır.
+
+TSF kayıt listelerindeki sporcu isimleri açık olarak saklanmaz.
 
 **Önemli:** Bu veri resmi değildir ve TSF ile bir bağlantısı yoktur. Kategori ve
 tarih bilgileri otomatik çıkarıldığı için hatalı olabilir; kesin bilgi için her zaman
