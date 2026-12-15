@@ -1,26 +1,19 @@
 {
- "generated_at": "2026-12-15T19:26:00+03:00",
- "duration_s": 178.8,
+ "generated_at": "2026-12-15T22:02:40+03:00",
+ "duration_s": 177.2,
  "provinces_scraped": 76,
- "records_total": 1145,
- "listed": 408,
+ "records_total": 1146,
+ "listed": 407,
  "open": 274,
- "new_this_run": 8,
+ "new_this_run": 1,
  "new_ids": [
-  "bolu-210",
-  "kirsehir-262",
-  "kirsehir-261",
-  "kirsehir-260",
-  "kirsehir-259",
-  "kirsehir-258",
-  "kirsehir-257",
-  "ordu-332"
+  "adana-948"
  ],
- "cr_linked": 91,
+ "cr_linked": 89,
  "cr_index": {
   "window": 1757,
   "indexed": 1523,
-  "fetched": 36,
+  "fetched": 13,
   "failed": 0,
   "pending": 0,
   "keys": 40275

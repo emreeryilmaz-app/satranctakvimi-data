@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:28:54+03:00",
+ "generated_at": "2026-12-15T22:05:32+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -174,164 +174,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
-    }
-   ]
-  },
-  {
-   "id": "adana-944",
-   "province": "adana",
-   "province_name": "Adana",
-   "title": "(GENEL KATEGORİLER) ADANA KÜÇÜKLER (10-12 YAŞ) SATRANÇ İL BİRİNCİLİĞİ 2026",
-   "event": "ADANA KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 2026",
-   "birth_year_min": 2015,
-   "birth_year_max": 2017,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563348,
-     "name": "ADANA KÜÇÜKLER ( 10-12) SATRANÇ İL BİRİNCİLİĞİ 1",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 8
-    },
-    {
-     "id": 1563339,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 10",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1563304,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 8
-    },
-    {
-     "id": 1563342,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1565058,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1565056,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 21
-    },
-    {
-     "id": 1563334,
-     "name": "ADANA KÜÇÜKLER ( 10-12YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 37
-    }
-   ]
-  },
-  {
-   "id": "adana-945",
-   "province": "adana",
-   "province_name": "Adana",
-   "title": "(KIZ KATEGORİLERİ) ADANA KÜÇÜKLER (10-12 YAŞ) SATRANÇ İL BİRİNCİLİĞİ 2026",
-   "event": "ADANA KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 2026",
-   "birth_year_min": 2015,
-   "birth_year_max": 2017,
-   "gender": "female",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563348,
-     "name": "ADANA KÜÇÜKLER ( 10-12) SATRANÇ İL BİRİNCİLİĞİ 1",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 8
-    },
-    {
-     "id": 1563339,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 10",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1563304,
-     "name": "KÜÇÜKLER ( 10-12) SATRANÇ ADANA İL BİRİNCİLİĞİ 12",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 8
-    },
-    {
-     "id": 1563342,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1565058,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1565056,
-     "name": "ADANA KÜÇÜKLER ( 10-12 YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 21
-    },
-    {
-     "id": 1563334,
-     "name": "ADANA KÜÇÜKLER ( 10-12YAŞ ) SATRANÇ İL BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 37
     }
    ]
   },
@@ -2371,7 +2213,7 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 4,
+     "rounds": 5,
      "players": 12
     }
    ]
