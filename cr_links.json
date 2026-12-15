@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:26:21+03:00",
+ "generated_at": "2026-12-15T10:33:34+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -6503,7 +6503,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6512,8 +6512,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6521,8 +6521,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6530,8 +6530,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6539,8 +6539,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6548,8 +6548,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
@@ -6582,7 +6582,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6591,8 +6591,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6600,8 +6600,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6609,8 +6609,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6618,8 +6618,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6627,8 +6627,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
@@ -6661,7 +6661,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6670,8 +6670,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6679,8 +6679,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6688,8 +6688,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6697,8 +6697,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6706,8 +6706,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
@@ -6740,7 +6740,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6749,8 +6749,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6758,8 +6758,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6767,8 +6767,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6776,8 +6776,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6785,8 +6785,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
@@ -6819,7 +6819,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6828,8 +6828,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6837,8 +6837,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6846,8 +6846,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6855,8 +6855,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6864,8 +6864,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
@@ -6898,7 +6898,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 1,
      "players": 40
     },
     {
@@ -6907,8 +6907,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 64
+     "rounds": 1,
+     "players": 57
     },
     {
      "id": 1566417,
@@ -6916,8 +6916,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 23
+     "rounds": 1,
+     "players": 20
     },
     {
      "id": 1566408,
@@ -6925,8 +6925,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 13
+     "rounds": 1,
+     "players": 12
     },
     {
      "id": 1566412,
@@ -6934,8 +6934,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 28
     },
     {
      "id": 1566413,
@@ -6943,8 +6943,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 32
+     "rounds": 1,
+     "players": 30
     }
    ]
   },
