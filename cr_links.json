@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:33:34+03:00",
+ "generated_at": "2026-12-15T13:34:55+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -1848,346 +1848,6 @@
    ]
   },
   {
-   "id": "balikesir-1118",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI 7 YAŞ KATEGORİSİ (2020 DOĞUMLU SPORCULAR)",
-   "event": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1562858,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1562879,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1562875,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562737,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562739,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 43
-    },
-    {
-     "id": 1562736,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1119",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI 8 YAŞ KATEGORİSİ (2019 DOĞUMLU SPORCULAR)",
-   "event": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1562875,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562879,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1562858,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1562737,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562739,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 43
-    },
-    {
-     "id": 1562736,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1121",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 8 YAŞ VE ALTI KATEGORİSİ (2020-2019 DOĞUMLU SPORCULAR)",
-   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
-   "birth_year_min": 2019,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-13",
-   "cr": [
-    {
-     "id": 1562737,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562739,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 43
-    },
-    {
-     "id": 1562736,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1562875,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562879,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1562858,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1122",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ (2018-2017 DOĞUMLU SPORCULAR)",
-   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
-   "birth_year_min": 2017,
-   "birth_year_max": 2018,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-13",
-   "cr": [
-    {
-     "id": 1562737,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562739,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 43
-    },
-    {
-     "id": 1562736,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1562879,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1562858,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1562875,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1123",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ (2016-2013 YILLARINDA VE ARASINDA DOĞAN SPORCULAR)",
-   "event": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TURNUVASI",
-   "birth_year_min": 2013,
-   "birth_year_max": 2016,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-13",
-   "cr": [
-    {
-     "id": 1562737,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    },
-    {
-     "id": 1562739,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 43
-    },
-    {
-     "id": 1562736,
-     "name": "ÖZEL EDREMİT GİRNE KOLEJİ 1. GELENEKSEL SATRANÇ TU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 22
-    },
-    {
-     "id": 1562879,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI10 YAŞ VE AL",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1562858,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI7 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 25
-    },
-    {
-     "id": 1562875,
-     "name": "ÖZEL BANDIRMA KOLEJİ SATRANÇ TURNUVASI8 YAŞ KATEGO",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 32
-    }
-   ]
-  },
-  {
    "id": "batman-332",
    "province": "batman",
    "province_name": "Batman",
@@ -2470,94 +2130,6 @@
      "name": "KÜÇÜKLER SATRANÇ BİTLİS BİRİNCİLİĞİU9 GENEL (2018)",
      "from": "2026-11-28",
      "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 9
-    }
-   ]
-  },
-  {
-   "id": "burdur-388",
-   "province": "burdur",
-   "province_name": "Burdur",
-   "title": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ BUCAK İLÇE BİRİNCİLİĞİ",
-   "event": "KÜÇÜKLER SATRANÇ BUCAK İLÇE BİRİNCİLİĞİ",
-   "birth_year_min": 2015,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563564,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1563570,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1563574,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1563578,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1563581,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 7
-    },
-    {
-     "id": 1563541,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1563547,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1563550,
-     "name": "2026 KÜÇÜKLER (7-12) SATRANÇ BUCAK İLÇE BİRİNCİLİĞ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 5,
      "players": 9
@@ -6503,7 +6075,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6512,7 +6084,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6521,7 +6093,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6530,7 +6102,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6539,7 +6111,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6548,8 +6120,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },
@@ -6582,7 +6154,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6591,7 +6163,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6600,7 +6172,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6609,7 +6181,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6618,7 +6190,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6627,8 +6199,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },
@@ -6661,7 +6233,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6670,7 +6242,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6679,7 +6251,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6688,7 +6260,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6697,7 +6269,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6706,8 +6278,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },
@@ -6740,7 +6312,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6749,7 +6321,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6758,7 +6330,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6767,7 +6339,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6776,7 +6348,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6785,8 +6357,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },
@@ -6819,7 +6391,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6828,7 +6400,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6837,7 +6409,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6846,7 +6418,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6855,7 +6427,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6864,8 +6436,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },
@@ -6898,7 +6470,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 40
     },
     {
@@ -6907,7 +6479,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 57
     },
     {
@@ -6916,7 +6488,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 20
     },
     {
@@ -6925,7 +6497,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 12
     },
     {
@@ -6934,7 +6506,7 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 28
     },
     {
@@ -6943,8 +6515,8 @@
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
-     "rounds": 1,
-     "players": 30
+     "rounds": 2,
+     "players": 31
     }
    ]
   },

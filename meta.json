@@ -1,17 +1,19 @@
 {
- "generated_at": "2026-12-15T10:31:16+03:00",
- "duration_s": 157.0,
+ "generated_at": "2026-12-15T13:30:52+03:00",
+ "duration_s": 254.2,
  "provinces_scraped": 76,
- "records_total": 1136,
- "listed": 405,
- "open": 265,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 95,
+ "records_total": 1137,
+ "listed": 400,
+ "open": 266,
+ "new_this_run": 1,
+ "new_ids": [
+  "yozgat-139"
+ ],
+ "cr_linked": 89,
  "cr_index": {
-  "window": 1752,
+  "window": 1754,
   "indexed": 1520,
-  "fetched": 304,
+  "fetched": 125,
   "failed": 0,
   "pending": 0,
   "keys": 40101
