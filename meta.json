@@ -1,20 +1,29 @@
 {
- "generated_at": "2026-12-15T16:15:33+03:00",
- "duration_s": 136.6,
+ "generated_at": "2026-12-15T19:26:00+03:00",
+ "duration_s": 178.8,
  "provinces_scraped": 76,
- "records_total": 1137,
- "listed": 400,
- "open": 266,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 89,
+ "records_total": 1145,
+ "listed": 408,
+ "open": 274,
+ "new_this_run": 8,
+ "new_ids": [
+  "bolu-210",
+  "kirsehir-262",
+  "kirsehir-261",
+  "kirsehir-260",
+  "kirsehir-259",
+  "kirsehir-258",
+  "kirsehir-257",
+  "ordu-332"
+ ],
+ "cr_linked": 91,
  "cr_index": {
-  "window": 1754,
-  "indexed": 1520,
-  "fetched": 10,
+  "window": 1757,
+  "indexed": 1523,
+  "fetched": 36,
   "failed": 0,
   "pending": 0,
-  "keys": 40101
+  "keys": 40275
  },
  "errors": []
 }
