@@ -1,20 +1,22 @@
 {
- "generated_at": "2026-12-14T23:10:09+03:00",
- "duration_s": 250.6,
+ "generated_at": "2026-12-15T07:23:31+03:00",
+ "duration_s": 175.0,
  "provinces_scraped": 76,
- "records_total": 1135,
- "listed": 408,
- "open": 264,
- "new_this_run": 0,
- "new_ids": [],
+ "records_total": 1136,
+ "listed": 409,
+ "open": 265,
+ "new_this_run": 1,
+ "new_ids": [
+  "osmaniye-447"
+ ],
  "cr_linked": 95,
  "cr_index": {
-  "window": 1740,
-  "indexed": 1525,
-  "fetched": 127,
+  "window": 1748,
+  "indexed": 1520,
+  "fetched": 31,
   "failed": 0,
   "pending": 0,
-  "keys": 40322
+  "keys": 40101
  },
  "errors": []
 }
