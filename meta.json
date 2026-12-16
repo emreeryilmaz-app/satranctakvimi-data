@@ -1,21 +1,17 @@
 {
- "generated_at": "2026-12-16T09:34:07+03:00",
- "duration_s": 186.4,
+ "generated_at": "2026-12-16T12:40:32+03:00",
+ "duration_s": 173.5,
  "provinces_scraped": 76,
  "records_total": 1150,
- "listed": 410,
+ "listed": 402,
  "open": 277,
- "new_this_run": 3,
- "new_ids": [
-  "kilis-469",
-  "kilis-468",
-  "kilis-467"
- ],
- "cr_linked": 89,
+ "new_this_run": 0,
+ "new_ids": [],
+ "cr_linked": 81,
  "cr_index": {
   "window": 1571,
   "indexed": 1337,
-  "fetched": 28,
+  "fetched": 3,
   "failed": 0,
   "pending": 0,
   "keys": 34569
