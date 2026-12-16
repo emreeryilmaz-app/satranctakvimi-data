@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:05:32+03:00",
+ "generated_at": "2026-12-16T06:34:18+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -1826,15 +1826,6 @@
      "players": 5
     },
     {
-     "id": 1553451,
-     "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1553064,
      "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
      "from": "2026-11-28",
@@ -1842,6 +1833,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 7
+    },
+    {
+     "id": 1553451,
+     "name": "YILDIZLAR SATRANÇ BİTLİS BİRİNCİLİĞİU16-15-13 KIZ",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     },
     {
      "id": 1553062,
@@ -5989,21 +5989,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6068,21 +6068,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6147,21 +6147,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6226,21 +6226,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6305,21 +6305,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6384,21 +6384,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 4,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -6712,42 +6712,6 @@
      "players": 16
     },
     {
-     "id": 1563774,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 4
-    },
-    {
-     "id": 1563776,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 2
-    },
-    {
-     "id": 1563778,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 12
-    },
-    {
-     "id": 1563779,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 2
-    },
-    {
      "id": 1563795,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
@@ -6755,6 +6719,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 10
+    },
+    {
+     "id": 1563774,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
     },
     {
      "id": 1563782,
@@ -6773,6 +6746,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 2
+    },
+    {
+     "id": 1563788,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1563790,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563792,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
     }
    ]
   },

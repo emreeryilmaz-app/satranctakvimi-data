@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-15T22:02:40+03:00",
- "duration_s": 177.2,
+ "generated_at": "2026-12-16T06:29:51+03:00",
+ "duration_s": 274.3,
  "provinces_scraped": 76,
- "records_total": 1146,
+ "records_total": 1147,
  "listed": 407,
  "open": 274,
  "new_this_run": 1,
  "new_ids": [
-  "adana-948"
+  "karaman-530"
  ],
  "cr_linked": 89,
  "cr_index": {
-  "window": 1757,
-  "indexed": 1523,
-  "fetched": 13,
+  "window": 1569,
+  "indexed": 1337,
+  "fetched": 52,
   "failed": 0,
   "pending": 0,
-  "keys": 40275
+  "keys": 34569
  },
  "errors": []
 }
