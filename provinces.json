@@ -14,8 +14,8 @@
  {
   "name": "Afyonkarahisar",
   "slug": "afyonkarahisar",
-  "site": "https://afyonkarahisar.tsf.org.tr",
-  "registration_enabled": false
+  "site": "https://afyon.tsf.org.tr",
+  "registration_enabled": true
  },
  {
   "name": "Ağrı",
@@ -27,7 +27,7 @@
   "name": "Aksaray",
   "slug": "aksaray",
   "site": "https://aksaray.tsf.org.tr",
-  "registration_enabled": false
+  "registration_enabled": true
  },
  {
   "name": "Amasya",
@@ -189,7 +189,7 @@
   "name": "Eskişehir",
   "slug": "eskisehir",
   "site": "https://eskisehir.tsf.org.tr",
-  "registration_enabled": false
+  "registration_enabled": true
  },
  {
   "name": "Gaziantep",
@@ -225,7 +225,7 @@
   "name": "Iğdır",
   "slug": "igdir",
   "site": "https://igdir.tsf.org.tr",
-  "registration_enabled": false
+  "registration_enabled": true
  },
  {
   "name": "Isparta",
@@ -387,7 +387,7 @@
   "name": "Rize",
   "slug": "rize",
   "site": "https://rize.tsf.org.tr",
-  "registration_enabled": false
+  "registration_enabled": true
  },
  {
   "name": "Sakarya",
