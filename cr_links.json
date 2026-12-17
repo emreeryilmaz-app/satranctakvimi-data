@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:48:20+03:00",
+ "generated_at": "2026-12-17T12:56:54+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -5508,33 +5508,6 @@
      "players": 20
     },
     {
-     "id": 1546854,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI10 YAS",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1546856,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAS v",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546852,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIAÇIK KA",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 56
-    },
-    {
      "id": 1545702,
      "name": "Didim 24 Kasım Öğretmenler Günü Satranç Turnuvası1",
      "from": "2026-11-21",
@@ -5560,6 +5533,33 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 12
+    },
+    {
+     "id": 1545704,
+     "name": "Didim 24 Kasım Öğretmenler Günü Satranç TurnuvasıA",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 21
+    },
+    {
+     "id": 1546756,
+     "name": "PENDİK 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 53
+    },
+    {
+     "id": 1553115,
+     "name": "PENDİK 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 0
     }
    ]
   },
@@ -6039,31 +6039,31 @@
      "players": 6
     },
     {
-     "id": 1546854,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI10 YAS",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1546856,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI8 YAS v",
-     "from": "2026-11-21",
-     "to": "2026-11-22",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 13
-    },
-    {
-     "id": 1546852,
-     "name": "24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASIAÇIK KA",
+     "id": 1545702,
+     "name": "Didim 24 Kasım Öğretmenler Günü Satranç Turnuvası1",
      "from": "2026-11-21",
      "to": "2026-11-22",
      "tempo": "classical",
      "rounds": 6,
-     "players": 56
+     "players": 23
+    },
+    {
+     "id": 1545703,
+     "name": "Didim 24 Kasım Öğretmenler Günü Satranç Turnuvası1",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1545701,
+     "name": "Didim 24 Kasım Öğretmenler Günü Satranç Turnuvası8",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 12
     }
    ]
   },
