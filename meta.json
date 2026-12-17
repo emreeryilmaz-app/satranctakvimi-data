@@ -1,33 +1,25 @@
 {
- "generated_at": "2026-12-17T15:29:19+03:00",
- "duration_s": 344.5,
- "provinces_scraped": 71,
- "records_total": 1169,
- "listed": 421,
- "open": 294,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 82,
+ "generated_at": "2026-12-17T18:29:14+03:00",
+ "duration_s": 225.6,
+ "provinces_scraped": 80,
+ "records_total": 1171,
+ "listed": 416,
+ "open": 282,
+ "new_this_run": 2,
+ "new_ids": [
+  "igdir-87",
+  "mugla-1125"
+ ],
+ "cr_linked": 85,
  "cr_index": {
-  "window": 1574,
-  "indexed": 1320,
-  "fetched": 6,
+  "window": 1577,
+  "indexed": 1326,
+  "fetched": 10,
   "failed": 0,
   "pending": 0,
-  "keys": 33908
+  "keys": 35629
  },
  "errors": [
-  "artvin: liste alınamadı: https://artvin.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://artvin.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "ardahan: liste alınamadı: https://ardahan.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://ardahan.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "bayburt: liste alınamadı: https://bayburt.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://bayburt.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "isparta: liste boş geldi (7959 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 3 kayıt korundu",
-  "igdir: liste alınamadı: https://igdir.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://igdir.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "kastamonu: liste alınamadı: https://kastamonu.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://kastamonu.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "sanliurfa: liste alınamadı: https://sanliurfa.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://sanliurfa.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "siirt: liste alınamadı: https://siirt.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://siirt.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "trabzon: liste alınamadı: https://trabzon.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://trabzon.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "usak: liste alınamadı: https://usak.tsf.org.tr/index.php?option=com_turnuvakayit: 503 Server Error: Service Unavailable for url: https://usak.tsf.org.tr/index.php?option=com_turnuvakayit",
-  "tekirdag: zenginleştirme hatası: https://tekirdag.tsf.org.tr: yanıt vermiyor (503 Server Error: Service Unavailable for url: https://tekirdag.tsf.org.tr/turnuvalar/kucukler-il-birinciligi); sonraki taramada denenecek",
-  "tekirdag: https://tekirdag.tsf.org.tr: yanıt vermiyor (503 Server Error: Service Unavailable for url: https://tekirdag.tsf.org.tr/turnuvalar/kucukler-il-birinciligi); sonraki taramada denenecek"
+  "trabzon: liste boş geldi (72018 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }

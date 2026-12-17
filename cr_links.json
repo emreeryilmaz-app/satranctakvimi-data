@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:35:00+03:00",
+ "generated_at": "2026-12-17T18:32:56+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -722,6 +722,31 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 14
+    }
+   ]
+  },
+  {
+   "id": "antalya-874",
+   "province": "antalya",
+   "province_name": "Antalya",
+   "title": "2026 KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
+   "event": "2026 KÜÇÜKLER SATRANÇ ANTALYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-17",
+   "cr": [
+    {
+     "id": 1567557,
+     "name": "ANTALYA YURTLİG SATRANÇ TURNUVASIERKEKLER KATEGORİ",
+     "from": "2026-12-16",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 34
     }
    ]
   },
@@ -5474,6 +5499,56 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 6
+    }
+   ]
+  },
+  {
+   "id": "mugla-1118",
+   "province": "mugla",
+   "province_name": "Muğla",
+   "title": "HIZLI SATRANÇ MUĞLA İL BİRİNCİLİĞİ SON BAŞVURU TARİHİ 18.12.2026 SAAT 17.00",
+   "event": "HIZLI SATRANÇ MUĞLA İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1568169,
+     "name": "MUĞLA AÇIK CEZA VE İNFAZ KURUMU SATRANÇ TURNUVASI",
+     "from": "2026-12-17",
+     "to": "2026-12-18",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 21
+    }
+   ]
+  },
+  {
+   "id": "mugla-1119",
+   "province": "mugla",
+   "province_name": "Muğla",
+   "title": "YILDIRIM SATRANÇ MUĞLA İL BİRİNCİLİĞİ SATRANÇ TURNUVASI SON BAŞVURU TARİHİ 19.12.2026",
+   "event": "YILDIRIM SATRANÇ MUĞLA İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-20",
+   "cr": [
+    {
+     "id": 1568169,
+     "name": "MUĞLA AÇIK CEZA VE İNFAZ KURUMU SATRANÇ TURNUVASI",
+     "from": "2026-12-17",
+     "to": "2026-12-18",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 21
     }
    ]
   },
