@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:32:56+03:00",
+ "generated_at": "2026-12-17T21:10:25+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -464,6 +464,74 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 3
+    }
+   ]
+  },
+  {
+   "id": "ankara-1305",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Beysukent Koleji Satranç Turnuvası - 10 Yaş ve Altı Kategorisi",
+   "event": "BEYSUKENT KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1568349,
+     "name": "Beysukent Koleji Satranç Turnuvası - U10(2017-2018",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 71
+    },
+    {
+     "id": 1568348,
+     "name": "Beysukent Koleji Satranç Turnuvası - U8(2019-2020",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 72
+    }
+   ]
+  },
+  {
+   "id": "ankara-1306",
+   "province": "ankara",
+   "province_name": "Ankara",
+   "title": "Beysukent Koleji Satranç Turnuvası - 8 Yaş ve Altı Kategorisi",
+   "event": "BEYSUKENT KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1568348,
+     "name": "Beysukent Koleji Satranç Turnuvası - U8(2019-2020",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 72
+    },
+    {
+     "id": 1568349,
+     "name": "Beysukent Koleji Satranç Turnuvası - U10(2017-2018",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 71
     }
    ]
   },
@@ -1736,76 +1804,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 17
-    }
-   ]
-  },
-  {
-   "id": "batman-332",
-   "province": "batman",
-   "province_name": "Batman",
-   "title": "BATMAN KÜÇÜKLER İL BİRİNCİLİĞİ SATRANÇ TURNUVASI(07 - 09 YAŞ KATEGORİLERİ)",
-   "event": "BATMAN KÜÇÜKLER İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
-   "birth_year_min": 2018,
-   "birth_year_max": 2018,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-10",
-   "cr": [
-    {
-     "id": 1562852,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1562853,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 33
-    },
-    {
-     "id": 1562854,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 16
-    },
-    {
-     "id": 1562855,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1562856,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1562857,
-     "name": "KÜÇÜKLER(7 - 9) İL BİRİNCİLİĞİ SATRANÇ TURNUVASI20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
     }
    ]
   },
@@ -6157,6 +6155,24 @@
    "date": "2026-12-12",
    "cr": [
     {
+     "id": 1563795,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1563774,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
      "id": 1563782,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
@@ -6203,24 +6219,6 @@
     },
     {
      "id": 1563776,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 2
-    },
-    {
-     "id": 1563778,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 12
-    },
-    {
-     "id": 1563779,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
      "to": "2026-12-11",
