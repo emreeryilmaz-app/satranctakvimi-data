@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:30:26+03:00",
+ "generated_at": "2026-12-18T21:31:55+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -787,6 +787,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 85
+    },
+    {
+     "id": 1569301,
+     "name": "Türkiye Kupası Bodrum İlçe Birinciliği Satranç Tur",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
     }
    ]
   },
@@ -2580,13 +2589,76 @@
    "date": "2026-12-17",
    "cr": [
     {
-     "id": 1567557,
-     "name": "ANTALYA YURTLİG SATRANÇ TURNUVASIERKEKLER KATEGORİ",
-     "from": "2026-12-16",
-     "to": "2026-12-16",
+     "id": 1569344,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 34
+     "rounds": 0,
+     "players": 75
+    },
+    {
+     "id": 1569345,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1569338,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 98
+    },
+    {
+     "id": 1569341,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1569165,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1569168,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569169,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1569171,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
     }
    ]
   },
@@ -2605,13 +2677,76 @@
    "date": "2026-12-19",
    "cr": [
     {
-     "id": 1567557,
-     "name": "ANTALYA YURTLİG SATRANÇ TURNUVASIERKEKLER KATEGORİ",
-     "from": "2026-12-16",
-     "to": "2026-12-16",
+     "id": 1569165,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 34
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1569168,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569169,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 31
+    },
+    {
+     "id": 1569171,
+     "name": "KÜÇÜKLER 7-8 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ SA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1569344,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 75
+    },
+    {
+     "id": 1569345,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1569338,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 98
+    },
+    {
+     "id": 1569341,
+     "name": "KÜÇÜKLER 9-10 YAŞ SATRANÇ ANTALAY İL BİRİNCİLİĞİ S",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
     }
    ]
   },
@@ -6372,6 +6507,15 @@
    "date": "2026-12-17",
    "cr": [
     {
+     "id": 1569201,
+     "name": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
      "id": 1569161,
      "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
      "from": "2026-12-19",
@@ -6396,6 +6540,15 @@
    ],
    "date": "2026-12-17",
    "cr": [
+    {
+     "id": 1569201,
+     "name": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
     {
      "id": 1569161,
      "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
@@ -6429,6 +6582,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 30
+    },
+    {
+     "id": 1569201,
+     "name": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     }
    ]
   },
@@ -11109,6 +11271,94 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 4
+    }
+   ]
+  },
+  {
+   "id": "isparta-367",
+   "province": "isparta",
+   "province_name": "Isparta",
+   "title": "Isparta Aralık Ayı ELO Satranç Turnuvası",
+   "event": "ISPARTA ARALIK AYI ELO SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569267,
+     "name": "Isparta December ELO Chess Tournament10 Yaş ve Alt",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1569291,
+     "name": "Isparta December ELO Chess Tournament10 Yaş ve Alt",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1569311,
+     "name": "Isparta December ELO Chess Tournament7 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569269,
+     "name": "Isparta December ELO Chess Tournament7 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569268,
+     "name": "Isparta December ELO Chess Tournament8 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569294,
+     "name": "Isparta December ELO Chess TournamentB Kategorisi",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
+    },
+    {
+     "id": 1569307,
+     "name": "Isparta December ELO Chess TournamentCategory A",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 34
+    },
+    {
+     "id": 1569266,
+     "name": "Isparta December ELO Chess TournamentCategory B",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 35
     }
    ]
   },
@@ -19322,6 +19572,954 @@
    ]
   },
   {
+   "id": "malatya-361",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (13 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "malatya-362",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (13 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "malatya-363",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (14 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "malatya-364",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (14 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "malatya-365",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (15 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "malatya-366",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (15 YAŞ - KIZ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "malatya-367",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (16 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "malatya-368",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (16 YAŞ - KIZ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    }
+   ]
+  },
+  {
+   "id": "malatya-369",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (17 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
+   "id": "malatya-371",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (17 YAŞ - KIZ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
+   "id": "malatya-372",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (18 YAŞ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    }
+   ]
+  },
+  {
+   "id": "malatya-373",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "YILDIZLAR (18 YAŞ - KIZ) SATRANÇ MALATYA İL BİRİNCİLİĞİ 19 - 20 ARALIK 2026",
+   "event": "YILDIZLAR SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569316,
+     "name": "MALATYA YILDIZLAR 18 YAŞ GENEL(+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569304,
+     "name": "MALATYA YILDIZLAR 14 YAŞ GENEL + KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569313,
+     "name": "MALATYA YILDIZLAR 17 YAŞ GENEL (+) KIZ KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569330,
+     "name": "MALATYA YILDIZLAR 13 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569282,
+     "name": "MALATYA YILDIZLAR 13 YAŞ KIZLAR KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569306,
+     "name": "MALATYA YILDIZLAR 15 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569308,
+     "name": "MALATYA YILDIZLAR 16 YAŞ GENEL KTG.",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    }
+   ]
+  },
+  {
    "id": "mersin-1049",
    "province": "mersin",
    "province_name": "Mersin",
@@ -19490,6 +20688,188 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 6
+    }
+   ]
+  },
+  {
+   "id": "mersin-1059",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Yeni Yıl, 07 Yaş",
+   "event": "2026 YILI TÜRKİYE KÜÇÜKLER VE YILDIZLAR TAKIM İL YARIŞMALARI",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-18",
+   "cr": [
+    {
+     "id": 1569349,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569353,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569362,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569357,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1060",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Yeni Yıl, 08 Yaş",
+   "event": "YENİ YIL",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-18",
+   "cr": [
+    {
+     "id": 1569349,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569353,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569362,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569357,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1062",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Yeni Yıl, 14 Yaş ve altı",
+   "event": "YENİ YIL",
+   "birth_year_min": 2013,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-18",
+   "cr": [
+    {
+     "id": 1569349,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569353,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569362,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1569357,
+     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mugla-1109",
+   "province": "mugla",
+   "province_name": "Muğla",
+   "title": "TÜRKİYE KUPASI SATRANÇ BODRUM İLÇE BİRİNCİLİĞİ SADECE BODRUM'DA İKAMET EDEN SPORCULAR KATILABİLİR SON KAYIT TARİHİ 17.12.2026 SAAT 17.00",
+   "event": "TÜRKİYE KUPASI SATRANÇ BODRUM İLÇE BİRİNCİLİĞİ SADECE BODRUM'DA İKAMET EDEN SPORCULAR KATILABİLİR",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "residence_restricted",
+    "all_ages"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569301,
+     "name": "Türkiye Kupası Bodrum İlçe Birinciliği Satranç Tur",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
     }
    ]
   },
@@ -21116,6 +22496,29 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "nigde-604",
+   "province": "nigde",
+   "province_name": "Niğde",
+   "title": "TÜRKİYE KUPASI NİĞDE İL BİRİNCİLİĞİ AÇIK KATEGORİ (2020 VE ÖNCEKİ DOĞUMLULAR)",
+   "event": "TÜRKİYE KUPASI NİĞDE İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569301,
+     "name": "Türkiye Kupası Bodrum İlçe Birinciliği Satranç Tur",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
     }
    ]
   },
@@ -22758,6 +24161,74 @@
    ]
   },
   {
+   "id": "tokat-366",
+   "province": "tokat",
+   "province_name": "Tokat",
+   "title": "7-8-9 YAŞ KÜÇÜKLER İL BİRİNCİLİĞİ (2018-2019-2020 DOĞUMLULAR)",
+   "event": "7- KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569253,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569233,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1569237,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1569239,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1569242,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1569243,
+     "name": "2026 TOKAT KÜÇÜKLER (07-09 YAŞ) İL BİRİNCİLİĞİ SAT",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    }
+   ]
+  },
+  {
    "id": "trabzon-661",
    "province": "trabzon",
    "province_name": "Trabzon",
@@ -22775,8 +24246,17 @@
      "from": "2026-12-18",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 2,
      "players": 73
+    },
+    {
+     "id": 1569301,
+     "name": "Türkiye Kupası Bodrum İlçe Birinciliği Satranç Tur",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
     }
    ]
   },
