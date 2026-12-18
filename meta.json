@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T09:31:32+03:00",
- "duration_s": 167.8,
+ "generated_at": "2026-12-18T12:34:28+03:00",
+ "duration_s": 134.9,
  "provinces_scraped": 80,
  "records_total": 1176,
- "listed": 683,
- "open": 218,
+ "listed": 681,
+ "open": 212,
  "new_this_run": 0,
  "new_ids": [],
- "cr_linked": 317,
+ "cr_linked": 319,
  "cr_index": {
-  "window": 1597,
-  "indexed": 1343,
+  "window": 1612,
+  "indexed": 1352,
   "fetched": 41,
   "failed": 0,
   "pending": 0,
-  "keys": 36221
+  "keys": 36349
  },
  "errors": [
-  "trabzon: liste boş geldi (71088 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "trabzon: liste boş geldi (70934 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
