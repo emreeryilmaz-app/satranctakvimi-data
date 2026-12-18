@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:33:16+03:00",
+ "generated_at": "2026-12-18T18:30:26+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -6358,6 +6358,81 @@
    ]
   },
   {
+   "id": "balikesir-1124",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ 1977 ve Önceki Yıllarda Doğan Sporcular",
+   "event": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ YILLARDA DOĞAN SPORCULAR",
+   "birth_year_min": null,
+   "birth_year_max": 1977,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-17",
+   "cr": [
+    {
+     "id": 1569161,
+     "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1125",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "KIDEMLİ EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ 1962 ve Önceki Yıllarda Doğan Sporcular",
+   "event": "KIDEMLİ EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ YILLARDA DOĞAN SPORCULAR",
+   "birth_year_min": null,
+   "birth_year_max": 1962,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-17",
+   "cr": [
+    {
+     "id": 1569161,
+     "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    }
+   ]
+  },
+  {
+   "id": "balikesir-1126",
+   "province": "balikesir",
+   "province_name": "Balıkesir",
+   "title": "KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+   "event": "KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "female",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569161,
+     "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 30
+    }
+   ]
+  },
+  {
    "id": "bilecik-243",
    "province": "bilecik",
    "province_name": "Bilecik",
@@ -7964,6 +8039,56 @@
    ]
   },
   {
+   "id": "denizli-702",
+   "province": "denizli",
+   "province_name": "Denizli",
+   "title": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI",
+   "event": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569126,
+     "name": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI10 yaş ve a",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 56
+    },
+    {
+     "id": 1569137,
+     "name": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI14 yaş ve a",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 90
+    },
+    {
+     "id": 1569111,
+     "name": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASI8 yaş ve al",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1569143,
+     "name": "DENİZLİ ROTARY KULÜBÜ SATRANÇ TURNUVASIA KATEGORİS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
+    }
+   ]
+  },
+  {
    "id": "duzce-460",
    "province": "duzce",
    "province_name": "Düzce",
@@ -9464,6 +9589,92 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 6
+    }
+   ]
+  },
+  {
+   "id": "elazig-428",
+   "province": "elazig",
+   "province_name": "Elazığ",
+   "title": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI (2009-2014 YILLARI VE ARASI DOĞUMLU SPORCULAR)",
+   "event": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569046,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1569049,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1569051,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1569055,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1569058,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1569062,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1569063,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    },
+    {
+     "id": 1569066,
+     "name": "ELAZIĞ YILDIZLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 1
     }
    ]
   },
@@ -19369,6 +19580,47 @@
    ]
   },
   {
+   "id": "mugla-1113",
+   "province": "mugla",
+   "province_name": "Muğla",
+   "title": "DALAMAN KAİZEN BİLGE YAŞAM SPOR KULÜBÜ SATRANÇ TURNUVASI SON KAYIT:17.12.2026 17:00",
+   "event": "DALAMAN KAİZEN BİLGE YAŞAM SPOR KULÜBÜ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569031,
+     "name": "DALAMAN KAİZEN BİLGE YAŞAM SPOR KULUBÜSATRANÇ TURN",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 21
+    },
+    {
+     "id": 1569032,
+     "name": "DALAMAN KAİZEN BİLGE YAŞAM SPOR KULUBÜSATRANÇ TURN",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1569030,
+     "name": "DALAMAN KAİZEN BİLGE YAŞAM SPOR KULUBÜSATRANÇ TURN",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    }
+   ]
+  },
+  {
    "id": "mugla-1114",
    "province": "mugla",
    "province_name": "Muğla",
@@ -19786,6 +20038,52 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mus-155",
+   "province": "mus",
+   "province_name": "Muş",
+   "title": "DÜNYA ENGELLİLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
+   "event": "DÜNYA ENGELLİLER GÜNÜ HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569005,
+     "name": "GSB Yurtlar Arası Satranç TurnuvasıAÇIK",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 13
+    }
+   ]
+  },
+  {
+   "id": "mus-156",
+   "province": "mus",
+   "province_name": "Muş",
+   "title": "2026 GSB YURTLAR ARASI SATRANÇ TURNUVASI",
+   "event": "2026 GSB YURTLAR ARASI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569005,
+     "name": "GSB Yurtlar Arası Satranç TurnuvasıAÇIK",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 13
     }
    ]
   },
@@ -22456,6 +22754,29 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 3
+    }
+   ]
+  },
+  {
+   "id": "trabzon-661",
+   "province": "trabzon",
+   "province_name": "Trabzon",
+   "title": "TÜRKİYE KUPASI SATRANÇ TRABZON İL BİRİNCİLİĞİ 2020 ve Önceki Yıllarda Doğan, T.C. vadantaşı olan ve FIDE'de (TUR) görünen sporcular katılabilir.)",
+   "event": "TÜRKİYE KUPASI SATRANÇ TRABZON İL BİRİNCİLİĞİ YILLARDA DOĞAN, T.C. VADANTAŞI OLAN VE FIDE'DE (TUR) GÖRÜNEN SPORCULAR KATILABİLİR.)",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-18",
+   "cr": [
+    {
+     "id": 1569019,
+     "name": "TRABZON SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-18",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 1,
+     "players": 73
     }
    ]
   },
