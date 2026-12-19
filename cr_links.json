@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:30:41+03:00",
+ "generated_at": "2026-12-19T09:30:02+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -9067,6 +9067,714 @@
    ]
   },
   {
+   "id": "duzce-472",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2014 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-473",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2014 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-474",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2013 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-475",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2013 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-476",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2012 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-477",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2012 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-478",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2011 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-479",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2011 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-480",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2010 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-481",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2010 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-482",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2009 Doğumlu ERKEK",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "duzce-483",
+   "province": "duzce",
+   "province_name": "Düzce",
+   "title": "2009 Doğumlu KIZ",
+   "event": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569825,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569826,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1569828,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1569829,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1569830,
+     "name": "2026 TÜRKİYE YILDIZLAR SATRANÇ ŞAMPİYONASI DÜZCE İ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
    "id": "edirne-802",
    "province": "edirne",
    "province_name": "Edirne",
@@ -10112,7 +10820,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 0,
+     "rounds": 6,
      "players": 3
     },
     {
@@ -10386,6 +11094,15 @@
    "date": "2026-12-19",
    "cr": [
     {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
      "id": 1569611,
      "name": "Küçükler 7 yaş kızlar il birinciliği",
      "from": "2026-12-19",
@@ -10393,6 +11110,29 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "eskisehir-811",
+   "province": "eskisehir",
+   "province_name": "Eskişehir",
+   "title": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ 9 YAŞ GENEL KATEGORİSİ (2018 DOĞUMLU SPORCULAR)",
+   "event": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -10409,6 +11149,15 @@
    "date": "2026-12-19",
    "cr": [
     {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
      "id": 1569611,
      "name": "Küçükler 7 yaş kızlar il birinciliği",
      "from": "2026-12-19",
@@ -10416,6 +11165,29 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "eskisehir-813",
+   "province": "eskisehir",
+   "province_name": "Eskişehir",
+   "title": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ 10 YAŞ GENEL KATEGORİSİ (2017 DOĞUMLU SPORCULAR)",
+   "event": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -10432,6 +11204,15 @@
    "date": "2026-12-19",
    "cr": [
     {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
      "id": 1569611,
      "name": "Küçükler 7 yaş kızlar il birinciliği",
      "from": "2026-12-19",
@@ -10439,6 +11220,52 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "eskisehir-815",
+   "province": "eskisehir",
+   "province_name": "Eskişehir",
+   "title": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ 11 YAŞ GENEL KATEGORİSİ (2016 DOĞUMLU SPORCULAR)",
+   "event": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "eskisehir-816",
+   "province": "eskisehir",
+   "province_name": "Eskişehir",
+   "title": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ 12 YAŞ GENEL KATEGORİSİ (2015 DOĞUMLU SPORCULAR)",
+   "event": "ESKİŞEHİR KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -10454,6 +11281,15 @@
    "flags": [],
    "date": "2026-12-19",
    "cr": [
+    {
+     "id": 1569773,
+     "name": "KÜÇÜKLER ESKİŞEHİR İL BİRİNCİLİĞİ SATRANÇ TURNUVAS",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
     {
      "id": 1569611,
      "name": "Küçükler 7 yaş kızlar il birinciliği",
@@ -12099,7 +12935,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 20
+     "players": 21
     },
     {
      "id": 1569311,
@@ -15146,6 +15982,79 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
+    }
+   ]
+  },
+  {
+   "id": "kars-490",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "2007 - 2020 Yılları ve Arasında Doğan Sporcular (Gençler İl Birinciliği)",
+   "event": "VE ARASINDA DOĞAN SPORCULAR (GENÇLER İL BİRİNCİLİĞİ)",
+   "birth_year_min": 2007,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569865,
+     "name": "GENÇLER SATRANÇ KARS İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 32
+    }
+   ]
+  },
+  {
+   "id": "kars-491",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "1962 ve Önceki Yıllarda Doğan Sporcular (Kıdemli Emektarlar)",
+   "event": "YILLARDA DOĞAN SPORCULAR (KIDEMLİ EMEKTARLAR)",
+   "birth_year_min": null,
+   "birth_year_max": 1962,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569865,
+     "name": "GENÇLER SATRANÇ KARS İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 32
+    }
+   ]
+  },
+  {
+   "id": "kars-492",
+   "province": "kars",
+   "province_name": "Kars",
+   "title": "1977 ve Önceki Yıllarda Doğan Sporcular (Emektarlar)",
+   "event": "EMEKTARLAR SATRANÇ KARS İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 1977,
+   "gender": "open",
+   "flags": [
+    "veterans"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1569865,
+     "name": "GENÇLER SATRANÇ KARS İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 32
     }
    ]
   },
@@ -20118,7 +21027,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -20136,7 +21045,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -20154,7 +21063,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20163,7 +21072,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569618,
@@ -20213,7 +21122,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569608,
@@ -20249,7 +21158,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569629,
@@ -20258,7 +21167,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     }
    ]
   },
@@ -20290,7 +21199,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -20308,7 +21217,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -20326,7 +21235,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20335,7 +21244,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569608,
@@ -20394,7 +21303,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569635,
@@ -20412,7 +21321,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569629,
@@ -20421,7 +21330,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569626,
@@ -20430,7 +21339,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     }
    ]
   },
@@ -20471,7 +21380,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -20489,7 +21398,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -20507,7 +21416,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20516,7 +21425,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     }
    ]
   },
@@ -20566,7 +21475,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569618,
@@ -20593,7 +21502,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569629,
@@ -20602,7 +21511,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     }
    ]
   },
@@ -20625,7 +21534,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -20643,7 +21552,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -20661,7 +21570,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20670,7 +21579,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569608,
@@ -20720,7 +21629,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569628,
@@ -20738,7 +21647,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569635,
@@ -20765,7 +21674,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569626,
@@ -20774,7 +21683,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     }
    ]
   },
@@ -20797,7 +21706,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -20815,7 +21724,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -20833,7 +21742,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20842,7 +21751,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569608,
@@ -20901,7 +21810,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569625,
@@ -20910,7 +21819,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569635,
@@ -20937,7 +21846,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569626,
@@ -20946,7 +21855,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     }
    ]
   },
@@ -20969,7 +21878,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569625,
@@ -20978,7 +21887,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569632,
@@ -20987,7 +21896,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569631,
@@ -21005,7 +21914,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     },
     {
      "id": 1569628,
@@ -21055,7 +21964,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 5
     },
     {
      "id": 1569631,
@@ -21082,7 +21991,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 11
     },
     {
      "id": 1569635,
@@ -21109,7 +22018,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 17
     },
     {
      "id": 1569629,
@@ -21118,7 +22027,7 @@
      "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 0,
-     "players": 10
+     "players": 12
     }
    ]
   },
@@ -23657,6 +24566,15 @@
    "date": "2026-12-19",
    "cr": [
     {
+     "id": 1569858,
+     "name": "HIZLI SATRANÇ MUĞLA İL BİRİNCİLİĞİ TURNUVASI",
+     "from": "2026-12-18",
+     "to": "2026-12-18",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
      "id": 1569483,
      "name": "MİLAS KÜÇÜKLER İLÇE BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
      "from": "2026-12-19",
@@ -23718,15 +24636,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 13
-    },
-    {
-     "id": 1569480,
-     "name": "MİLAS KÜÇÜKLER İLÇE BİRİNCİLİĞİ SATRANÇ TURNUVASI8",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 7
     }
    ]
   },
@@ -23745,6 +24654,15 @@
    "date": "2026-12-20",
    "cr": [
     {
+     "id": 1569858,
+     "name": "HIZLI SATRANÇ MUĞLA İL BİRİNCİLİĞİ TURNUVASI",
+     "from": "2026-12-18",
+     "to": "2026-12-18",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 31
+    },
+    {
      "id": 1569483,
      "name": "MİLAS KÜÇÜKLER İLÇE BİRİNCİLİĞİ SATRANÇ TURNUVASI1",
      "from": "2026-12-19",
@@ -23806,15 +24724,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 13
-    },
-    {
-     "id": 1569480,
-     "name": "MİLAS KÜÇÜKLER İLÇE BİRİNCİLİĞİ SATRANÇ TURNUVASI8",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 7
     }
    ]
   },
@@ -25340,7 +26249,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 25
     },
     {
      "id": 1569513,
@@ -25349,7 +26258,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 11
     },
     {
      "id": 1569510,
@@ -25390,7 +26299,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 25
     },
     {
      "id": 1569513,
@@ -25399,7 +26308,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 11
     },
     {
      "id": 1569510,
@@ -25440,7 +26349,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 25
     },
     {
      "id": 1569513,
@@ -25449,7 +26358,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 11
     },
     {
      "id": 1569510,
@@ -25490,7 +26399,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 25
     },
     {
      "id": 1569513,
@@ -25499,7 +26408,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 12
+     "players": 11
     },
     {
      "id": 1569510,
@@ -26787,7 +27696,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 29
+     "players": 28
     },
     {
      "id": 1569391,
@@ -26796,7 +27705,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 13
+     "players": 12
     },
     {
      "id": 1569393,
@@ -26927,7 +27836,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 29
+     "players": 28
     },
     {
      "id": 1569391,
@@ -26936,7 +27845,7 @@
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
-     "players": 13
+     "players": 12
     },
     {
      "id": 1569393,
