@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:28:12+03:00",
+ "generated_at": "2026-12-19T18:25:35+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -355,7 +355,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 18
     },
     {
@@ -364,7 +364,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -373,7 +373,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 35
     },
     {
@@ -382,7 +382,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -391,7 +391,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 45
     },
     {
@@ -400,7 +400,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     }
    ]
@@ -425,7 +425,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 18
     },
     {
@@ -434,7 +434,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -443,7 +443,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 35
     },
     {
@@ -452,7 +452,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -461,7 +461,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 45
     },
     {
@@ -470,7 +470,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 17
     }
    ]
@@ -785,7 +785,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 55
     },
     {
@@ -794,7 +794,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 64
     }
    ]
@@ -2318,7 +2318,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 43
     },
     {
@@ -2327,7 +2327,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 38
     }
    ]
@@ -2352,7 +2352,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 38
     },
     {
@@ -2361,7 +2361,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 43
     }
    ]
@@ -2644,7 +2644,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 55
     },
     {
@@ -2653,7 +2653,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -2662,7 +2662,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 65
     },
     {
@@ -2671,7 +2671,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 21
     },
     {
@@ -2680,7 +2680,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -2698,7 +2698,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 25
     },
     {
@@ -2707,7 +2707,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 15
     }
    ]
@@ -2732,7 +2732,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -2750,7 +2750,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 25
     },
     {
@@ -2759,7 +2759,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 15
     },
     {
@@ -2768,7 +2768,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 55
     },
     {
@@ -2777,7 +2777,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -2786,7 +2786,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 65
     },
     {
@@ -2795,7 +2795,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 21
     }
    ]
@@ -4743,7 +4743,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -4752,7 +4752,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -4831,7 +4831,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -4840,7 +4840,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -4919,7 +4919,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -4928,7 +4928,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5007,7 +5007,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5016,7 +5016,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5095,7 +5095,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5104,7 +5104,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5183,7 +5183,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5192,7 +5192,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5271,7 +5271,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5280,7 +5280,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5359,7 +5359,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5368,7 +5368,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5447,7 +5447,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5456,7 +5456,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5535,7 +5535,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5544,7 +5544,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5623,7 +5623,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5632,7 +5632,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -5711,7 +5711,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 10
     },
     {
@@ -5720,7 +5720,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     }
    ]
@@ -6650,7 +6650,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 22
     }
    ]
@@ -6684,7 +6684,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 22
     }
    ]
@@ -6709,7 +6709,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 22
     },
     {
@@ -6939,6 +6939,15 @@
    "date": "2026-12-19",
    "cr": [
     {
+     "id": 1570375,
+     "name": "BİNGÖL KÜÇÜKLER KATEGORİSİ İL BİRİNCİLİĞİ11 YAŞ KA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 5
+    },
+    {
      "id": 1570218,
      "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ11 YA",
      "from": "2026-12-19",
@@ -6946,6 +6955,42 @@
      "tempo": "classical",
      "rounds": 2,
      "players": 2
+    },
+    {
+     "id": 1570376,
+     "name": "BİNGÖL KÜÇÜKLER YAŞ KATEGORİSİ İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
+     "id": 1570370,
+     "name": "BİNGÖL YILDIZLAR YAŞ KATEGORİSİ İL BİRİNCİLİĞİ13 Y",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 10
+    },
+    {
+     "id": 1570371,
+     "name": "BİNGÖL YILDIZLAR YAŞ KATEGORİSİ İL BİRİNCİLİĞİ15 Y",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 9
+    },
+    {
+     "id": 1570372,
+     "name": "BİNGÖL YILDIZLAR YAŞ KATEGORİSİ İL BİRİNCİLİĞİ16 Y",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
     }
    ]
   },
@@ -7432,7 +7477,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 4,
      "players": 15
     },
     {
@@ -7502,7 +7547,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 1,
+     "rounds": 4,
      "players": 15
     },
     {
@@ -7556,7 +7601,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -7565,7 +7610,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -8229,7 +8274,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     }
    ]
@@ -8254,7 +8299,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     }
    ]
@@ -8555,7 +8600,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 42
     },
     {
@@ -8564,7 +8609,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 64
     },
     {
@@ -8573,7 +8618,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -8582,7 +8627,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 61
     }
    ]
@@ -10817,7 +10862,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -10826,7 +10871,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -10853,7 +10898,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -10876,7 +10921,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -10885,7 +10930,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -10912,7 +10957,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -10935,7 +10980,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -10944,7 +10989,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -10971,7 +11016,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -10994,7 +11039,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -11003,7 +11048,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -11030,7 +11075,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -11053,7 +11098,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -11062,7 +11107,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -11089,7 +11134,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -11112,7 +11157,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11157,7 +11202,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -11401,7 +11446,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -11410,7 +11455,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     }
    ]
@@ -11462,7 +11507,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -11471,7 +11516,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     }
    ]
@@ -11496,6 +11541,24 @@
      "tempo": "rapid",
      "rounds": 0,
      "players": 30
+    },
+    {
+     "id": 1570400,
+     "name": "GÜLSÜM SEYHAN ÇOCUK AKADEMİSİ HIZLI SATRANÇ TURNUV",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1570397,
+     "name": "GÜLSÜM SEYHAN ÇOCUK AKADEMİSİ HIZLI SATRANÇ TURNUV",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 33
     },
     {
      "id": 1569492,
@@ -11530,6 +11593,24 @@
      "players": 30
     },
     {
+     "id": 1570400,
+     "name": "GÜLSÜM SEYHAN ÇOCUK AKADEMİSİ HIZLI SATRANÇ TURNUV",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1570397,
+     "name": "GÜLSÜM SEYHAN ÇOCUK AKADEMİSİ HIZLI SATRANÇ TURNUV",
+     "from": "2026-12-20",
+     "to": "2026-12-20",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 33
+    },
+    {
      "id": 1569492,
      "name": "GÜLSÜM SEYHAN ÇOCUK AKADEMİSİ HIZLI SATRANÇ TURNUV",
      "from": "2026-12-20",
@@ -11558,7 +11639,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11576,7 +11657,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11594,7 +11675,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11603,7 +11684,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -11635,7 +11716,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11653,7 +11734,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11671,7 +11752,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11680,7 +11761,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -11712,7 +11793,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11730,7 +11811,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11748,7 +11829,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11757,7 +11838,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -11789,7 +11870,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11807,7 +11888,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11825,7 +11906,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11834,7 +11915,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -11866,7 +11947,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11884,7 +11965,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11902,7 +11983,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11911,7 +11992,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -11943,7 +12024,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -11961,7 +12042,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -11979,7 +12060,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -11988,7 +12069,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -12020,7 +12101,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -12038,7 +12119,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -12056,7 +12137,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -12065,7 +12146,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -12097,7 +12178,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 20
     },
     {
@@ -12115,7 +12196,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -12133,7 +12214,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -12142,7 +12223,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 24
     },
     {
@@ -12174,7 +12255,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 23
     },
     {
@@ -12192,7 +12273,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 34
     },
     {
@@ -12210,7 +12291,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 13
     },
     {
@@ -12228,7 +12309,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 26
     },
     {
@@ -12260,7 +12341,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 23
     },
     {
@@ -12278,7 +12359,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 34
     },
     {
@@ -12296,7 +12377,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 13
     },
     {
@@ -12314,7 +12395,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 26
     },
     {
@@ -12346,7 +12427,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 20
     },
     {
@@ -12373,7 +12454,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 15
     },
     {
@@ -12382,7 +12463,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 12
     },
     {
@@ -12409,7 +12490,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 23
     }
    ]
@@ -12432,7 +12513,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 20
     },
     {
@@ -12459,7 +12540,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 15
     },
     {
@@ -12468,7 +12549,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 12
     },
     {
@@ -12495,7 +12576,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 23
     }
    ]
@@ -13619,7 +13700,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 19
     },
     {
@@ -13628,7 +13709,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 9
     },
     {
@@ -13637,7 +13718,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -13673,7 +13754,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 19
     },
     {
@@ -13682,7 +13763,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 12
     }
    ]
@@ -13770,7 +13851,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 19
     }
    ]
@@ -13965,7 +14046,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 11
     },
     {
@@ -14001,7 +14082,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 23
     },
     {
@@ -14010,7 +14091,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 19
     },
     {
@@ -17034,7 +17115,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 25
     },
     {
@@ -17077,7 +17158,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 25
     }
    ]
@@ -17111,7 +17192,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 25
     }
    ]
@@ -20500,1038 +20581,6 @@
    ]
   },
   {
-   "id": "kirklareli-243",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (13 Yaş Kategorisi 2014 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2014,
-   "birth_year_max": 2014,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-244",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (13 Yaş KIZ Kategorisi 2014 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2014,
-   "birth_year_max": 2014,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-10",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-245",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (14 Yaş Kategorisi 2013 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2013,
-   "birth_year_max": 2013,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-246",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (14 Yaş KIZ Kategorisi 2013 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2013,
-   "birth_year_max": 2013,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-247",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (15 Yaş Kategorisi 2012 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2012,
-   "birth_year_max": 2012,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-248",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (15 Yaş KIZ Kategorisi 2012 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2012,
-   "birth_year_max": 2012,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-249",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (16 Yaş Kategorisi 2011 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2011,
-   "birth_year_max": 2011,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-250",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (16 Yaş KIZ Kategorisi 2011 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2011,
-   "birth_year_max": 2011,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-251",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (17 Yaş Kategorisi 2010 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2010,
-   "birth_year_max": 2010,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-252",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (17 Yaş KIZ Kategorisi 2010 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2010,
-   "birth_year_max": 2010,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-253",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (18 Yaş Kategorisi 2009 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2009,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
-   "id": "kirklareli-254",
-   "province": "kirklareli",
-   "province_name": "Kırklareli",
-   "title": "YILDIZLAR İl Birinciliği (18 Yaş KIZ Kategorisi 2009 Doğumlu Sporcular)",
-   "event": "YILDIZLAR İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2009,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-11",
-   "cr": [
-    {
-     "id": 1559234,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1559238,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559240,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559244,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1559245,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559247,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1559249,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1559250,
-     "name": "Yıldızlar (13-18) Kırklareli İl Birinciliği Satran",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    }
-   ]
-  },
-  {
    "id": "kocaeli-806",
    "province": "kocaeli",
    "province_name": "Kocaeli",
@@ -21603,7 +20652,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 17
     },
     {
@@ -21621,7 +20670,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 16
     },
     {
@@ -21630,8 +20679,8 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
-     "players": 15
+     "rounds": 3,
+     "players": 11
     },
     {
      "id": 1569394,
@@ -21691,7 +20740,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 17
     },
     {
@@ -21709,7 +20758,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 16
     },
     {
@@ -21718,8 +20767,8 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
-     "players": 15
+     "rounds": 3,
+     "players": 11
     },
     {
      "id": 1569394,
@@ -21752,8 +20801,8 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 58
+     "rounds": 3,
+     "players": 47
     },
     {
      "id": 1569443,
@@ -21763,6 +20812,24 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 21
+    },
+    {
+     "id": 1570331,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 18
+    },
+    {
+     "id": 1570332,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 50
     },
     {
      "id": 1569445,
@@ -21783,40 +20850,22 @@
      "players": 17
     },
     {
-     "id": 1569448,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 41
-    },
-    {
-     "id": 1569449,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1569434,
+     "id": 1570337,
      "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 2,
-     "players": 51
+     "players": 14
     },
     {
-     "id": 1569435,
+     "id": 1570338,
      "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
-     "players": 22
+     "rounds": 3,
+     "players": 36
     }
    ]
   },
@@ -21840,8 +20889,8 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 58
+     "rounds": 3,
+     "players": 47
     },
     {
      "id": 1569443,
@@ -21851,6 +20900,24 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 21
+    },
+    {
+     "id": 1570331,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 18
+    },
+    {
+     "id": 1570332,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 50
     },
     {
      "id": 1569445,
@@ -21871,40 +20938,22 @@
      "players": 17
     },
     {
-     "id": 1569448,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 41
-    },
-    {
-     "id": 1569449,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 6
-    },
-    {
-     "id": 1569434,
+     "id": 1570337,
      "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 2,
-     "players": 51
+     "players": 14
     },
     {
-     "id": 1569435,
+     "id": 1570338,
      "name": "KÜÇÜKLER (7-12) SATRANÇ KOCAELİ İL BİRİNCİLİĞİ****",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
-     "players": 22
+     "rounds": 3,
+     "players": 36
     }
    ]
   },
@@ -22007,7 +21056,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 31
     },
     {
@@ -22016,7 +21065,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -22025,7 +21074,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 4,
      "players": 33
     },
     {
@@ -22043,8 +21092,17 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 27
+    },
+    {
+     "id": 1569847,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ KONYA İL BİRİNCİLİĞİ TURNU",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     },
     {
      "id": 1569517,
@@ -22063,15 +21121,6 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 12
-    },
-    {
-     "id": 1569520,
-     "name": "KÜÇÜKLER (7-12) SATRANÇ KONYA İL BİRİNCİLİĞİ TURNU",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 34
     }
    ]
   },
@@ -22087,24 +21136,6 @@
    "flags": [],
    "date": "2026-12-19",
    "cr": [
-    {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
     {
      "id": 1569608,
      "name": "KÜTAHYA Küçükler il birinciliği7 YAŞ GENEL",
@@ -22133,8 +21164,26 @@
      "players": 9
     },
     {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
+    },
+    {
      "id": 1569628,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
@@ -22210,24 +21259,6 @@
      "players": 8
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569608,
      "name": "KÜTAHYA Küçükler il birinciliği7 YAŞ GENEL",
      "from": "2026-12-19",
@@ -22244,6 +21275,24 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 16
+    },
+    {
+     "id": 1569632,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 17
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
     }
    ]
   },
@@ -22278,24 +21327,6 @@
      "players": 8
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569632,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ GENEL",
      "from": "2026-12-19",
@@ -22314,8 +21345,26 @@
      "players": 9
     },
     {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
+    },
+    {
      "id": 1569628,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
@@ -22391,24 +21440,6 @@
      "players": 25
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569635,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ9 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -22416,6 +21447,24 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 16
+    },
+    {
+     "id": 1569632,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 17
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
     }
    ]
   },
@@ -22439,24 +21488,6 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 26
-    },
-    {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
     },
     {
      "id": 1569635,
@@ -22486,8 +21517,26 @@
      "players": 9
     },
     {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
+    },
+    {
      "id": 1569628,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
@@ -22572,22 +21621,22 @@
      "players": 26
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "id": 1569632,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
-     "players": 12
+     "rounds": 3,
+     "players": 17
     },
     {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
      "from": "2026-12-19",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 6
+     "rounds": 3,
+     "players": 12
     }
    ]
   },
@@ -22623,25 +21672,25 @@
     },
     {
      "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "id": 1569628,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
      "from": "2026-12-19",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 5,
      "players": 6
     },
     {
-     "id": 1569628,
-     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
@@ -22735,24 +21784,6 @@
      "players": 8
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569635,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ9 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -22760,6 +21791,24 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 16
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     }
    ]
   },
@@ -22777,11 +21826,11 @@
    "cr": [
     {
      "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 2,
+     "rounds": 3,
      "players": 12
     },
     {
@@ -22789,15 +21838,6 @@
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ KIZLAR",
      "from": "2026-12-19",
      "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
      "tempo": "classical",
      "rounds": 5,
      "players": 6
@@ -22819,6 +21859,15 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 9
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     },
     {
      "id": 1569625,
@@ -22871,15 +21920,6 @@
      "players": 6
     },
     {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
-    },
-    {
      "id": 1569631,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -22887,6 +21927,15 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 9
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
     },
     {
      "id": 1569625,
@@ -22907,15 +21956,6 @@
      "players": 8
     },
     {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569635,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ9 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -22932,6 +21972,15 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 17
+    },
+    {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
     }
    ]
   },
@@ -22949,9 +21998,9 @@
    "cr": [
     {
      "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
      "from": "2026-12-19",
-     "to": "2026-12-19",
+     "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 5,
      "players": 6
@@ -22964,15 +22013,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 5
-    },
-    {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
     },
     {
      "id": 1569632,
@@ -22991,6 +22031,15 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 9
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
     },
     {
      "id": 1569628,
@@ -23043,15 +22092,6 @@
      "players": 5
     },
     {
-     "id": 1569626,
-     "name": "KÜTAHYA KÜÇÜKLER 12 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-19",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 6
-    },
-    {
      "id": 1569631,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ10 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -23070,6 +22110,15 @@
      "players": 6
     },
     {
+     "id": 1569626,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ12 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
      "id": 1569616,
      "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ8 YAŞ KIZLAR",
      "from": "2026-12-19",
@@ -23077,15 +22126,6 @@
      "tempo": "classical",
      "rounds": 7,
      "players": 8
-    },
-    {
-     "id": 1569629,
-     "name": "KÜTAHYA KÜÇÜKLER 11 YAŞ GENEL İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 12
     },
     {
      "id": 1569635,
@@ -23104,6 +22144,15 @@
      "tempo": "classical",
      "rounds": 3,
      "players": 17
+    },
+    {
+     "id": 1569629,
+     "name": "KÜTAHYA KÜÇÜKLER İL BİRİNCİLİĞİ11 YAŞ GENEL",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 12
     }
    ]
   },
@@ -25054,7 +24103,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 9
     },
     {
      "id": 1569353,
@@ -25063,7 +24112,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 22
     },
     {
      "id": 1569357,
@@ -25106,7 +24155,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 9
     },
     {
      "id": 1569353,
@@ -25115,7 +24164,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 22
     },
     {
      "id": 1569357,
@@ -25158,7 +24207,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 9
     },
     {
      "id": 1569353,
@@ -25167,7 +24216,7 @@
      "to": "2026-12-20",
      "tempo": "rapid",
      "rounds": 0,
-     "players": 0
+     "players": 22
     },
     {
      "id": 1569357,
@@ -25210,7 +24259,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25246,7 +24295,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -25264,7 +24313,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -25382,7 +24431,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25400,7 +24449,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 13
     },
     {
@@ -25409,7 +24458,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25445,7 +24494,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     }
    ]
@@ -25764,7 +24813,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25800,7 +24849,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -25818,7 +24867,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     }
    ]
@@ -25852,7 +24901,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25888,7 +24937,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -25906,7 +24955,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     }
    ]
@@ -25931,7 +24980,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     },
     {
@@ -25949,7 +24998,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -25985,7 +25034,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 10
     },
     {
@@ -26046,7 +25095,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 11
     },
     {
@@ -26082,7 +25131,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 9
     }
    ]
@@ -26191,7 +25240,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 5,
      "players": 9
     },
     {
@@ -26223,7 +25272,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 5,
      "players": 9
     },
     {
@@ -27287,7 +26336,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 19
     },
     {
@@ -27296,7 +26345,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 64
     }
    ]
@@ -27350,6 +26399,67 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 22
+    }
+   ]
+  },
+  {
+   "id": "ordu-331",
+   "province": "ordu",
+   "province_name": "Ordu",
+   "title": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ",
+   "event": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
+   "cr": [
+    {
+     "id": 1570305,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ 10 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 18
+    },
+    {
+     "id": 1570306,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ 10 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
+    },
+    {
+     "id": 1570307,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ 11 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 10
+    },
+    {
+     "id": 1570309,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ 11 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
+    },
+    {
+     "id": 1570311,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ ORDU İL BİRİNCİLİĞİ 12 YA",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 12
     }
    ]
   },
@@ -27442,202 +26552,45 @@
    ]
   },
   {
-   "id": "rize-501",
-   "province": "rize",
-   "province_name": "Rize",
-   "title": "Küçükler İl Birinciliği 10 Yaş Kız (2017)",
-   "event": "KÜÇÜKLER İL BİRİNCİLİĞİ (2017)",
-   "birth_year_min": 2017,
-   "birth_year_max": 2017,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569512,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 25
-    },
-    {
-     "id": 1569513,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 11
-    },
-    {
-     "id": 1569510,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 29
-    },
-    {
-     "id": 1569511,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "rize-502",
-   "province": "rize",
-   "province_name": "Rize",
-   "title": "Küçükler İl Birinciliği 10 Yaş (2017)",
-   "event": "KÜÇÜKLER İL BİRİNCİLİĞİ (2017)",
-   "birth_year_min": 2017,
-   "birth_year_max": 2017,
+   "id": "osmaniye-442",
+   "province": "osmaniye",
+   "province_name": "Osmaniye",
+   "title": "Yıldızlar(13-18) Satranç Osmaniye İl Birinciliği 2026",
+   "event": "YILDIZLAR(13-18) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ 2026",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
    "gender": "open",
-   "flags": [],
-   "date": "2026-12-18",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-19",
    "cr": [
     {
-     "id": 1569512,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
+     "id": 1570421,
+     "name": "YILDIZLAR (13-18) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ1",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
-     "players": 25
+     "rounds": 4,
+     "players": 9
     },
     {
-     "id": 1569513,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
+     "id": 1570422,
+     "name": "YILDIZLAR (13-18) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ1",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
-     "players": 11
+     "rounds": 6,
+     "players": 3
     },
     {
-     "id": 1569510,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
+     "id": 1570419,
+     "name": "YILDIZLAR (13-18) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ1",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
-     "players": 29
-    },
-    {
-     "id": 1569511,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "rize-503",
-   "province": "rize",
-   "province_name": "Rize",
-   "title": "Küçükler İl Birinciliği 9 Yaş Kız (2018)",
-   "event": "KÜÇÜKLER İL BİRİNCİLİĞİ (2018)",
-   "birth_year_min": 2018,
-   "birth_year_max": 2018,
-   "gender": "female",
-   "flags": [],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569512,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 25
-    },
-    {
-     "id": 1569513,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 11
-    },
-    {
-     "id": 1569510,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 29
-    },
-    {
-     "id": 1569511,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "rize-504",
-   "province": "rize",
-   "province_name": "Rize",
-   "title": "Küçükler İl Birinciliği 9 Yaş (2018)",
-   "event": "KÜÇÜKLER İL BİRİNCİLİĞİ (2018)",
-   "birth_year_min": 2018,
-   "birth_year_max": 2018,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569512,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 25
-    },
-    {
-     "id": 1569513,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ10 Y",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 11
-    },
-    {
-     "id": 1569510,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 29
-    },
-    {
-     "id": 1569511,
-     "name": "RİZE KÜÇÜKLER 9-10 YAŞ SATRANÇ İL BİRİNCİLİĞİ9 YA",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 3,
-     "players": 12
+     "rounds": 4,
+     "players": 9
     }
    ]
   },
@@ -29367,7 +28320,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 16
     },
     {
@@ -29385,7 +28338,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 19
     },
     {
@@ -29417,7 +28370,7 @@
      "from": "2026-12-18",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 73
     },
     {
@@ -29426,7 +28379,7 @@
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
-     "rounds": 3,
+     "rounds": 4,
      "players": 64
     }
    ]
