@@ -1,27 +1,28 @@
 {
- "generated_at": "2026-12-19T21:20:18+03:00",
- "duration_s": 132.8,
- "provinces_scraped": 75,
- "records_total": 1194,
+ "generated_at": "2026-12-20T06:27:47+03:00",
+ "duration_s": 164.3,
+ "provinces_scraped": 77,
+ "records_total": 1201,
  "listed": 679,
- "open": 151,
- "new_this_run": 0,
- "new_ids": [],
- "cr_linked": 422,
- "cr_index": {
-  "window": 1940,
-  "indexed": 1680,
-  "fetched": 241,
-  "failed": 0,
-  "pending": 0,
-  "keys": 43609
- },
+ "open": 155,
+ "new_this_run": 7,
+ "new_ids": [
+  "bursa-708",
+  "konya-1007",
+  "konya-1006",
+  "konya-1005",
+  "konya-1004",
+  "konya-1003",
+  "trabzon-662"
+ ],
+ "cr_linked": null,
+ "cr_index": null,
  "errors": [
-  "artvin: liste boş geldi (51199 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "karabuk: liste boş geldi (39019 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "kastamonu: liste boş geldi (33816 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "konya: liste boş geldi (129506 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 2 kayıt korundu",
-  "nigde: liste boş geldi (45631 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "trabzon: liste boş geldi (68596 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "artvin: liste boş geldi (51277 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "karabuk: liste boş geldi (34037 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "kastamonu: liste boş geldi (33583 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "nigde: liste boş geldi (45762 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "chess-results: chess-results turnuva araması boş geldi (sayfa beklenen biçimde değil)",
+  "chess-results dizini: turnuva araması alınamadı"
  ]
 }
