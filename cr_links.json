@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:38:24+03:00",
+ "generated_at": "2026-12-21T21:31:55+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -4406,74 +4406,6 @@
      "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 6,
-     "players": 22
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1124",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ 1977 ve Önceki Yıllarda Doğan Sporcular",
-   "event": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ YILLARDA DOĞAN SPORCULAR",
-   "birth_year_min": null,
-   "birth_year_max": 1977,
-   "gender": "open",
-   "flags": [
-    "veterans"
-   ],
-   "date": "2026-12-17",
-   "cr": [
-    {
-     "id": 1569201,
-     "name": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1569161,
-     "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    }
-   ]
-  },
-  {
-   "id": "balikesir-1125",
-   "province": "balikesir",
-   "province_name": "Balıkesir",
-   "title": "KIDEMLİ EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ 1962 ve Önceki Yıllarda Doğan Sporcular",
-   "event": "KIDEMLİ EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ YILLARDA DOĞAN SPORCULAR",
-   "birth_year_min": null,
-   "birth_year_max": 1962,
-   "gender": "open",
-   "flags": [
-    "veterans"
-   ],
-   "date": "2026-12-17",
-   "cr": [
-    {
-     "id": 1569201,
-     "name": "EMEKTARLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1569161,
-     "name": "TÜRKİYE KADINLAR SATRANÇ BALIKESİR İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
      "players": 22
     }
    ]
@@ -17537,6 +17469,214 @@
    ]
   },
   {
+   "id": "mersin-1055",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin Yıldızlar İl Birinciliği Kız Sporcular",
+   "event": "MERSİN YILDIZLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1056",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin Yıldızlar İl Birinciliği Genel Sporcular",
+   "event": "MERSİN YILDIZLAR İL BİRİNCİLİĞİ SPORCULAR",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1057",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin Küçükler (7-8 Yaş) İl Birinciliği Genel",
+   "event": "MERSİN KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1058",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin Küçükler (7-8 Yaş) İl Birinciliği Kız Sporcular",
+   "event": "MERSİN KÜÇÜKLER İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
    "id": "mersin-1059",
    "province": "mersin",
    "province_name": "Mersin",
@@ -17585,6 +17725,42 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 19
+    },
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -17689,6 +17865,214 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 19
+    }
+   ]
+  },
+  {
+   "id": "mersin-1067",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 8 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1068",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 10 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1069",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 14 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1070",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası Açık Kategori",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -18694,15 +19078,6 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1564456,
-     "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 9
-    },
-    {
      "id": 1564352,
      "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
      "from": "2026-12-12",
@@ -18712,13 +19087,13 @@
      "players": 14
     },
     {
-     "id": 1564353,
+     "id": 1564456,
      "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 15
+     "rounds": 5,
+     "players": 9
     },
     {
      "id": 1564451,
@@ -18728,6 +19103,15 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 10
+    },
+    {
+     "id": 1564353,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
     },
     {
      "id": 1564357,
@@ -19028,21 +19412,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -19107,21 +19491,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -19186,21 +19570,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -19265,21 +19649,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -19344,21 +19728,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -19423,21 +19807,21 @@
    "date": "2026-12-15",
    "cr": [
     {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
      "id": 1566414,
      "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
      "from": "2026-12-15",
      "to": "2026-12-16",
      "tempo": "classical",
      "rounds": 6,
+     "players": 40
+    },
+    {
+     "id": 1566471,
+     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
+     "from": "2026-12-15",
+     "to": "2026-12-16",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 40
     },
     {
@@ -20280,13 +20664,49 @@
      "players": 16
     },
     {
-     "id": 1563774,
+     "id": 1563782,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
      "to": "2026-12-11",
      "tempo": "classical",
      "rounds": 0,
-     "players": 4
+     "players": 10
+    },
+    {
+     "id": 1563784,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563788,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1563790,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563792,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
     },
     {
      "id": 1563776,
@@ -20305,42 +20725,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 12
-    },
-    {
-     "id": 1563779,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 2
-    },
-    {
-     "id": 1563795,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
-    },
-    {
-     "id": 1563782,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
-    },
-    {
-     "id": 1563784,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 2
     }
    ]
   },
