@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-21T12:45:21+03:00",
- "duration_s": 137.7,
+ "generated_at": "2026-12-21T15:40:38+03:00",
+ "duration_s": 119.9,
  "provinces_scraped": 80,
  "records_total": 1240,
  "listed": 540,
  "open": 172,
- "new_this_run": 1,
- "new_ids": [
-  "samsun-871"
- ],
+ "new_this_run": 0,
+ "new_ids": [],
  "cr_linked": 290,
  "cr_index": {
   "window": 1972,
@@ -19,6 +17,6 @@
   "keys": 43547
  },
  "errors": [
-  "nigde: liste boş geldi (45762 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "nigde: liste boş geldi (45843 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
