@@ -1,27 +1,24 @@
 {
- "generated_at": "2026-12-21T09:55:03+03:00",
- "duration_s": 198.7,
+ "generated_at": "2026-12-21T12:45:21+03:00",
+ "duration_s": 137.7,
  "provinces_scraped": 80,
- "records_total": 1239,
- "listed": 539,
- "open": 171,
- "new_this_run": 4,
+ "records_total": 1240,
+ "listed": 540,
+ "open": 172,
+ "new_this_run": 1,
  "new_ids": [
-  "izmir-2306",
-  "izmir-2305",
-  "izmir-2304",
-  "izmir-2303"
+  "samsun-871"
  ],
- "cr_linked": 291,
+ "cr_linked": 290,
  "cr_index": {
-  "window": 1973,
+  "window": 1972,
   "indexed": 1691,
-  "fetched": 368,
+  "fetched": 7,
   "failed": 0,
   "pending": 0,
   "keys": 43547
  },
  "errors": [
-  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "nigde: liste boş geldi (45762 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:57:56+03:00",
+ "generated_at": "2026-12-21T12:47:32+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -19010,94 +19010,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 11
-    }
-   ]
-  },
-  {
-   "id": "samsun-866",
-   "province": "samsun",
-   "province_name": "Samsun",
-   "title": "2026-2027 KÜÇÜKLER (7-8-9 YAŞ) SAMSUN İL BİRİNCİLİĞİ",
-   "event": "KÜÇÜKLER SAMSUN İL BİRİNCİLİĞİ",
-   "birth_year_min": 2018,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-06",
-   "cr": [
-    {
-     "id": 1558612,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
-    {
-     "id": 1558613,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1558619,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 26
-    },
-    {
-     "id": 1558621,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
-     "id": 1558622,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1558623,
-     "name": "2026-2027 KÜÇÜKLER (10-11-12 YAŞ) SAMSUN İL BİRİNC",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1564340,
-     "name": "2026-2027 SAMSUN EMEKTARLAR SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1564292,
-     "name": "2026-2027 SAMSUN GENÇLER SATRANÇ İL BİRİNCİLİĞİ(20",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 47
     }
    ]
   },
