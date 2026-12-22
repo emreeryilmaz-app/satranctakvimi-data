@@ -1,31 +1,24 @@
 {
- "generated_at": "2026-12-22T12:38:37+03:00",
- "duration_s": 142.6,
+ "generated_at": "2026-12-22T15:36:17+03:00",
+ "duration_s": 143.6,
  "provinces_scraped": 80,
- "records_total": 1252,
- "listed": 544,
- "open": 181,
- "new_this_run": 8,
+ "records_total": 1253,
+ "listed": 545,
+ "open": 182,
+ "new_this_run": 1,
  "new_ids": [
-  "edirne-819",
-  "kayseri-798",
-  "kayseri-797",
-  "kars-497",
-  "kars-496",
-  "kars-495",
-  "kars-494",
-  "tunceli-87"
+  "aydin-1046"
  ],
  "cr_linked": 297,
  "cr_index": {
-  "window": 1990,
-  "indexed": 1694,
-  "fetched": 9,
+  "window": 1991,
+  "indexed": 1695,
+  "fetched": 6,
   "failed": 0,
   "pending": 0,
-  "keys": 43604
+  "keys": 43623
  },
  "errors": [
-  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "nigde: liste boş geldi (45635 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }

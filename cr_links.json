@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:40:53+03:00",
+ "generated_at": "2026-12-22T15:38:34+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -17584,7 +17584,7 @@
    "flags": [
     "birth_years_from_age"
    ],
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "cr": [
     {
      "id": 1571820,
@@ -17636,7 +17636,7 @@
    "flags": [
     "birth_years_from_age"
    ],
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "cr": [
     {
      "id": 1571820,
@@ -20379,6 +20379,29 @@
    ]
   },
   {
+   "id": "tunceli-87",
+   "province": "tunceli",
+   "province_name": "Tunceli",
+   "title": "2026-2027 TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "event": "TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-24",
+   "cr": [
+    {
+     "id": 1572088,
+     "name": "2026-2027 Tunceli Gağan Hızlı Satranç Turnuvası",
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
    "id": "usak-283",
    "province": "usak",
    "province_name": "Uşak",
@@ -21590,29 +21613,6 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 16
-    }
-   ]
-  },
-  {
-   "id": "tunceli-87",
-   "province": "tunceli",
-   "province_name": "Tunceli",
-   "title": "2026-2027 TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
-   "event": "TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
-   "birth_year_min": null,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [],
-   "date": "2026-12-24",
-   "cr": [
-    {
-     "id": 1572088,
-     "name": "2026-2027 Tunceli Gağan Hızlı Satranç Turnuvası",
-     "from": "2026-12-24",
-     "to": "2026-12-25",
-     "tempo": "rapid",
-     "rounds": 0,
-     "players": 0
     }
    ]
   }
