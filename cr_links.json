@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:38:48+03:00",
+ "generated_at": "2026-12-22T19:04:52+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -11031,10 +11031,10 @@
    "title": "BYCHESS.COM 2. ELO SATRANÇ TURNUVASI",
    "event": "BYCHESS.COM 2. ELO SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-04",
    "cr": [
@@ -11056,10 +11056,10 @@
    "title": "BYCHESS.COM 1. UKD SATRANÇ TURNUVASI",
    "event": "BYCHESS.COM 1. UKD SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-18",
    "cr": [
@@ -11080,11 +11080,11 @@
    "province_name": "İstanbul",
    "title": "BEYKOZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "event": "BEYKOZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2015,
+   "birth_year_min": null,
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-27",
    "cr": [
@@ -11169,10 +11169,10 @@
    "title": "PENDİK ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "event": "PENDİK ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-20",
    "cr": [
@@ -11260,7 +11260,7 @@
    "birth_year_max": 2018,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-20",
    "cr": [
@@ -11345,10 +11345,10 @@
    "title": "ÜMRANİYE ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "event": "ÜMRANİYE ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-20",
    "cr": [
@@ -11436,7 +11436,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-04",
    "cr": [
@@ -11521,10 +11521,10 @@
    "title": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "event": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-27",
    "cr": [
@@ -11612,7 +11612,7 @@
    "birth_year_max": 2020,
    "gender": "female",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-27",
    "cr": [
@@ -11700,7 +11700,7 @@
    "birth_year_max": 2016,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-11-27",
    "cr": [
@@ -11785,10 +11785,10 @@
    "title": "NAZMİ ARIKAN FEN BİLİMLERİ OKULLARI KAVACIK 2. SATRANÇ TURNUVASI",
    "event": "NAZMİ ARIKAN FEN BİLİMLERİ OKULLARI KAVACIK 2. SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-18",
    "cr": [
@@ -11813,7 +11813,7 @@
    "birth_year_max": 2014,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -11901,7 +11901,7 @@
    "birth_year_max": 2017,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-04",
    "cr": [
@@ -11989,7 +11989,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -12077,7 +12077,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -12165,7 +12165,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-04",
    "cr": [
@@ -12249,11 +12249,11 @@
    "province_name": "İstanbul",
    "title": "İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ / PENDİK 7 GENEL",
    "event": "İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ / PENDİK 7",
-   "birth_year_min": null,
-   "birth_year_max": null,
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "all_ages"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -12341,7 +12341,7 @@
    "birth_year_max": 2018,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -12429,7 +12429,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-17",
    "cr": [
@@ -12517,7 +12517,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_age"
+    "birth_years_from_guide"
    ],
    "date": "2026-12-19",
    "cr": [
@@ -19443,6 +19443,162 @@
      "tempo": "rapid",
      "rounds": 5,
      "players": 19
+    }
+   ]
+  },
+  {
+   "id": "mersin-1063",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası 8 Yaş ve Altı",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1064",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası 12 Yaş ve Altı",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1065",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası Açık Kategori",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1571820,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571822,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571823,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1571824,
+     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
