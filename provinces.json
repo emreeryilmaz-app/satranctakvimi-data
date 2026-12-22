@@ -237,7 +237,8 @@
   "name": "İstanbul",
   "slug": "istanbul",
   "site": "https://istanbul.tsf.org.tr",
-  "registration_enabled": true
+  "registration_enabled": true,
+  "system": "temsilcilikler"
  },
  {
   "name": "İzmir",
