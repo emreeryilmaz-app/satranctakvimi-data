@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:04:52+03:00",
+ "generated_at": "2026-12-22T20:46:10+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -11036,8 +11036,26 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "cr": [
+    {
+     "id": 1558244,
+     "name": "BEYOĞLU BELEDİYESİ SATRANÇ TURNUVASIA KATEGORİSİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 38
+    },
+    {
+     "id": 1558247,
+     "name": "BEYOĞLU BELEDİYESİ SATRANÇ TURNUVASIB KATEGORİSİ",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 57
+    },
     {
      "id": 1558617,
      "name": "BYCHESS.COM 2. ELO SATRANÇ TURNUVASI",
@@ -11046,6 +11064,51 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 29
+    },
+    {
+     "id": 1558258,
+     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 12
+    },
+    {
+     "id": 1558259,
+     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 6
+    },
+    {
+     "id": 1558262,
+     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 23
+    },
+    {
+     "id": 1558264,
+     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 3
+    },
+    {
+     "id": 1558266,
+     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 15
     }
    ]
   },
@@ -11061,16 +11124,79 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "cr": [
     {
-     "id": 1569876,
-     "name": "BYCHESS.COM 1. UKD SATRANÇ TURNUVASI",
+     "id": 1569595,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 6,
-     "players": 64
+     "players": 37
+    },
+    {
+     "id": 1569596,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 29
+    },
+    {
+     "id": 1569597,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
+    },
+    {
+     "id": 1569598,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 24
+    },
+    {
+     "id": 1569599,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
+    },
+    {
+     "id": 1569600,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 16
+    },
+    {
+     "id": 1569588,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
+    },
+    {
+     "id": 1569589,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 21
     }
    ]
   },
@@ -11086,7 +11212,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "cr": [
     {
      "id": 1553148,
@@ -11174,71 +11300,8 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "cr": [
-    {
-     "id": 1553148,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 39
-    },
-    {
-     "id": 1553146,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 51
-    },
-    {
-     "id": 1553144,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 50
-    },
-    {
-     "id": 1553141,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1551972,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
-    },
-    {
-     "id": 1551970,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1551973,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
     {
      "id": 1548075,
      "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
@@ -11247,6 +11310,69 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 14
+    },
+    {
+     "id": 1548073,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 12
+    },
+    {
+     "id": 1548071,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 29
+    },
+    {
+     "id": 1546785,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 33
+    },
+    {
+     "id": 1546787,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 11
+    },
+    {
+     "id": 1546783,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 36
+    },
+    {
+     "id": 1546784,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 21
+    },
+    {
+     "id": 1546756,
+     "name": "PENDİK 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVASI",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 53
     }
    ]
   },
@@ -11262,7 +11388,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "cr": [
     {
      "id": 1546785,
@@ -11301,40 +11427,31 @@
      "players": 21
     },
     {
-     "id": 1552815,
-     "name": "KÜÇÜKLER SATRANÇ İSTANBUL-PENDİK GRUBU İL BİRİNCİL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
+     "id": 1548075,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 5
+     "rounds": 6,
+     "players": 14
     },
     {
-     "id": 1552816,
-     "name": "KÜÇÜKLER SATRANÇ İSTANBUL-PENDİK GRUBU İL BİRİNCİL",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
+     "id": 1548073,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 22
+     "rounds": 6,
+     "players": 12
     },
     {
-     "id": 1553133,
-     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
+     "id": 1548071,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1553132,
-     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
-     "from": "2026-11-28",
-     "to": "2026-11-28",
-     "tempo": "classical",
-     "rounds": 2,
-     "players": 2
+     "rounds": 6,
+     "players": 29
     }
    ]
   },
@@ -11350,71 +11467,8 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "cr": [
-    {
-     "id": 1553148,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 39
-    },
-    {
-     "id": 1553146,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 51
-    },
-    {
-     "id": 1553144,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 50
-    },
-    {
-     "id": 1553141,
-     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1551972,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 14
-    },
-    {
-     "id": 1551970,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 15
-    },
-    {
-     "id": 1551973,
-     "name": "KÖYCEĞİZ 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
-     "from": "2026-11-28",
-     "to": "2026-11-29",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 36
-    },
     {
      "id": 1548075,
      "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
@@ -11423,6 +11477,69 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 14
+    },
+    {
+     "id": 1548073,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 12
+    },
+    {
+     "id": 1548071,
+     "name": "BORSA İSTANBUL ANADOLU LİSESİ 24 KASIM ÖĞRETMENLER",
+     "from": "2026-11-22",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 29
+    },
+    {
+     "id": 1546785,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 33
+    },
+    {
+     "id": 1546787,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 11
+    },
+    {
+     "id": 1546783,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 36
+    },
+    {
+     "id": 1546784,
+     "name": "KÜÇÜKLER (9-10 YAŞ) SATRANÇ İSTANBUL-ESENYURT GRUB",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 21
+    },
+    {
+     "id": 1546797,
+     "name": "ÜMRANİYE 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
+     "from": "2026-11-21",
+     "to": "2026-11-22",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 28
     }
    ]
   },
@@ -11438,17 +11555,8 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "cr": [
-    {
-     "id": 1558340,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-04",
-     "to": "2026-12-05",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
     {
      "id": 1558346,
      "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
@@ -11511,6 +11619,15 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 28
+    },
+    {
+     "id": 1558339,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 7,
+     "players": 7
     }
    ]
   },
@@ -11526,7 +11643,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "cr": [
     {
      "id": 1553148,
@@ -11614,7 +11731,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "cr": [
     {
      "id": 1552815,
@@ -11635,58 +11752,58 @@
      "players": 22
     },
     {
-     "id": 1558340,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-04",
-     "to": "2026-12-05",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
-    {
-     "id": 1558346,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 51
-    },
-    {
-     "id": 1558347,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
+     "id": 1553133,
+     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
      "tempo": "classical",
      "rounds": 5,
-     "players": 27
+     "players": 19
     },
     {
-     "id": 1558348,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
+     "id": 1553132,
+     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
+     "from": "2026-11-28",
+     "to": "2026-11-28",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 2
+    },
+    {
+     "id": 1553131,
+     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 9
+    },
+    {
+     "id": 1553130,
+     "name": "KÜÇÜKLER (11-12 YAŞ) SATRANÇ İSTANBUL-SANCAKTEPE G",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 4
+    },
+    {
+     "id": 1553148,
+     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
      "tempo": "classical",
      "rounds": 6,
      "players": 39
     },
     {
-     "id": 1558349,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
+     "id": 1553146,
+     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 10
-    },
-    {
-     "id": 1558351,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 27
+     "rounds": 6,
+     "players": 51
     }
    ]
   },
@@ -11702,7 +11819,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "cr": [
     {
      "id": 1553133,
@@ -11759,22 +11876,22 @@
      "players": 22
     },
     {
-     "id": 1558340,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-04",
-     "to": "2026-12-05",
+     "id": 1553148,
+     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
      "tempo": "classical",
      "rounds": 6,
-     "players": 42
+     "players": 39
     },
     {
-     "id": 1558258,
-     "name": "KÜÇÜKLER (10-12 YAŞ) SATRANÇ İSTANBUL-BAHÇELİEVLER",
-     "from": "2026-12-05",
-     "to": "2026-12-06",
+     "id": 1553146,
+     "name": "İSTANBUL 24 KASIM ÖĞRETMENLER GÜNÜ SATRANÇ TURNUVA",
+     "from": "2026-11-28",
+     "to": "2026-11-29",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 12
+     "rounds": 6,
+     "players": 51
     }
    ]
   },
@@ -11790,7 +11907,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "cr": [
     {
      "id": 1569356,
@@ -11800,6 +11917,69 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 46
+    },
+    {
+     "id": 1569595,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 37
+    },
+    {
+     "id": 1569596,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 29
+    },
+    {
+     "id": 1569597,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
+    },
+    {
+     "id": 1569598,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 24
+    },
+    {
+     "id": 1569599,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
+    },
+    {
+     "id": 1569600,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 16
+    },
+    {
+     "id": 1569588,
+     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 6,
+     "players": 35
     }
    ]
   },
@@ -11815,7 +11995,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "cr": [
     {
      "id": 1563745,
@@ -11854,40 +12034,40 @@
      "players": 5
     },
     {
-     "id": 1569595,
-     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
+     "id": 1564214,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 6,
-     "players": 37
+     "players": 33
     },
     {
-     "id": 1569596,
-     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
+     "id": 1564216,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 6,
-     "players": 29
+     "rounds": 5,
+     "players": 22
     },
     {
-     "id": 1569597,
-     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
+     "id": 1564217,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
      "tempo": "classical",
      "rounds": 6,
-     "players": 35
+     "players": 33
     },
     {
-     "id": 1569598,
-     "name": "2026-2027 İSTANBUL KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
+     "id": 1564218,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 6,
-     "players": 24
+     "rounds": 5,
+     "players": 10
     }
    ]
   },
@@ -11903,7 +12083,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "cr": [
     {
      "id": 1558258,
@@ -11960,15 +12140,6 @@
      "players": 5
     },
     {
-     "id": 1558340,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-04",
-     "to": "2026-12-05",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
-    {
      "id": 1558346,
      "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
      "from": "2026-12-05",
@@ -11976,6 +12147,15 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 51
+    },
+    {
+     "id": 1558347,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 27
     }
    ]
   },
@@ -11989,7 +12169,7 @@
    "birth_year_max": 2020,
    "gender": "open",
    "flags": [
-    "birth_years_from_guide"
+    "birth_years_from_age"
    ],
    "date": "2026-12-11",
    "cr": [
@@ -12079,7 +12259,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "cr": [
     {
      "id": 1563745,
@@ -12167,7 +12347,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "cr": [
     {
      "id": 1558368,
@@ -12206,15 +12386,6 @@
      "players": 11
     },
     {
-     "id": 1558340,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
-     "from": "2026-12-04",
-     "to": "2026-12-05",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 42
-    },
-    {
      "id": 1558346,
      "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
      "from": "2026-12-05",
@@ -12240,6 +12411,15 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 39
+    },
+    {
+     "id": 1558349,
+     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-ÜMRANİYE GRUB",
+     "from": "2026-12-05",
+     "to": "2026-12-06",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 10
     }
    ]
   },
@@ -12255,7 +12435,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "cr": [
     {
      "id": 1563745,
@@ -12343,7 +12523,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "cr": [
     {
      "id": 1563745,
@@ -12431,7 +12611,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-17",
+   "date": "2026-12-19",
    "cr": [
     {
      "id": 1569595,
@@ -12519,7 +12699,7 @@
    "flags": [
     "birth_years_from_guide"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "cr": [
     {
      "id": 1570696,
