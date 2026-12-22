@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:43:28+03:00",
+ "generated_at": "2026-12-22T12:40:53+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -10969,21 +10969,21 @@
      "players": 11
     },
     {
-     "id": 1569311,
-     "name": "Isparta December ELO Chess Tournament7 Yaş",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
      "id": 1569269,
      "name": "Isparta December ELO Chess Tournament7 Yaş",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1569311,
+     "name": "Isparta December ELO Chess Tournament7 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 5,
      "players": 5
     },
     {
@@ -17584,7 +17584,7 @@
    "flags": [
     "birth_years_from_age"
    ],
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "cr": [
     {
      "id": 1571820,
@@ -17636,7 +17636,7 @@
    "flags": [
     "birth_years_from_age"
    ],
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "cr": [
     {
      "id": 1571820,
@@ -19078,15 +19078,6 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1564352,
-     "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 14
-    },
-    {
      "id": 1564456,
      "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
      "from": "2026-12-12",
@@ -19096,13 +19087,13 @@
      "players": 9
     },
     {
-     "id": 1564451,
+     "id": 1564352,
      "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
-     "rounds": 5,
-     "players": 10
+     "rounds": 0,
+     "players": 14
     },
     {
      "id": 1564353,
@@ -19112,6 +19103,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 15
+    },
+    {
+     "id": 1564451,
+     "name": "KÜÇÜKLER (10-12) SATRANÇ OSMANİYE İL BİRİNCİLİĞİ10",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 10
     },
     {
      "id": 1564357,
@@ -20655,15 +20655,6 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1563769,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 16
-    },
-    {
      "id": 1563782,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
@@ -20725,6 +20716,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 12
+    },
+    {
+     "id": 1563779,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
     }
    ]
   },
@@ -21590,6 +21590,29 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 16
+    }
+   ]
+  },
+  {
+   "id": "tunceli-87",
+   "province": "tunceli",
+   "province_name": "Tunceli",
+   "title": "2026-2027 TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "event": "TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-24",
+   "cr": [
+    {
+     "id": 1572088,
+     "name": "2026-2027 Tunceli Gağan Hızlı Satranç Turnuvası",
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
     }
    ]
   }
