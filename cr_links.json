@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:28:14+03:00",
+ "generated_at": "2026-12-22T23:24:24+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -20913,6 +20913,24 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 22
+    },
+    {
+     "id": 1564379,
+     "name": "KÜÇÜKLER (7-9) SATRANÇ ORDU İL BİRİNCİLİĞİ 9 YAŞ K",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 7,
+     "players": 8
+    },
+    {
+     "id": 1564373,
+     "name": "KÜÇÜKLER (7-9) SATRANÇ ORDU İL BİRİNCİLİĞİ 8 YAŞ K",
+     "from": "2026-12-12",
+     "to": "2026-12-13",
+     "tempo": "classical",
+     "rounds": 7,
+     "players": 7
     }
    ]
   },
@@ -22287,6 +22305,31 @@
      "from": "2026-12-12",
      "to": "2026-12-13",
      "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "tunceli-87",
+   "province": "tunceli",
+   "province_name": "Tunceli",
+   "title": "2026-2027 TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "event": "TUNCELİ GAĞAN HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2026-12-24",
+   "cr": [
+    {
+     "id": 1572088,
+     "name": "2026-2027 Tunceli Gağan Hızlı Satranç Turnuvası",
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "tempo": "rapid",
      "rounds": 0,
      "players": 0
     }
