@@ -1,22 +1,25 @@
 {
- "generated_at": "2026-12-22T23:21:06+03:00",
- "duration_s": 250.0,
+ "generated_at": "2026-12-23T06:38:13+03:00",
+ "duration_s": 281.8,
  "provinces_scraped": 80,
  "records_total": 1287,
- "listed": 577,
- "open": 240,
+ "listed": 575,
+ "open": 241,
  "new_this_run": 0,
  "new_ids": [],
- "cr_linked": 321,
+ "cr_linked": 312,
  "cr_index": {
-  "window": 1993,
-  "indexed": 1697,
-  "fetched": 2,
+  "window": 1869,
+  "indexed": 1574,
+  "fetched": 8,
   "failed": 0,
   "pending": 0,
-  "keys": 43647
+  "keys": 39311
  },
  "errors": [
-  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "istanbul-20591: ortak sistem okunamadı: ortak sistem başvuru sayfası beklenen biçimde değil (bakım / hata sayfası)",
+  "istanbul-20537: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "istanbul-20550: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ]
 }
