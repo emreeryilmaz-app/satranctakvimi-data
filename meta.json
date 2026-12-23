@@ -1,22 +1,23 @@
 {
- "generated_at": "2026-12-23T12:39:10+03:00",
- "duration_s": 247.4,
+ "generated_at": "2026-12-23T15:35:34+03:00",
+ "duration_s": 277.2,
  "provinces_scraped": 80,
  "records_total": 1287,
  "listed": 574,
- "open": 241,
+ "open": 242,
  "new_this_run": 0,
  "new_ids": [],
- "cr_linked": 312,
+ "cr_linked": 313,
  "cr_index": {
-  "window": 1872,
-  "indexed": 1575,
-  "fetched": 31,
+  "window": 1876,
+  "indexed": 1576,
+  "fetched": 10,
   "failed": 0,
   "pending": 0,
-  "keys": 39336
+  "keys": 39348
  },
  "errors": [
-  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "nigde: liste boş geldi (45632 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "istanbul-20357: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:42:29+03:00",
+ "generated_at": "2026-12-23T15:39:13+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -10858,6 +10858,31 @@
      "tempo": "rapid",
      "rounds": 6,
      "players": 60
+    }
+   ]
+  },
+  {
+   "id": "igdir-87",
+   "province": "igdir",
+   "province_name": "Iğdır",
+   "title": "KÜÇÜKLER (7-12) SATRANÇ IĞDIR BİRİNCİLİĞİ TURNUVASI",
+   "event": "KÜÇÜKLER (7-12) SATRANÇ IĞDIR BİRİNCİLİĞİ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1572587,
+     "name": "TUZLUCA KÜÇÜKLER (KIZAR) OKULSPORLARI SATRANÇ TURN",
+     "from": "2026-12-23",
+     "to": "2026-12-23",
+     "tempo": "classical",
+     "rounds": 3,
+     "players": 18
     }
    ]
   },
