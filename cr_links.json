@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:38:37+03:00",
+ "generated_at": "2026-12-24T21:30:18+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -472,6 +472,31 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 17
+    }
+   ]
+  },
+  {
+   "id": "adana-948",
+   "province": "adana",
+   "province_name": "Adana",
+   "title": "TÜRKİYE KUPASI ADANA SATRANÇ İL BİRİNCİLİĞİ 2026",
+   "event": "TÜRKİYE KUPASI ADANA SATRANÇ İL BİRİNCİLİĞİ 2026",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573287,
+     "name": "TÜRKİYE KUPASI SATRANÇ ADANA İL BİRİNCİLİĞİ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 125
     }
    ]
   },
@@ -5405,6 +5430,414 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 218
+    }
+   ]
+  },
+  {
+   "id": "canakkale-777",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 9 YAŞ GENEL KATEGORİSİ (2018 DOĞUMLU SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "canakkale-778",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 9 YAŞ KIZLAR KATEGORİSİ (2018 DOĞUMLU KIZ SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "canakkale-779",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 8 YAŞ GENEL KATEGORİSİ (2019 DOĞUMLU SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "canakkale-780",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 8 YAŞ KIZLAR KATEGORİSİ (2019 DOĞUMLU KIZ SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "canakkale-781",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 7 YAŞ GENEL KATEGORİSİ (2020 DOĞUMLU SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    }
+   ]
+  },
+  {
+   "id": "canakkale-782",
+   "province": "canakkale",
+   "province_name": "Çanakkale",
+   "title": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ 7 YAŞ KIZLAR KATEGORİSİ (2020 DOĞUMLU KIZ SPORCULAR)",
+   "event": "ÇANAKKALE KÜÇÜKLER SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573256,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573257,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573258,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573259,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 20
+    },
+    {
+     "id": 1573260,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 38
+    },
+    {
+     "id": 1573261,
+     "name": "ÇANAKKALE KÜÇÜKLER 7-8-9 YAS SATRANÇ İL BİRİNCİLİĞ",
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
     }
    ]
   },
@@ -18794,13 +19227,67 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1573215,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1573217,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573218,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1573220,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573221,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -18809,25 +19296,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1571823,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1571824,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
+     "players": 4
     }
    ]
   },
@@ -18846,13 +19315,67 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
+    },
+    {
+     "id": 1573215,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 9
+    },
+    {
+     "id": 1573217,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573218,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 24
+    },
+    {
+     "id": 1573220,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573221,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -18861,25 +19384,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1571823,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
-    },
-    {
-     "id": 1571824,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 0
+     "players": 4
     }
    ]
   },
@@ -18904,7 +19409,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -18913,7 +19418,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -18922,7 +19427,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -18931,7 +19436,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
     },
     {
      "id": 1573028,
@@ -18943,22 +19448,31 @@
      "players": 0
     },
     {
-     "id": 1573029,
-     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
-     "from": "2026-12-27",
-     "to": "2026-12-27",
-     "tempo": "rapid",
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 22
     },
     {
-     "id": 1573030,
-     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
-     "from": "2026-12-27",
-     "to": "2026-12-27",
-     "tempo": "rapid",
+     "id": 1573215,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 9
+    },
+    {
+     "id": 1573217,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
     }
    ]
   },
@@ -18983,7 +19497,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -18992,7 +19506,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19001,7 +19515,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19010,7 +19524,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
     },
     {
      "id": 1573028,
@@ -19022,22 +19536,31 @@
      "players": 0
     },
     {
-     "id": 1573029,
-     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
-     "from": "2026-12-27",
-     "to": "2026-12-27",
-     "tempo": "rapid",
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 22
     },
     {
-     "id": 1573030,
-     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
-     "from": "2026-12-27",
-     "to": "2026-12-27",
-     "tempo": "rapid",
+     "id": 1573215,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 9
+    },
+    {
+     "id": 1573217,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
     }
    ]
   },
@@ -19098,7 +19621,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -19107,7 +19630,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19116,7 +19639,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19125,7 +19648,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
     }
    ]
   },
@@ -19444,7 +19967,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -19453,7 +19976,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19462,7 +19985,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19471,7 +19994,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
     },
     {
      "id": 1573029,
@@ -19490,6 +20013,15 @@
      "tempo": "rapid",
      "rounds": 0,
      "players": 0
+    },
+    {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
     }
    ]
   },
@@ -19541,7 +20073,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -19550,7 +20082,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19559,7 +20091,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19568,7 +20100,16 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
+    },
+    {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
     }
    ]
   },
@@ -19620,7 +20161,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -19629,7 +20170,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19638,7 +20179,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19647,7 +20188,16 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
+    },
+    {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
     }
    ]
   },
@@ -19699,7 +20249,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 16
     },
     {
      "id": 1571822,
@@ -19708,7 +20258,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 4
     },
     {
      "id": 1571823,
@@ -19717,7 +20267,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 29
     },
     {
      "id": 1571824,
@@ -19726,7 +20276,16 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 11
+    },
+    {
+     "id": 1573214,
+     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 22
     }
    ]
   },
@@ -21070,6 +21629,31 @@
    ]
   },
   {
+   "id": "sakarya-702",
+   "province": "sakarya",
+   "province_name": "Sakarya",
+   "title": "Kadınlar İl Birinciliği",
+   "event": "KADINLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573207,
+     "name": "Turkiye_Kadınlar_Satranc_Sakarya_İl_BirinciligiAÇI",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    }
+   ]
+  },
+  {
    "id": "tekirdag-1078",
    "province": "tekirdag",
    "province_name": "Tekirdağ",
@@ -22072,6 +22656,15 @@
      "tempo": "rapid",
      "rounds": 0,
      "players": 0
+    },
+    {
+     "id": 1573249,
+     "name": "TUNCELİ GAĞAN SATRANÇ TURNUVASI",
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "tempo": "classical",
+     "rounds": 4,
+     "players": 16
     }
    ]
   },
