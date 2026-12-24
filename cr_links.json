@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:45:39+03:00",
+ "generated_at": "2026-12-24T12:42:51+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -5380,6 +5380,31 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 22
+    }
+   ]
+  },
+  {
+   "id": "bursa-708",
+   "province": "bursa",
+   "province_name": "Bursa",
+   "title": "2026-2027 TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI",
+   "event": "TÜRKİYE KUPASI SATRANÇ BURSA İL BİRİNCİLİĞİ SEÇME TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1572953,
+     "name": "2026-2027 TÜRKİYE KUPASI BURSA İL BİRİNCİLİĞİ SEÇM",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 218
     }
    ]
   },
@@ -18907,6 +18932,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -18957,6 +19009,33 @@
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
      "rounds": 0,
      "players": 0
     }
@@ -19207,6 +19286,135 @@
    ]
   },
   {
+   "id": "mersin-1063",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası 8 Yaş ve Altı",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1064",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası 12 Yaş ve Altı",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": 2015,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1065",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Tarsus'un Kurtuluşu 18. Hızlı Satranç Turnuvası Açık Kategori",
+   "event": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2026-12-27",
+   "cr": [
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
    "id": "mersin-1067",
    "province": "mersin",
    "province_name": "Mersin",
@@ -19220,6 +19428,15 @@
    ],
    "date": "2026-12-27",
    "cr": [
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
     {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
@@ -19255,6 +19472,24 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 0
+    },
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
     }
    ]
   },
@@ -19272,6 +19507,33 @@
    ],
    "date": "2026-12-27",
    "cr": [
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
     {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
@@ -19325,6 +19587,33 @@
    "date": "2026-12-27",
    "cr": [
     {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
      "from": "2026-12-26",
@@ -19376,6 +19665,33 @@
    ],
    "date": "2026-12-27",
    "cr": [
+    {
+     "id": 1573029,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI12",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573028,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASI8 Y",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1573030,
+     "name": "TARSUS'UN KURTULUŞU 18. HIZLI SATRANÇ TURNUVASIAÇI",
+     "from": "2026-12-27",
+     "to": "2026-12-27",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 0
+    },
     {
      "id": 1571820,
      "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
