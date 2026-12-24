@@ -1,27 +1,29 @@
 {
- "generated_at": "2026-12-23T21:32:15+03:00",
- "duration_s": 254.3,
+ "generated_at": "2026-12-24T06:38:51+03:00",
+ "duration_s": 305.4,
  "provinces_scraped": 78,
- "records_total": 1288,
- "listed": 574,
- "open": 245,
- "new_this_run": 1,
+ "records_total": 1290,
+ "listed": 578,
+ "open": 247,
+ "new_this_run": 2,
  "new_ids": [
-  "karabuk-512"
+  "adana-949",
+  "bursa-709"
  ],
- "cr_linked": 313,
+ "cr_linked": 312,
  "cr_index": {
-  "window": 1876,
-  "indexed": 1576,
-  "fetched": 9,
+  "window": 1874,
+  "indexed": 1574,
+  "fetched": 43,
   "failed": 0,
   "pending": 0,
-  "keys": 39348
+  "keys": 39281
  },
  "errors": [
-  "nigde: liste boş geldi (45839 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "istanbul-20357: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "nigde: liste boş geldi (45641 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "istanbul-20550: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "istanbul-20460: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "tunceli: liste boş geldi (34618 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "usak: liste boş geldi (55721 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "usak: liste boş geldi (55644 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
