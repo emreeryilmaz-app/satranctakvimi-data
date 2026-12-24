@@ -1,30 +1,24 @@
 {
- "generated_at": "2026-12-24T12:39:40+03:00",
- "duration_s": 254.4,
- "provinces_scraped": 79,
+ "generated_at": "2026-12-24T15:37:01+03:00",
+ "duration_s": 234.6,
+ "provinces_scraped": 78,
  "records_total": 1294,
  "listed": 582,
- "open": 250,
- "new_this_run": 4,
- "new_ids": [
-  "nigde-608",
-  "nigde-607",
-  "nigde-606",
-  "nigde-605"
- ],
+ "open": 249,
+ "new_this_run": 0,
+ "new_ids": [],
  "cr_linked": 316,
  "cr_index": {
-  "window": 1879,
-  "indexed": 1576,
+  "window": 1880,
+  "indexed": 1577,
   "fetched": 10,
   "failed": 0,
   "pending": 0,
-  "keys": 39622
+  "keys": 39644
  },
  "errors": [
-  "istanbul-20131: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "istanbul-20551: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "tunceli: liste boş geldi (34618 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "usak: liste boş geldi (55721 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "igdir: liste boş geldi (62823 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "tunceli: liste boş geldi (34182 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "usak: liste boş geldi (55725 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
