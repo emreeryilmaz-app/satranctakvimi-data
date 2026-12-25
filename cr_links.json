@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:42:43+03:00",
+ "generated_at": "2026-12-25T15:55:34+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -482,10 +482,10 @@
    "title": "TÜRKİYE KUPASI ADANA SATRANÇ İL BİRİNCİLİĞİ 2026",
    "event": "TÜRKİYE KUPASI ADANA SATRANÇ İL BİRİNCİLİĞİ 2026",
    "birth_year_min": null,
-   "birth_year_max": 2020,
+   "birth_year_max": null,
    "gender": "open",
    "flags": [
-    "birth_years_from_guide"
+    "all_ages"
    ],
    "date": "2026-12-25",
    "cr": [
@@ -5188,6 +5188,31 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 4
+    }
+   ]
+  },
+  {
+   "id": "burdur-390",
+   "province": "burdur",
+   "province_name": "Burdur",
+   "title": "TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ",
+   "event": "TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573624,
+     "name": "TÜRKİYE KUPASI SATRANÇ BURDUR İL BİRİNCİLİĞİ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 55
     }
    ]
   },
@@ -13189,13 +13214,31 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13205,6 +13248,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13221,13 +13291,31 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13237,6 +13325,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13253,13 +13368,31 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13269,6 +13402,33 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13285,13 +13445,22 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13301,6 +13470,42 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13317,13 +13522,22 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13333,6 +13547,42 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13349,13 +13599,22 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13365,6 +13624,92 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 26
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    }
+   ]
+  },
+  {
+   "id": "izmir-2303",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI A KATEGORİSİ [2012 VE ÖNCEKİ DOĞUMLU SPORCULAR]",
+   "event": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-25",
+   "cr": [
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
     }
    ]
   },
@@ -13381,13 +13726,58 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13413,13 +13803,58 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -13445,13 +13880,58 @@
    "date": "2026-12-26",
    "cr": [
     {
+     "id": 1573660,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası8 Yaş",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 28
+    },
+    {
+     "id": 1573665,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası10 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 54
+    },
+    {
+     "id": 1573672,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç Turnuvası14 Ya",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 36
+    },
+    {
+     "id": 1573673,
+     "name": "Dünya Türk Dili Ailesi Günü Satranç TurnuvasıA Kat",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 63
+    },
+    {
+     "id": 1573518,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 40
+    },
+    {
      "id": 1573341,
      "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
      "from": "2026-12-26",
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 27
+     "players": 26
     },
     {
      "id": 1573339,
@@ -22783,10 +23263,10 @@
    "title": "Kadınlar İl Birinciliği",
    "event": "KADINLAR İL BİRİNCİLİĞİ",
    "birth_year_min": null,
-   "birth_year_max": 2020,
+   "birth_year_max": null,
    "gender": "female",
    "flags": [
-    "birth_years_from_guide"
+    "all_ages"
    ],
    "date": "2026-12-26",
    "cr": [
@@ -24267,6 +24747,2070 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 4
+    }
+   ]
+  },
+  {
+   "id": "yalova-963",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2020 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2020",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-964",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2019 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2019",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-965",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2018 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2018",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-966",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2017 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2017",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-967",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2016 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2016",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-968",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2015 GENEL",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2015",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-969",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2020 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2020",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-970",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2019 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2019",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-971",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2018 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2018",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-972",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2017 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2017",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-973",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2016 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2016",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-974",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2015 KIZLAR",
+   "event": "2026 YALOVA KÜÇÜKLER İL BİRİNCİLİĞİ 2015",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573544,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1573545,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ11 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    },
+    {
+     "id": 1573546,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573548,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ12 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573535,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 53
+    },
+    {
+     "id": 1573536,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ7 YAŞ",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    }
+   ]
+  },
+  {
+   "id": "yalova-975",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-976",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2013 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2013",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-977",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-978",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2011 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2011",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-979",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2010 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2010",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-980",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2009 GENEL",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2009",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-981",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014",
+   "birth_year_min": 2014,
+   "birth_year_max": 2014,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-982",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2013 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2013",
+   "birth_year_min": 2013,
+   "birth_year_max": 2013,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-983",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012",
+   "birth_year_min": 2012,
+   "birth_year_max": 2012,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-984",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2011 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2011",
+   "birth_year_min": 2011,
+   "birth_year_max": 2011,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-985",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2010 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2010",
+   "birth_year_min": 2010,
+   "birth_year_max": 2010,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    }
+   ]
+  },
+  {
+   "id": "yalova-986",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2009 KIZLAR",
+   "event": "2026 YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2009",
+   "birth_year_min": 2009,
+   "birth_year_max": 2009,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573738,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2009",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1573736,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2011",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573739,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2012 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573734,
+     "name": "YALOVA YILDIZLAR İL BİRİNCİLİĞİ 2014 DOĞUMLULAR",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 17
+    },
+    {
+     "id": 1573737,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİNCİLİĞİ 2013",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 8
+    },
+    {
+     "id": 1573735,
+     "name": "YALOVA YILDIZLAR YAŞ GRUPLARI İL BİRİBCİLİĞİ 2010",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 7
+    },
+    {
+     "id": 1573542,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573543,
+     "name": "KÜÇÜKLER (7-12) SATRANÇ YALOVA İL BİRİNCİLİĞİ10 YA",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
     }
    ]
   },
