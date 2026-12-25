@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:30:18+03:00",
+ "generated_at": "2026-12-25T06:42:43+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -496,7 +496,7 @@
      "to": "2026-12-27",
      "tempo": "classical",
      "rounds": 0,
-     "players": 125
+     "players": 124
     }
    ]
   },
@@ -13177,6 +13177,294 @@
    ]
   },
   {
+   "id": "izmir-2297",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ [2016-2013 DOĞUMLU SPORCULAR]",
+   "event": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2298",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ [2018-2017 DOĞUMLU SPORCULAR]",
+   "event": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2299",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI 08 YAŞ VE ALTI KATEGORİSİ [2020-2019 DOĞUMLU SPORCULAR]",
+   "event": "TED İZMİR KOLEJİ SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2300",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ [2016-2013 DOĞUMLU SPORCULAR]",
+   "event": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2301",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ [2018-2017 DOĞUMLU SPORCULAR]",
+   "event": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2302",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI 08 YAŞ VE ALTI KATEGORİSİ [2020-2019 DOĞUMLU SPORCULAR]",
+   "event": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2304",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI 14 YAŞ VE ALTI KATEGORİSİ [2016-2013 DOĞUMLU SPORCULAR]",
+   "event": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2305",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI 10 YAŞ VE ALTI KATEGORİSİ [2018-2017 DOĞUMLU SPORCULAR]",
+   "event": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": 2018,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
+   "id": "izmir-2306",
+   "province": "izmir",
+   "province_name": "İzmir",
+   "title": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI 08 YAŞ VE ALTI KATEGORİSİ [2020-2019 DOĞUMLU SPORCULAR]",
+   "event": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573341,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 27
+    },
+    {
+     "id": 1573339,
+     "name": "BEYDAĞ MEHMET AKİF ERSOY'U ANMA HAFTASI SATRANÇ TU",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 26
+    }
+   ]
+  },
+  {
    "id": "karabuk-511",
    "province": "karabuk",
    "province_name": "Karabük",
@@ -19213,6 +19501,866 @@
    ]
   },
   {
+   "id": "malatya-375",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2020 - 07 YAŞ - KIZ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2020,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-376",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2019 - 08 YAŞ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-377",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2019 - 08 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2019,
+   "birth_year_max": 2019,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-379",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2018 - 09 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2018,
+   "birth_year_max": 2018,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-380",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER (DT: 2017 - 10 YAŞ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-381",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2017 - 10 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2017,
+   "birth_year_max": 2017,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-382",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2016 - 11 YAŞ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-383",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2016 - 11 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2016,
+   "birth_year_max": 2016,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-384",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2015 - 12 YAŞ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "open",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
+   "id": "malatya-385",
+   "province": "malatya",
+   "province_name": "Malatya",
+   "title": "KÜÇÜKLER ( DT: 2015 - 12 YAŞ - KIZ ) SATRANÇ MALATYA İL BİRİNCİLİĞİ YÖNERGESİ 26 - 27 ARALIK 2026",
+   "event": "KÜÇÜKLER SATRANÇ MALATYA İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2015,
+   "gender": "female",
+   "flags": [],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573349,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 37
+    },
+    {
+     "id": 1573350,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 15
+    },
+    {
+     "id": 1573351,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 10
+    },
+    {
+     "id": 1573352,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573354,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 16
+    },
+    {
+     "id": 1573355,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1573343,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 19
+    },
+    {
+     "id": 1573344,
+     "name": "Küçükler (7-12 Yaş) Satranç Malatya İl Birinciliği",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    }
+   ]
+  },
+  {
    "id": "mersin-1055",
    "province": "mersin",
    "province_name": "Mersin",
@@ -19260,7 +20408,7 @@
      "to": "2026-12-26",
      "tempo": "classical",
      "rounds": 0,
-     "players": 24
+     "players": 25
     },
     {
      "id": 1573220,
@@ -19348,7 +20496,7 @@
      "to": "2026-12-26",
      "tempo": "classical",
      "rounds": 0,
-     "players": 24
+     "players": 25
     },
     {
      "id": 1573220,
@@ -22841,6 +23989,31 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 14
+    }
+   ]
+  },
+  {
+   "id": "usak-285",
+   "province": "usak",
+   "province_name": "Uşak",
+   "title": "TÜRKİYE KUPASI UŞAK SATRANÇ İL BİRİNCİLİĞİ",
+   "event": "TÜRKİYE KUPASI UŞAK SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2026-12-26",
+   "cr": [
+    {
+     "id": 1573378,
+     "name": "Türkiye Kupası Uşak İl Birinciliği Satranç Turnuva",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 70
     }
    ]
   },

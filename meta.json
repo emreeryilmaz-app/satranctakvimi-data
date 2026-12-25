@@ -1,27 +1,23 @@
 {
- "generated_at": "2026-12-24T21:27:18+03:00",
- "duration_s": 237.3,
- "provinces_scraped": 77,
+ "generated_at": "2026-12-25T06:39:24+03:00",
+ "duration_s": 258.4,
+ "provinces_scraped": 79,
  "records_total": 1294,
  "listed": 553,
- "open": 232,
+ "open": 218,
  "new_this_run": 0,
  "new_ids": [],
- "cr_linked": 324,
+ "cr_linked": 344,
  "cr_index": {
-  "window": 1897,
-  "indexed": 1598,
-  "fetched": 48,
+  "window": 1904,
+  "indexed": 1605,
+  "fetched": 41,
   "failed": 0,
   "pending": 0,
-  "keys": 40330
+  "keys": 40400
  },
  "errors": [
-  "antalya: liste boş geldi (38814 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 6 kayıt korundu",
-  "istanbul-20550: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "istanbul-20460: ortak sistem okunamadı: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "ordu: liste boş geldi (41618 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "tunceli: liste boş geldi (33973 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "usak: liste boş geldi (55310 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
+  "antalya: liste boş geldi (38811 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 6 kayıt korundu",
+  "ordu: liste boş geldi (41618 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
