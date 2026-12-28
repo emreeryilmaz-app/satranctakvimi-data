@@ -1,32 +1,35 @@
 {
- "generated_at": "2026-12-28T00:43:15+03:00",
- "duration_s": 173.6,
+ "generated_at": "2026-12-28T13:39:20+03:00",
+ "duration_s": 214.3,
  "provinces_scraped": 73,
- "records_total": 1310,
- "listed": 417,
- "open": 112,
- "new_this_run": 2,
+ "records_total": 1315,
+ "listed": 421,
+ "open": 113,
+ "new_this_run": 5,
  "new_ids": [
-  "gumushane-109",
-  "rize-521"
+  "kayseri-803",
+  "kayseri-802",
+  "kayseri-801",
+  "kayseri-800",
+  "kayseri-799"
  ],
- "cr_linked": 329,
+ "cr_linked": 328,
  "cr_index": {
   "window": 2076,
   "indexed": 1750,
-  "fetched": 29,
+  "fetched": 230,
   "failed": 0,
   "pending": 0,
   "keys": 44288
  },
  "errors": [
-  "antalya: liste boş geldi (39882 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 6 kayıt korundu",
+  "antalya: liste boş geldi (38604 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 6 kayıt korundu",
   "artvin: liste boş geldi (35841 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "erzurum: liste boş geldi (25970 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 12 kayıt korundu",
+  "erzurum: liste boş geldi (26045 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 12 kayıt korundu",
   "igdir: liste boş geldi (73268 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "ordu: liste boş geldi (41618 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "sanliurfa: liste boş geldi (31963 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
-  "sirnak: liste boş geldi (77054 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "ordu: liste boş geldi (41828 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "sanliurfa: liste boş geldi (32040 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
+  "sirnak: liste boş geldi (77055 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu",
   "trabzon: liste boş geldi (39461 bayt: ' TSF İl Temsilciliği body {background: url(/templates/ca_cloudbase2_j17/images/patterns/pattern_3.png) center top no-repeat #173254;}body a, body a:hover {color'); önceki 1 kayıt korundu"
  ]
 }
