@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:41:43+03:00",
+ "generated_at": "2026-12-29T00:52:08+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -8544,21 +8544,21 @@
      "players": 11
     },
     {
-     "id": 1569269,
-     "name": "Isparta December ELO Chess Tournament7 Yaş",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 5
-    },
-    {
      "id": 1569311,
      "name": "Isparta December ELO Chess Tournament7 Yaş",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 5,
+     "players": 5
+    },
+    {
+     "id": 1569269,
+     "name": "Isparta December ELO Chess Tournament7 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 5
     },
     {
@@ -20176,15 +20176,6 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1563774,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 4
-    },
-    {
      "id": 1563769,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
@@ -20246,6 +20237,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 2
+    },
+    {
+     "id": 1563778,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
     }
    ]
   },
