@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:10:22+03:00",
+ "generated_at": "2026-12-30T21:55:12+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -15958,6 +15958,214 @@
    ]
   },
   {
+   "id": "mersin-1067",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 8 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2019,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1576646,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI8 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576647,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI10 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576648,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI14 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576649,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASIAÇIK KATEGORİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1068",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 10 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2017,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1576647,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI10 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576648,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI14 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576646,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI8 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576649,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASIAÇIK KATEGORİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1069",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası 14 Yaş ve Altı",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": 2013,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1576648,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI14 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576647,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI10 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576646,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI8 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576649,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASIAÇIK KATEGORİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
+   "id": "mersin-1070",
+   "province": "mersin",
+   "province_name": "Mersin",
+   "title": "Mersin'in Kurtuluşu Satranç Turnuvası Açık Kategori",
+   "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1576647,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI10 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576648,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI14 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576646,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASI8 YAŞ VE ALTI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    },
+    {
+     "id": 1576649,
+     "name": "MERSİNİN KURTULUŞU SATRANÇ TURNUVASIAÇIK KATEGORİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 0
+    }
+   ]
+  },
+  {
    "id": "mugla-1109",
    "province": "mugla",
    "province_name": "Muğla",
@@ -16481,6 +16689,31 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 9
+    }
+   ]
+  },
+  {
+   "id": "mugla-1124",
+   "province": "mugla",
+   "province_name": "Muğla",
+   "title": "TÜRKİYE KUPASI SATRANÇ MUĞLA İL BİRİNCİLİĞİ SON KAYIT TARİHİ 30.12.2026 SAAT 17.00",
+   "event": "TÜRKİYE KUPASI SATRANÇ MUĞLA İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-01",
+   "cr": [
+    {
+     "id": 1576744,
+     "name": "TÜRKİYE KUPASI MUĞLA SATRANÇ İL BİRİNCİLİĞİ SATRAN",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 85
     }
    ]
   },
