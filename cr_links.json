@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:55:12+03:00",
+ "generated_at": "2026-12-31T13:02:01+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -8553,21 +8553,21 @@
      "players": 11
     },
     {
-     "id": 1569269,
-     "name": "Isparta December ELO Chess Tournament7 Yaş",
-     "from": "2026-12-19",
-     "to": "2026-12-20",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 5
-    },
-    {
      "id": 1569311,
      "name": "Isparta December ELO Chess Tournament7 Yaş",
      "from": "2026-12-19",
      "to": "2026-12-20",
      "tempo": "classical",
      "rounds": 5,
+     "players": 5
+    },
+    {
+     "id": 1569269,
+     "name": "Isparta December ELO Chess Tournament7 Yaş",
+     "from": "2026-12-19",
+     "to": "2026-12-20",
+     "tempo": "classical",
+     "rounds": 0,
      "players": 5
     },
     {
@@ -9325,94 +9325,6 @@
      "tempo": "classical",
      "rounds": 7,
      "players": 96
-    }
-   ]
-  },
-  {
-   "id": "istanbul-20359",
-   "province": "istanbul",
-   "province_name": "İstanbul",
-   "title": "İSTANBUL YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ",
-   "event": "İSTANBUL YILDIZLAR SATRANÇ İL BİRİNCİLİĞİ",
-   "birth_year_min": 2009,
-   "birth_year_max": 2014,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_guide"
-   ],
-   "date": "2026-12-12",
-   "cr": [
-    {
-     "id": 1563745,
-     "name": "İstanbul Küçükler Satranç İl Birinciliği Maltepe 9",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 24
-    },
-    {
-     "id": 1563747,
-     "name": "İstanbul Küçükler Satranç İl Birinciliği Maltepe 9",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 3
-    },
-    {
-     "id": 1563739,
-     "name": "İstanbul Küçükler Satranç İl Birinciliği Maltepe 9",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 29
-    },
-    {
-     "id": 1563742,
-     "name": "İstanbul Küçükler Satranç İl Birinciliği Maltepe 9",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 5
-    },
-    {
-     "id": 1564214,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1564216,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 22
-    },
-    {
-     "id": 1564217,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 33
-    },
-    {
-     "id": 1564218,
-     "name": "KÜÇÜKLER (7-12 YAŞ) SATRANÇ İSTANBUL-KAĞITHANE GRU",
-     "from": "2026-12-12",
-     "to": "2026-12-13",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 10
     }
    ]
   },
@@ -15714,250 +15626,6 @@
    ]
   },
   {
-   "id": "mersin-1059",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Yeni Yıl, 07 Yaş",
-   "event": "2026 YILI TÜRKİYE KÜÇÜKLER VE YILDIZLAR TAKIM İL YARIŞMALARI",
-   "birth_year_min": 2020,
-   "birth_year_max": 2020,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569349,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1569353,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1569357,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 31
-    },
-    {
-     "id": 1569362,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 19
-    },
-    {
-     "id": 1571820,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ7 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 17
-    },
-    {
-     "id": 1571823,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 23
-    },
-    {
-     "id": 1571824,
-     "name": "KÜÇÜKLER (7-8) SATRANÇ MERSİN İL BİRİNCİLİĞİ8 YAŞ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 7,
-     "players": 8
-    },
-    {
-     "id": 1573214,
-     "name": "YILDIZLAR 13-18 YAŞ SATRANÇ MERSİN İL BİRİNCİLİĞİ1",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    }
-   ]
-  },
-  {
-   "id": "mersin-1060",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Yeni Yıl, 08 Yaş",
-   "event": "YENİ YIL",
-   "birth_year_min": 2019,
-   "birth_year_max": 2019,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569349,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1569353,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1569357,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 31
-    },
-    {
-     "id": 1569362,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 19
-    }
-   ]
-  },
-  {
-   "id": "mersin-1061",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Yeni Yıl, 10 Yaş ve altı",
-   "event": "YENİ YIL",
-   "birth_year_min": 2017,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569349,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1569353,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1569357,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 31
-    },
-    {
-     "id": 1569362,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 19
-    }
-   ]
-  },
-  {
-   "id": "mersin-1062",
-   "province": "mersin",
-   "province_name": "Mersin",
-   "title": "Yeni Yıl, 14 Yaş ve altı",
-   "event": "YENİ YIL",
-   "birth_year_min": 2013,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-18",
-   "cr": [
-    {
-     "id": 1569349,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 9
-    },
-    {
-     "id": 1569353,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1569357,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 31
-    },
-    {
-     "id": 1569362,
-     "name": "EZGİ SATRANÇ KULÜBÜ YENİ YIL HIZLI SATRANÇ TURNUVA",
-     "from": "2026-12-20",
-     "to": "2026-12-20",
-     "tempo": "rapid",
-     "rounds": 5,
-     "players": 19
-    }
-   ]
-  },
-  {
    "id": "mersin-1067",
    "province": "mersin",
    "province_name": "Mersin",
@@ -16120,10 +15788,10 @@
    "title": "Mersin'in Kurtuluşu Satranç Turnuvası Açık Kategori",
    "event": "MERSİN'İN KURTULUŞU SATRANÇ TURNUVASI",
    "birth_year_min": null,
-   "birth_year_max": 2020,
+   "birth_year_max": null,
    "gender": "open",
    "flags": [
-    "birth_years_from_guide"
+    "all_ages"
    ],
    "date": "2027-01-02",
    "cr": [
@@ -17433,480 +17101,6 @@
    ]
   },
   {
-   "id": "tekirdag-1078",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (7 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2020,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1079",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (8 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2019,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1080",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (18 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2009,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1081",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (9 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2018,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1082",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (10 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2017,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
-   "id": "tekirdag-1083",
-   "province": "tekirdag",
-   "province_name": "Tekirdağ",
-   "title": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI (14 Yaş ve Altı)",
-   "event": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SATRANÇ TURNUVASI",
-   "birth_year_min": 2013,
-   "birth_year_max": null,
-   "gender": "open",
-   "flags": [
-    "birth_years_from_age"
-   ],
-   "date": "2026-12-15",
-   "cr": [
-    {
-     "id": 1566414,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 40
-    },
-    {
-     "id": 1566471,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 40
-    },
-    {
-     "id": 1566416,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 6,
-     "players": 57
-    },
-    {
-     "id": 1566417,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 20
-    },
-    {
-     "id": 1566408,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 12
-    },
-    {
-     "id": 1566412,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 28
-    },
-    {
-     "id": 1566413,
-     "name": "ÇERKEZKÖY 2. GELENEKSEL MİLLİ EĞİTİM MÜDÜRLÜĞÜ SAT",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 31
-    }
-   ]
-  },
-  {
    "id": "tekirdag-1089",
    "province": "tekirdag",
    "province_name": "Tekirdağ",
@@ -18268,15 +17462,6 @@
    "date": "2026-12-12",
    "cr": [
     {
-     "id": 1563774,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 4
-    },
-    {
      "id": 1563769,
      "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
      "from": "2026-12-11",
@@ -18284,15 +17469,6 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 16
-    },
-    {
-     "id": 1563795,
-     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 10
     },
     {
      "id": 1563782,
@@ -18338,6 +17514,24 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 17
+    },
+    {
+     "id": 1563776,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 2
+    },
+    {
+     "id": 1563778,
+     "name": "KÜÇÜKLER İL BİRİNCİLİĞİ VANKÜÇÜKLER İL BİRİNCİLİĞİ",
+     "from": "2026-12-11",
+     "to": "2026-12-11",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
     }
    ]
   },
