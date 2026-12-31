@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:02:01+03:00",
+ "generated_at": "2026-12-31T22:17:44+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -19675,6 +19675,40 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 13
+    }
+   ]
+  },
+  {
+   "id": "yalova-987",
+   "province": "yalova",
+   "province_name": "Yalova",
+   "title": "TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ",
+   "event": "TÜRKİYE KUPASI YALOVA İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577061,
+     "name": "TÜRKİYE KUPASI SATRANÇ YALOVA İL BİRİNCİLİĞİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 85
+    },
+    {
+     "id": 1577073,
+     "name": "TÜRKİYE KUPASI SATRANÇ YALOVA İL BİRİNCİLİĞİ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 84
     }
    ]
   },
