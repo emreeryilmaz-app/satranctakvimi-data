@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:32:34+03:00",
+ "generated_at": "2027-01-01T22:17:02+03:00",
  "tournaments": [
   {
    "id": "adana-942",
@@ -681,34 +681,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -726,31 +708,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -769,34 +769,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -814,31 +796,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -857,34 +857,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -902,31 +884,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -945,34 +945,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -990,31 +972,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -1033,34 +1033,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -1078,31 +1060,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -1121,34 +1121,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -1166,31 +1148,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -1209,34 +1209,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -1254,31 +1236,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -1297,34 +1297,16 @@
    "date": "2027-01-02",
    "cr": [
     {
-     "id": 1577238,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 123
-    },
-    {
      "id": 1577255,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 123
+     "players": 124
     },
     {
      "id": 1577256,
-     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
-     "from": "2027-01-02",
-     "to": "2027-01-03",
-     "tempo": "classical",
-     "rounds": 0,
-     "players": 28
-    },
-    {
-     "id": 1577239,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
@@ -1342,31 +1324,49 @@
      "players": 61
     },
     {
-     "id": 1577233,
+     "id": 1577251,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 61
+     "players": 152
     },
     {
-     "id": 1577234,
+     "id": 1577252,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 128
     },
     {
-     "id": 1577249,
+     "id": 1577254,
      "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
      "from": "2027-01-02",
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 23
+     "players": 51
+    },
+    {
+     "id": 1577250,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 43
+    },
+    {
+     "id": 1577238,
+     "name": "Türkiye Küçükler Satranç Şampiyonası 7-10 Yaş Anka",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 123
     }
    ]
   },
@@ -7289,6 +7289,31 @@
    ]
   },
   {
+   "id": "erzurum-544",
+   "province": "erzurum",
+   "province_name": "Erzurum",
+   "title": "ERZURUM KADINLAR İL BİRİNCİLİĞİ",
+   "event": "ERZURUM KADINLAR İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "female",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577455,
+     "name": "ERZURUM KADINLAR İL BİRİNCİLİĞİ SATRANÇ TURNUVASI",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 14
+    }
+   ]
+  },
+  {
    "id": "eskisehir-810",
    "province": "eskisehir",
    "province_name": "Eskişehir",
@@ -11110,6 +11135,49 @@
    ]
   },
   {
+   "id": "istanbul-20605",
+   "province": "istanbul",
+   "province_name": "İstanbul",
+   "title": "RİTİM İSTANBUL AVM - NOVA TIME SPOR KULÜBÜ 15. SATRANÇ TURNUVASI",
+   "event": "RİTİM İSTANBUL AVM - NOVA TIME SPOR KULÜBÜ 15. SATRANÇ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577497,
+     "name": "Ritim İstanbul Avm-Nova Time S.K. 15. Satranç Turn",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 39
+    },
+    {
+     "id": 1577496,
+     "name": "Ritim İstanbul Avm-Nova Time S.K. 15. Satranç Turn",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 18
+    },
+    {
+     "id": 1577495,
+     "name": "Ritim İstanbul Avm-Nova Time S.K. 15. Satranç Turn",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 12
+    }
+   ]
+  },
+  {
    "id": "izmir-2293",
    "province": "izmir",
    "province_name": "İzmir",
@@ -13074,8 +13142,44 @@
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 128
+     "rounds": 2,
+     "players": 119
+    },
+    {
+     "id": 1577283,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 90
+    },
+    {
+     "id": 1577284,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 69
+    },
+    {
+     "id": 1577288,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI8 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 59
+    },
+    {
+     "id": 1577275,
+     "name": "RIFAT_MERT_AKPINAR_ANI_ELO_SATRANÇ_TURNUVASIA_KATE",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 63
     }
    ]
   },
@@ -13099,8 +13203,44 @@
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 128
+     "rounds": 2,
+     "players": 119
+    },
+    {
+     "id": 1577283,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 90
+    },
+    {
+     "id": 1577284,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 69
+    },
+    {
+     "id": 1577288,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI8 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 59
+    },
+    {
+     "id": 1577275,
+     "name": "RIFAT_MERT_AKPINAR_ANI_ELO_SATRANÇ_TURNUVASIA_KATE",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 63
     }
    ]
   },
@@ -13119,13 +13259,49 @@
    "date": "2027-01-01",
    "cr": [
     {
+     "id": 1577284,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 69
+    },
+    {
      "id": 1577267,
      "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI B_KAT",
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 128
+     "rounds": 2,
+     "players": 119
+    },
+    {
+     "id": 1577283,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 90
+    },
+    {
+     "id": 1577288,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI8 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 59
+    },
+    {
+     "id": 1577275,
+     "name": "RIFAT_MERT_AKPINAR_ANI_ELO_SATRANÇ_TURNUVASIA_KATE",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 63
     }
    ]
   },
@@ -13144,13 +13320,49 @@
    "date": "2027-01-01",
    "cr": [
     {
+     "id": 1577283,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 90
+    },
+    {
      "id": 1577267,
      "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI B_KAT",
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 128
+     "rounds": 2,
+     "players": 119
+    },
+    {
+     "id": 1577284,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 69
+    },
+    {
+     "id": 1577288,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI8 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 59
+    },
+    {
+     "id": 1577275,
+     "name": "RIFAT_MERT_AKPINAR_ANI_ELO_SATRANÇ_TURNUVASIA_KATE",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 63
     }
    ]
   },
@@ -13169,13 +13381,49 @@
    "date": "2027-01-01",
    "cr": [
     {
+     "id": 1577288,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI8 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 59
+    },
+    {
      "id": 1577267,
      "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI B_KAT",
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 128
+     "rounds": 2,
+     "players": 119
+    },
+    {
+     "id": 1577283,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI10 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 90
+    },
+    {
+     "id": 1577284,
+     "name": "RIFAT MERT AKPINAR ANI ELO SATRANÇ TURNUVASI14 YAŞ",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 69
+    },
+    {
+     "id": 1577275,
+     "name": "RIFAT_MERT_AKPINAR_ANI_ELO_SATRANÇ_TURNUVASIA_KATE",
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 2,
+     "players": 63
     }
    ]
   },
@@ -16128,6 +16376,31 @@
    ]
   },
   {
+   "id": "manisa-1137",
+   "province": "manisa",
+   "province_name": "Manisa",
+   "title": "TÜRKİYE KUPASI MANİSA İL BİRİNCİLİĞİ",
+   "event": "TÜRKİYE KUPASI MANİSA İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": null,
+   "gender": "open",
+   "flags": [
+    "all_ages"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577421,
+     "name": "TÜRKİYE KUPASI SATRANÇ MANİSA İL BİRİNCİLİĞİGENEL",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 88
+    }
+   ]
+  },
+  {
    "id": "mersin-1055",
    "province": "mersin",
    "province_name": "Mersin",
@@ -16500,7 +16773,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 40
     },
     {
      "id": 1576647,
@@ -16509,7 +16782,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 75
     },
     {
      "id": 1576648,
@@ -16518,7 +16791,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 69
     },
     {
      "id": 1576649,
@@ -16527,7 +16800,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 77
     }
    ]
   },
@@ -16552,7 +16825,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 75
     },
     {
      "id": 1576648,
@@ -16561,7 +16834,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 69
     },
     {
      "id": 1576646,
@@ -16570,7 +16843,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 40
     },
     {
      "id": 1576649,
@@ -16579,7 +16852,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 77
     }
    ]
   },
@@ -16604,7 +16877,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 69
     },
     {
      "id": 1576647,
@@ -16613,7 +16886,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 75
     },
     {
      "id": 1576646,
@@ -16622,7 +16895,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 40
     },
     {
      "id": 1576649,
@@ -16631,7 +16904,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 77
     }
    ]
   },
@@ -16656,7 +16929,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 75
     },
     {
      "id": 1576648,
@@ -16665,7 +16938,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 69
     },
     {
      "id": 1576646,
@@ -16674,7 +16947,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 40
     },
     {
      "id": 1576649,
@@ -16683,7 +16956,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 0
+     "players": 77
     }
    ]
   },
@@ -17234,8 +17507,8 @@
      "from": "2027-01-01",
      "to": "2027-01-03",
      "tempo": "classical",
-     "rounds": 0,
-     "players": 84
+     "rounds": 2,
+     "players": 60
     }
    ]
   },
@@ -17300,6 +17573,182 @@
      "tempo": "classical",
      "rounds": 6,
      "players": 4
+    }
+   ]
+  },
+  {
+   "id": "nevsehir-466",
+   "province": "nevsehir",
+   "province_name": "Nevşehir",
+   "title": "KÜÇÜKLER NEVŞEHİR İL BİRİNCİLİĞİ (7-12 YAŞ)",
+   "event": "KÜÇÜKLER NEVŞEHİR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2015,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577444,
+     "name": "NEVŞEHİR KÜÇÜK GENEL İL BİRİNCİLİĞİ 12 YAŞ GENEL 2",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1577447,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ 7 YAŞ KIZ 202",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1577454,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ KÜÇÜKLER KIZ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1577442,
+     "name": "NEVŞEHİR KÜÇÜK GENEL İL BİRİNCİLİĞİ 11 YAŞ GENEL 2",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1577451,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ 08 -09 YAŞ Y",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1577456,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 13 YAŞ GENEL 201",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1577461,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 14 YAŞ GENEL 201",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1577463,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 16-17 YAŞ GENEL",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    }
+   ]
+  },
+  {
+   "id": "nevsehir-467",
+   "province": "nevsehir",
+   "province_name": "Nevşehir",
+   "title": "YILDIZLAR NEVŞEHİR İL BİRİNCİLİĞİ (13-18 YAŞ)",
+   "event": "YILDIZLAR NEVŞEHİR İL BİRİNCİLİĞİ",
+   "birth_year_min": 2009,
+   "birth_year_max": 2014,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_age"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577456,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 13 YAŞ GENEL 201",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1577461,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 14 YAŞ GENEL 201",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 3
+    },
+    {
+     "id": 1577463,
+     "name": "NEVŞEHİR YILDIZLAR İL BİRİNCİLİĞİ 16-17 YAŞ GENEL",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 4
+    },
+    {
+     "id": 1577442,
+     "name": "NEVŞEHİR KÜÇÜK GENEL İL BİRİNCİLİĞİ 11 YAŞ GENEL 2",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 11
+    },
+    {
+     "id": 1577444,
+     "name": "NEVŞEHİR KÜÇÜK GENEL İL BİRİNCİLİĞİ 12 YAŞ GENEL 2",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1577451,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ 08 -09 YAŞ Y",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 6
+    },
+    {
+     "id": 1577447,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ 7 YAŞ KIZ 202",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
+    },
+    {
+     "id": 1577454,
+     "name": "NEVŞEHİR KÜÇÜK KIZLAR İL BİRİNCİLİĞİ KÜÇÜKLER KIZ",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "tempo": "classical",
+     "rounds": 0,
+     "players": 5
     }
    ]
   },
@@ -17411,15 +17860,6 @@
    "date": "2026-12-26",
    "cr": [
     {
-     "id": 1574334,
-     "name": "YILDIZLAR (13-18) SATRANÇ ORDU İL BİRİNCİLİĞİ 13 Y",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "tempo": "classical",
-     "rounds": 5,
-     "players": 11
-    },
-    {
      "id": 1574310,
      "name": "YILDIZLAR (13-18) SATRANÇ ORDU İL BİRİNCİLİĞİ 13 Y",
      "from": "2026-12-26",
@@ -17427,6 +17867,15 @@
      "tempo": "classical",
      "rounds": 0,
      "players": 12
+    },
+    {
+     "id": 1574334,
+     "name": "YILDIZLAR (13-18) SATRANÇ ORDU İL BİRİNCİLİĞİ 13 Y",
+     "from": "2026-12-26",
+     "to": "2026-12-27",
+     "tempo": "classical",
+     "rounds": 5,
+     "players": 11
     },
     {
      "id": 1574313,
@@ -18184,6 +18633,74 @@
      "tempo": "classical",
      "rounds": 7,
      "players": 7
+    }
+   ]
+  },
+  {
+   "id": "tokat-369",
+   "province": "tokat",
+   "province_name": "Tokat",
+   "title": "2027 TOKAT HIZLI SATRANÇ İL BİRİNCİLİĞİ",
+   "event": "2027 TOKAT HIZLI SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-03",
+   "cr": [
+    {
+     "id": 1577374,
+     "name": "2027 TOKAT HIZLI SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2027-01-02",
+     "to": "2027-01-02",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 84
+    },
+    {
+     "id": 1577380,
+     "name": "2027 TOKAT YILDIRIM SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2027-01-03",
+     "to": "2027-01-03",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 66
+    }
+   ]
+  },
+  {
+   "id": "tokat-370",
+   "province": "tokat",
+   "province_name": "Tokat",
+   "title": "2027 TOKAT YILDIRIM SATRANÇ İL BİRİNCİLİĞİ",
+   "event": "2027 TOKAT YILDIRIM SATRANÇ İL BİRİNCİLİĞİ",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-03",
+   "cr": [
+    {
+     "id": 1577380,
+     "name": "2027 TOKAT YILDIRIM SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2027-01-03",
+     "to": "2027-01-03",
+     "tempo": "blitz",
+     "rounds": 0,
+     "players": 66
+    },
+    {
+     "id": 1577374,
+     "name": "2027 TOKAT HIZLI SATRANÇ İL BİRİNCİLİĞİ",
+     "from": "2027-01-02",
+     "to": "2027-01-02",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 84
     }
    ]
   },
@@ -20562,7 +21079,7 @@
      "to": "2027-01-03",
      "tempo": "classical",
      "rounds": 0,
-     "players": 84
+     "players": 83
     }
    ]
   },
@@ -21501,6 +22018,56 @@
      "tempo": "classical",
      "rounds": 5,
      "players": 5
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-348",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ TURNUVASI",
+   "event": "HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-02",
+   "cr": [
+    {
+     "id": 1577499,
+     "name": "2026-2027 HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİAç",
+     "from": "2027-01-02",
+     "to": "2027-01-02",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 55
+    }
+   ]
+  },
+  {
+   "id": "zonguldak-349",
+   "province": "zonguldak",
+   "province_name": "Zonguldak",
+   "title": "YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ TURNUVASI",
+   "event": "YILDIRIM SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİ TURNUVASI",
+   "birth_year_min": null,
+   "birth_year_max": 2020,
+   "gender": "open",
+   "flags": [
+    "birth_years_from_guide"
+   ],
+   "date": "2027-01-03",
+   "cr": [
+    {
+     "id": 1577499,
+     "name": "2026-2027 HIZLI SATRANÇ ÇAYCUMA İLÇE BİRİNCİLİĞİAç",
+     "from": "2027-01-02",
+     "to": "2027-01-02",
+     "tempo": "rapid",
+     "rounds": 0,
+     "players": 55
     }
    ]
   }
